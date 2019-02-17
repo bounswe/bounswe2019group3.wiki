@@ -13,5 +13,7 @@
 * [Remzi Can Şenel](./Remzi-Can-Şenel)
 * [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)
 
+## [GitHub Research](./GitHub-Research)
+
 ## Meeting Notes
 * [Meeting #1 (13.02.2019)](./Meeting-%231-(13.02.2019))

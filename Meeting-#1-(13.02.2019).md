@@ -7,17 +7,17 @@
 
 # Attendees
 
-*Burak İlkay Akgün
-*Ahmet Mert Tahran 
-*Cihat Kapusuz
-*Orkan Akısü
-*Yağmur Kahyaoğlu
-*Samet Demir
-*Bartu Ören
-*Mustafa Can Aydın
-*Şadi Uysal
+* Burak İlkay Akgün
+* Ahmet Mert Tahran 
+* Cihat Kapusuz
+* Orkan Akısü
+* Yağmur Kahyaoğlu
+* Samet Demir
+* Bartu Ören
+* Mustafa Can Aydın
+* Şadi Uysal
 
 # Summary
-*The first meeting of the year was held. We discussed .
+* The first meeting of the year was held. We discussed .
 *
 *

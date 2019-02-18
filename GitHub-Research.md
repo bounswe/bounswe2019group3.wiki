@@ -19,3 +19,9 @@ It is a tool that allows games which are exclusive to Windows to run on the Linu
 
 [_Yağmur Kahyaoğlu_](./Yağmur-Kahyaoğlu)
 ***
+
+### [Baselines](https://github.com/openai/baselines)
+Baselines is a set of high-quality implementations of reinforcement learning algorithms. Its README.md file is well-documented and it has enough label to work.
+
+[_Mert Tahran_](./Ahmet-Mert-Tahran)
+***

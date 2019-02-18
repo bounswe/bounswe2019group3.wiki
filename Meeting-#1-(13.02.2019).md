@@ -18,6 +18,6 @@
 * Şadi Uysal
 
 # Summary
-* The first meeting of the year was held. We discussed .
-*
-*
+* The first meeting of the year was held. We discussed broadly about the course and future plans.
+* We discussed about few possible group names but we haven't decided a name yet.
+* In the end, we tasked ourselves to get familiar with github and write our member pages for wiki.

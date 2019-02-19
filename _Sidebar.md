@@ -2,7 +2,7 @@
 
 ## Group Members
 * [Burak İlkay Akgün](./Burak-İlkay-Akgün)
-* [Okan Akısü](./Okan-Akısü) 
+* [Orkan Akısü](./Orkan-Akısü) 
 * [Mustafa Can Aydın](./Mustafa-Can-Aydın)
 * [Samet Demir](./Samet-Demir)
 * [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)

@@ -8,7 +8,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Burak İlkay Akgün](./Burak-İlkay-Akgün)
 * [Şadi Uysal](./Şadi-Uysal)
 * [Bartu Ören](./Bartu-Ören) 
-* [Okan Akısü](./Okan-Akısü) 
+* [Orkan Akısü](./Orkan-Akısü) 
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran) 
 * [Remzi Can Şenel](./Remzi-Can-Şenel)
 * [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)

@@ -10,6 +10,7 @@
 * Can a student be an expert in another language?
 * How does messaging work? Can the student send message to another expert or another student or to a group?
 * Can students provide material? 
+* Can a student terminate an expert?
 
 
 # Expert

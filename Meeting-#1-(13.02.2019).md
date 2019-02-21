@@ -1,11 +1,10 @@
-# Details
-**Date:** February 13, 2019
+## Meeting Details  
 
-**Time:** 17:30
+* **Date:** 13.02.2019
+* **Location:** Boğaziçi University, Computer Engineering Department, A3 
+* **Time:** 17.30-18.30
 
-**Location:** A3,Computer Engineering Building(BM), Boğaziçi University 
-
-# Attendees
+## Attendees
 
 * Burak İlkay Akgün
 * Ahmet Mert Tahran 
@@ -17,8 +16,15 @@
 * Mustafa Can Aydın
 * Şadi Uysal
 
-# Summary
-* The first meeting of the year was held. We discussed broadly about the course and future plans.
-* We discussed about few possible group names but we haven't decided a name yet.
-* We decided to hold our weekly meetings Wednesdays at 18:00 at BM A3.
-* We tasked ourselves to get familiar with github and write personal member pages for wiki.
+## Agenda
+1. Get to know each other.
+2. Discussion on the first assignment.
+3. Making the communication plan.
+4. Discussing the group name.
+
+## Discussions
+1. Team members introduced themselves.
+2. We discussed weekly meeting day and time.
+3. We discussed the name of group.
+4. We discussed the assignment.
+

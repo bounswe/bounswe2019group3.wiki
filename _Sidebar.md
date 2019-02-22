@@ -10,8 +10,9 @@
 * [Bartu Ören](./Bartu-Ören)
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran) 
 
-
 ## [GitHub Research](./GitHub-Research)
+
+## [Communication Plan](./Communication-Plan)
 
 ## Meeting Notes
 * [Meeting #1 (13.02.2019)](./Meeting-%231-(13.02.2019))

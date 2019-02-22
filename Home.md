@@ -12,6 +12,8 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 
 ## [GitHub Research](./GitHub-Research)
 
+## [Communication Plan](./Communication-Plan)
+
 ## Meeting Notes
 * [Meeting #1 (13.02.2019)](./Meeting-%231-(13.02.2019))
 * [Meeting #2 (20.02.2019)](./Meeting-%232--(-20.02.19-))

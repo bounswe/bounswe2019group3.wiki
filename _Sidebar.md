@@ -8,7 +8,6 @@
 * [Egemen Kaplan](./Egemen-Kaplan)
 * [Cihat Kapusuz](./Cihat-Kapusuz)
 * [Bartu Ören](./Bartu-Ören)
- * [Remzi Can Şenel](./Remzi-Can-Şenel)
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran) 
 
 

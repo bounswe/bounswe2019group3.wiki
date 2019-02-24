@@ -3,60 +3,60 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 ## Table of Contents 
 [Revision History](https://github.com/bounswe/bounswe2019group3/wiki/Requirements/_history)
 
-[**1. Introduction**](#1.-Introduction)
+[**1. Introduction**](#1-Introduction)
 
-[1.1 Purpose](#1.1-Purpose)
+[1.1 Purpose](#11-Purpose)
 
-[1.2 Document Conventions](#1.2-Document-Conventions)
+[1.2 Document Conventions](#12-Document-Conventions)
 
-[1.3 Intended Audience and Reading Suggestions](#1.3-Intended-Audience-and-Reading-Suggestions)
+[1.3 Intended Audience and Reading Suggestions](#13-Intended-Audience-and-Reading-Suggestions)
 
-[1.4 Product Scope](#1.4-Product-Scope)
+[1.4 Product Scope](#14-Product-Scope)
 
-[1.5 References](#1.5-References)
-
-
-
-[**2. Overall Description**](#2.-Overall-Description)
-
-[2.1 Product Perspective](#2.1-Product-Perspective)
-
-[2.2 Product Functions](#2.2-Product-Functions)
-
-[2.3 User Classes and Characteristics](#2.3-User-Classes-and-Characteristics)
-
-[2.4 Operating Environment](#2.4-Operating-Environment)
-
-[2.5 Design and Implementation Constraints](#2.5-Design-and-Implementation-Constraints)
-
-[2.6 User Documentation](#2.6-User-Documentation)
-
-[2.7 Assumptions and Dependencies](#2.7-Assumptions-and-Dependencies)
+[1.5 References](#15-References)
 
 
-[**3. External Interface Requirements**](#3.-External-Interface-Requirements)
 
-[3.1 User Interfaces](#3.1-User-Interfaces)
+[**2. Overall Description**](#2-Overall-Description)
 
-[3.2 Hardware Interfaces](#3.2-Hardware-Interfaces)
+[2.1 Product Perspective](#21-Product-Perspective)
 
-[3.3 Software Interfaces](#3.3-Software-Interfaces)
+[2.2 Product Functions](#22-Product-Functions)
 
-[3.4 Communications Interfaces](#3.4-Communications-Interfaces)
+[2.3 User Classes and Characteristics](#23-User-Classes-and-Characteristics)
+
+[2.4 Operating Environment](#24-Operating-Environment)
+
+[2.5 Design and Implementation Constraints](#25-Design-and-Implementation-Constraints)
+
+[2.6 User Documentation](#26-User-Documentation)
+
+[2.7 Assumptions and Dependencies](#27-Assumptions-and-Dependencies)
 
 
-[**4. System Features**](#4.-System-Features)
+[**3. External Interface Requirements**](#3-External-Interface-Requirements)
+
+[3.1 User Interfaces](#31-User-Interfaces)
+
+[3.2 Hardware Interfaces](#32-Hardware-Interfaces)
+
+[3.3 Software Interfaces](#33-Software-Interfaces)
+
+[3.4 Communications Interfaces](#34-Communications-Interfaces)
 
 
-[**5. Other Nonfunctional Requirements**](#5.-Other-Nonfunctional-Requirements)
+[**4. System Features**](#4-System-Features)
 
-[5.1 Performance Requirements](#5.1-Performance-Requirements)
 
-[5.2 Safety Requirements](#5.2-Safety-Requirements)
+[**5. Other Nonfunctional Requirements**](#5-Other-Nonfunctional-Requirements)
 
-[5.3 Security Requirements](#5.3-Security-Requirements)
+[5.1 Performance Requirements](#51-Performance-Requirements)
 
-[5.4 Software Quality Attributes](5.4-Software-Quality-Attributes)
+[5.2 Safety Requirements](#52-Safety-Requirements)
+
+[5.3 Security Requirements](#53-Security-Requirements)
+
+[5.4 Software Quality Attributes](#54-Software-Quality-Attributes)
 
 
 [Glossary](#Glossary)

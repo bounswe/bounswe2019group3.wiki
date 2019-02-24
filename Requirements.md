@@ -1,7 +1,7 @@
 # Requirements
 IEEE Software Requirements Specification Template is used. Reference: [https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc](https://web.cs.dal.ca/~hawkey/3130/srs_template-ieee.doc)
 ## Table of Contents 
-[Revision History](./_history)
+[Revision History](https://github.com/bounswe/bounswe2019group3/wiki/Requirements/_history)
 
 [**1. Introduction**](#1.-Introduction)
 
@@ -47,20 +47,6 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 
 [**4. System Features**](#4.-System-Features)
 
-[4.1 Graph Visualization](#4.1-Graph-Visualization)
-
-[4.2 Graph Layout](#4.2-Graph-Layout)
-
-[4.3 Graph Metrics](#4.3-Graph-Metrics)
-
-[4.4 Filters](#4.4-Filters)
-
-[4.5 Data Table](#4.5-Data-Table)
-
-[4.6 Dynamic Graphs](#4.6-Dynamic-Graphs)
-
-[4.7 Graph Export](#4.7-Graph-Export)
-
 
 [**5. Other Nonfunctional Requirements**](#5.-Other-Nonfunctional-Requirements)
 
@@ -79,10 +65,20 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 
 ### 1. Introduction
 #### 1.1 Purpose 
+The purpose of this document is to present a detailed description of the software called "Language Learning Platform". It will explain the purpose and features of the software, the interfaces of the software, what the software will do and the constraints under which it must operate.
+
 #### 1.2 Document Conventions
+* "Language Learning Platform" is used to define the whole software. If the project is given a different name in the future, "Language Learning Platform" and the given name will be used interchangeably in this document.
+
 #### 1.3 Intended Audience and Reading Suggestions
+The intended audience of this document is the customer and the engineering team of the project. See the product specification given by the customer: [Section 1.5.1](#1.5.1-LanguageLearningPlatform.pdf)
+
 #### 1.4 Product Scope
+The main objective of this project is providing an environment for language learners and experts to collaborate in a single platform. The platform serves learning materials and exercises for many languages including Turkish, English, Chinese and so on. The users that want to experience the progress of learning a new language may register to this platform and access materials at any time, from anywhere.
+
 #### 1.5 References
+##### 1.5.1 Description of the product by the customer: [https://github.com/bounswe/bounswe2019group3/blob/master/CMPE352_Spring20182019_LanguageLearningPlatform.pdf](https://github.com/bounswe/bounswe2019group3/blob/master/CMPE352_Spring20182019_LanguageLearningPlatform.pdf)
+##### 1.5.2 GitHub Repository of the Project: [https://github.com/bounswe/bounswe2019group3](https://github.com/bounswe/bounswe2019group3)
 
 ### 2. Overall Description
 #### 2.1 Product Perspective 
@@ -99,14 +95,7 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 #### 3.3 Software Interfaces
 #### 3.4 Communications Interfaces 
 
-### 4. System Features 
-#### 4.1 Graph Visualization
-#### 4.2 Graph Layout
-#### 4.3 Graph Metrics 
-#### 4.4 Filters
-#### 4.5 Data Table
-#### 4.6 Dynamic Graphs
-#### 4.7 Graph Export 
+### 4. System Features
 
 ### 5. Other Nonfunctional Requirements
 #### 5.1 Performance Requirements

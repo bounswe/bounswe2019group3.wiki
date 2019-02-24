@@ -47,6 +47,40 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 
 [**4. System Features**](#4-System-Features)
 
+[4.1 Multi-language learning](#41-Multi-language-learning)
+
+[4.2 Registration](#42-Registration)
+
+[4.3 Level determination](#43-Level-determination)
+
+[4.4 Access to listening, reading, grammar, vocabulary, and writing materials](#44-access-to-listening-reading-grammar-vocabulary-and-writing-materials)
+
+[4.5 Customized access to the materials according to the level](#45-customized-access-to-the-materials-according-to-the-level)
+
+[4.6 Access to lower-level content](#46-access-to-lower-level-content)
+
+[4.7 Automated grading and showing correct answers](#47-automated-grading-and-showing-correct-answers)
+
+[4.8 Consult language experts for writing exercises](#48-consult-language-experts-for-writing-exercises)
+
+[4.9 Language expert recommendation system](#49-language-expert-recommendation-system)
+
+[4.10 Language expert profiles consisting of rates and comments given by learners](#410-language-expert-profiles-consisting-of-rates-and-comments-given-by-learners)
+
+[4.11 Annotation for writing exercises](#411-annotation-for-writing-exercises)
+
+[4.12 Messaging between language experts and learners](#412-messaging-between-language-experts-and-learners)
+
+[4.13 Status of learning progress](#413-status-of-learning-progress)
+
+[4.14 Adding new learning materials suggested by the users](#414-adding-new-learning-materials-suggested-by-the-users)
+
+[4.15 Expert approval for newly added materials](#415-expert-approval-for-newly-added-materials)
+
+[4.16 Basic search through keywords](#416-basic-search-through-keywords)
+
+[4.17 Advanced search facility to search content with respect to the type, topic, difficulty, and scope](#417-advanced-search-facility-to-search-content-with-respect-to-the-type-topic-difficulty-and-scope)
+
 
 [**5. Other Nonfunctional Requirements**](#5-Other-Nonfunctional-Requirements)
 
@@ -123,7 +157,7 @@ a user whose purpose is to keep the platform intact
 
 #### 2.4 Operating Environment
 ##### 2.4.1 Operating Environment for API
-The application should be deployable on a remote and manually configurable remote server. Strongly recommended using Amazon EC2 or DigitalOcean for this purpose.
+The application should be deployable on a remote and manually configurable remote server. Using Amazon EC2 or DigitalOcean for this purpose is strongly recommended.
 
 ##### 2.4.2 Operating Environment for Web Application
 The application should be usable with the Modern Web Browsers on Mobile, Tablet, and Desktop devices. 
@@ -144,6 +178,23 @@ The application should be usable with the latest version of the Android Mobile O
 #### 3.4 Communications Interfaces 
 
 ### 4. System Features
+#### 4.1 Multi-language learning
+#### 4.2 Registration
+#### 4.3 Level determination 
+#### 4.4 Access to listening, reading, grammar, vocabulary, and writing materials
+#### 4.5 Customized access to the materials according to the level
+#### 4.6 Access to lower-level content
+#### 4.7 Automated grading and showing correct answers
+#### 4.8 Consult language experts for writing exercises
+#### 4.9 Language expert recommendation system
+#### 4.10 Language expert profiles consisting of rates and comments given by learners
+#### 4.11 Annotation for writing exercises
+#### 4.12 Messaging between language experts and learners
+#### 4.13 Status of learning progress
+#### 4.14 Adding new learning materials suggested by the users
+#### 4.15 Expert approval for newly added materials 
+#### 4.16 Basic search through keywords
+#### 4.17 Advanced search facility to search content with respect to the type, topic, difficulty, and scope
 
 ### 5. Other Nonfunctional Requirements
 #### 5.1 Performance Requirements

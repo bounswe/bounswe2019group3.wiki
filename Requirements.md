@@ -65,11 +65,11 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 
 [4.9 Language expert recommendation system](#49-language-expert-recommendation-system)
 
-[4.10 Language expert profiles consisting of rates and comments given by learners](#410-language-expert-profiles-consisting-of-rates-and-comments-given-by-learners)
+[4.10 User profiles consisting of rates and comments given by learners and experts](#410-user-profiles-consisting-of-rates-and-comments-given-by-learners-and-experts)
 
 [4.11 Annotation for writing exercises](#411-annotation-for-writing-exercises)
 
-[4.12 Messaging between language experts and learners](#412-messaging-between-language-experts-and-learners)
+[4.12 Messaging between users](#412-messaging-between-users)
 
 [4.13 Status of learning progress](#413-status-of-learning-progress)
 
@@ -80,6 +80,8 @@ IEEE Software Requirements Specification Template is used. Reference: [https://w
 [4.16 Basic search through keywords](#416-basic-search-through-keywords)
 
 [4.17 Advanced search facility to search content with respect to the type, topic, difficulty, and scope](#417-advanced-search-facility-to-search-content-with-respect-to-the-type-topic-difficulty-and-scope)
+
+[4.18 Expert determination](#418-expert-determination)
 
 
 [**5. Other Nonfunctional Requirements**](#5-Other-Nonfunctional-Requirements)
@@ -135,25 +137,34 @@ The product of this project is a new and self-contained product. The product con
 * Automated grading and showing correct answers if the provided one is wrong
 * Ability to consult language experts for writing exercises
 * Language expert recommendation system
-* Language expert profiles consisting of rates and comments given by learners
+* User profiles consisting of rates and comments given by learners and experts
 * Annotation for writing exercises
-* Messaging between language experts and learners
+* Messaging between users with message request system
 * Status of learning progress including statistics about the ratio of completed exercises, average grade, and achievements
 * Adding new learning materials suggested by the users
 * Expert approval for newly added materials (i.e. the system waits until expert approval to integrate the new material into the system)
 * Basic search through keywords
 * Advanced search facility to search content with respect to the type, topic, difficulty, and scope
+* Expert determination and assignment
 
 
 #### 2.3 User Classes and Characteristics
 ##### 2.3.1 Learner / Student / User
-a user whose purpose is to learn from the platform
+A user whose purpose is to learn from the platform 
+* A learner can be an expert for another language.
+* A learner can contact an expert via writing exercises.
+* A learner can rate/comment an expert during/after communication.
+* A learner can message a user after sending a message request.
 
 ##### 2.3.2 Expert / Language Expert
-a user whose purpose is to provide expert skill or knowledge in one or more languages
+A user whose purpose is to provide expert skill or knowledge in one or more languages
+* An expert can be a learner for another language.
+* An expert can communicate a learner via writing exercises if the learner chooses them.
+* An expert can rate/comment a learner during/after communication.
+* An expert can message a user after sending a message request.
 
 ##### 2.3.3 Admin
-a user whose purpose is to keep the platform intact
+A user whose purpose is to keep the platform intact
 
 #### 2.4 Operating Environment
 ##### 2.4.1 Operating Environment for API
@@ -188,14 +199,15 @@ The application should be usable with the latest version of the Android Mobile O
 #### 4.7 Automated grading and showing correct answers
 #### 4.8 Consult language experts for writing exercises
 #### 4.9 Language expert recommendation system
-#### 4.10 Language expert profiles consisting of rates and comments given by learners
+#### 4.10 User profiles consisting of rates and comments given by learners and experts
 #### 4.11 Annotation for writing exercises
-#### 4.12 Messaging between language experts and learners
+#### 4.12 Messaging between users
 #### 4.13 Status of learning progress
 #### 4.14 Adding new learning materials suggested by the users
 #### 4.15 Expert approval for newly added materials 
 #### 4.16 Basic search through keywords
 #### 4.17 Advanced search facility to search content with respect to the type, topic, difficulty, and scope
+#### 4.18 Expert determination
 
 ### 5. Other Nonfunctional Requirements
 #### 5.1 Performance Requirements

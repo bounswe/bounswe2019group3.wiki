@@ -170,6 +170,7 @@ The application should be usable with the latest version of the Android Mobile O
 
 #### 2.6 User Documentation
 #### 2.7 Assumptions and Dependencies 
+* Open source software with appropriate use permissions may be used, as long as it is properly attributed and documented.
 
 ### 3. External Interface Requirements
 #### 3.1 User Interfaces 
@@ -199,7 +200,8 @@ The application should be usable with the latest version of the Android Mobile O
 ### 5. Other Nonfunctional Requirements
 #### 5.1 Performance Requirements
 #### 5.2 Safety Requirements 
-#### 5.3 Security Requirements 
+#### 5.3 Security Requirements
+* The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 #### 5.4 Software Quality Attributes 
 
 ### Glossary

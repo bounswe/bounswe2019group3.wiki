@@ -22,6 +22,7 @@
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ##### 1.1.2 Multi-Language Selection
+A registered user should be able to choose one or more languages for learning purposes or for experting.
 ##### 1.1.3 Access to Materials and Exercises
 ###### 1.1.3.1 Listening 
 ###### 1.1.3.2 Reading
@@ -29,6 +30,7 @@
 ###### 1.1.3.4 Vocabulary
 ###### 1.1.3.5 Writing
 ##### 1.1.4 Customized Access to Materials and Exercises
+A learner should reach the materials and exercises of a language that are for their current level and also should be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultance for Writing Exercises
 ##### 1.1.6 User Profiles 
 ##### 1.1.7 Annotation for Writing Exercises

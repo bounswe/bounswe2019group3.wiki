@@ -46,7 +46,9 @@ A learner should reach the materials and exercises of a language that are for th
 
 
 #### 1.2 System Requirements
-##### 1.2.1 Level determination
+##### 1.2.1 Level Determination
+###### 1.2.1.1 Level Determination for New Users
+###### 1.2.1.2 Level Determination for Users
 ##### 1.2.2 Automated Grading
 ##### 1.2.3 Language Expert Recommendation
 ##### 1.2.4 Progress Statistics
@@ -55,7 +57,7 @@ A learner should reach the materials and exercises of a language that are for th
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements
-* **2.1.1** The platform and the materials should be accessable at any time, from anywhere.
+* **2.1.1** The platform and the materials should be accessible at any time, from anywhere.
 
 #### 2.2 Portability Requirements
 * **2.2.1** The Web application should be usable with the Modern Web Browsers on Mobile, Tablet, and Desktop devices. 
@@ -65,7 +67,7 @@ A learner should reach the materials and exercises of a language that are for th
 #### 2.4 Security Requirements
 #### 2.5 Privacy Requirements
 * The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
-#### 2.6 Standarts
+#### 2.6 Standards
 * W3C Web Annotation Data Model should be used for Annotation.
 * The implementation of this system should follow the standards introduced by the World Wide Web Consortium (W3C). 
 * Any related software standards should be followed.

@@ -33,6 +33,7 @@ A learner should be able to listen materials according to his/her level and acce
 ###### 1.1.3.2 Reading
 A learner should be able to access the reading materials according to his/her level and do the corresponding exercises.
 ###### 1.1.3.3 Grammar
+A learner should be able to access the grammar topics according to his/her level and do the corresponding exercises.
 ###### 1.1.3.4 Vocabulary
 ###### 1.1.3.5 Writing
 ##### 1.1.4 Customized Access to Materials and Exercises

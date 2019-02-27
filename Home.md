@@ -18,6 +18,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Burak İlkay Akgün](./Burak-İlkay-Akgün)
 * [Orkan Akısü](./Orkan-Akısü) 
 * [Samet Demir](./Samet-Demir)
+* [Ekrem Gezgen](./Ekrem-Gezgen)
 * [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)
 * [Egemen Kaplan](./Egemen-Kaplan)
 * [Cihat Kapusuz](./Cihat-Kapusuz)

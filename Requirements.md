@@ -35,7 +35,9 @@ A learner should be able to access the reading materials according to his/her le
 ###### 1.1.3.3 Grammar
 A learner should be able to access the grammar topics according to his/her level and do the corresponding exercises.
 ###### 1.1.3.4 Vocabulary
+A learner should be able to access the vocabulary materials according to his/her level and do the corresponding exercises.
 ###### 1.1.3.5 Writing
+A learner should be able to access how to write all types of texts.  
 ##### 1.1.4 Customized Access to Materials and Exercises
 A learner should reach the materials and exercises of a language that are for their current level and also should be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultance for Writing Exercises

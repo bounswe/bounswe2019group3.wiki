@@ -31,6 +31,7 @@ A registered user should be able to choose one or more languages for learning pu
 ###### 1.1.3.1 Listening 
 A learner should be able to listen materials according to his/her level and access the exercises related to the listening materials.
 ###### 1.1.3.2 Reading
+A learner should be able to access the reading materials according to his/her level and do the corresponding exercises.
 ###### 1.1.3.3 Grammar
 ###### 1.1.3.4 Vocabulary
 ###### 1.1.3.5 Writing

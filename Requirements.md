@@ -21,6 +21,10 @@
 ### 1. Functional Requirements
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
+###### 1.1.1.1 Registration
+Guests can register with their e-mail, pick an unique username and password. No social plugin is required.
+###### 1.1.1.2 Login
+Registered users login by entering their username/e-mail and password. Logged in users can use the platform's features. If username,e-mail or password is not entered correctly an error message will show up. 
 ##### 1.1.2 Multi-Language Selection
 A registered user should be able to choose one or more languages for learning purposes or for experting.
 ##### 1.1.3 Access to Materials and Exercises

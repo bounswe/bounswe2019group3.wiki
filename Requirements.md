@@ -29,6 +29,7 @@ Registered users login by entering their username/e-mail and password. Logged in
 A registered user should be able to choose one or more languages for learning purposes or for experting.
 ##### 1.1.3 Access to Materials and Exercises
 ###### 1.1.3.1 Listening 
+A learner should be able to listen materials according to his/her level and access the exercises related to the listening materials.
 ###### 1.1.3.2 Reading
 ###### 1.1.3.3 Grammar
 ###### 1.1.3.4 Vocabulary

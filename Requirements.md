@@ -41,11 +41,15 @@ A learner should be able to access how to write all types of texts.
 ##### 1.1.4 Customized Access to Materials and Exercises
 A learner should reach the materials and exercises of a language that are for their current level and also should be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultance for Writing Exercises
+The system should recommend experts to the learner based on the level of the learner. A learner should be able to choose to which expert he/she wants to consult and upload his/her writing exercises to get feedback.
 ##### 1.1.6 User Profiles 
 ##### 1.1.7 Annotation for Writing Exercises
+Both learners and experts should be able to annotate on the uploaded writing exercises.
 ##### 1.1.8 New Materials
 ###### 1.1.8.1 Adding New Materials
+Experienced users should be able to upload new learning materials and exercises.
 ###### 1.1.8.2 Approving New Material
+Added new materials should be evaluated by the experts of the corresponding language. Approved materials will be integrated into the system.
 ##### 1.1.9 Messaging
 ##### 1.1.10 Search
 

@@ -7,3 +7,5 @@ Here is the list of notes we take on our meetings.
 * [Meeting #2 (20.02.2019)](./Meeting-%232--(-20.02.19-))
 
 ### Meeting note template
+
+Here is the [template](https://github.com/bounswe/bounswe2019group3/wiki/Meeting-Note-Template) to use for the meeting notes.

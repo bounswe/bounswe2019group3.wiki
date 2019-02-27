@@ -33,3 +33,11 @@ Codecrumbs is a tool which can be used for finding errors in your code. It can s
 
 
 [Cihat Kapusuz](https://github.com/bounswe/bounswe2019group3/wiki/Cihat-Kapusuz)
+***
+
+### [Jekyll](https://github.com/jekyll/jekyll)
+
+Jekyll is a simple, blog-aware, static site generator perfect for personal, project, or organization sites. It like a file-based CMS, without all the complexity.
+
+
+[_Burak İlkay Akgün_](./Burak-İlkay-Akgün)

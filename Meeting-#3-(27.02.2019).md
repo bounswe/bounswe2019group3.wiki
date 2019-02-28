@@ -44,5 +44,5 @@
 | 5 | Creating the first scenario and mock-up | Orkan | 03.03.19 |
 | 6 | Creating the second scenario and mock-up | Cihat, Mert | 03.03.19 |
 | 7 | Creating the third scenario and mock-up | Bartu, Egemen | 03.03.19 |
-| 8 | Updating the requirements | İlkay | |
+| 8 | Updating the requirements | İlkay | 28.02.19 |
 | 9 | Updating the communication plan | Samet | 03.03.19 |

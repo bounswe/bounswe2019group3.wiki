@@ -22,7 +22,7 @@
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-Guests can register with their e-mail, pick an unique username and password. No social plugin is required.
+Users can register with their e-mail, pick an unique username and password or can continue as guest. No social plugin is required.
 ###### 1.1.1.2 Login
 Registered users login by entering their username/e-mail and password. Logged in users can use the platform's features. If username,e-mail or password is not entered correctly an error message will show up. 
 ##### 1.1.2 Multi-Language Selection
@@ -43,6 +43,16 @@ A learner should reach the materials and exercises of a language that are for th
 ##### 1.1.5 Consultance for Writing Exercises
 The system should recommend experts to the learner based on the level of the learner. A learner should be able to choose to which expert he/she wants to consult and upload his/her writing exercises to get feedback.
 ##### 1.1.6 User Profiles 
+###### 1.1.6.1 Username
+Users should be able to use their username that picked while registering or be able to change existing username.
+###### 1.1.6.2 Progress in the languages
+Users' progress in the languages should be able to seen by themselves or other users. 
+###### 1.1.6.3 Rating
+Experts' rating in terms of average response time, appreciation by users should be able to seen other users.
+###### 1.1.6.4 Avatar 
+Users should be able to change their own avatars.
+###### 1.1.6.5 Bio
+Users should be able to add some information about their biography.
 ##### 1.1.7 Annotation for Writing Exercises
 Both learners and experts should be able to annotate on the uploaded writing exercises.
 ##### 1.1.8 New Materials
@@ -51,31 +61,52 @@ Experienced users should be able to upload new learning materials and exercises.
 ###### 1.1.8.2 Approving New Material
 Added new materials should be evaluated by the experts of the corresponding language. Approved materials will be integrated into the system.
 ##### 1.1.9 Messaging
+###### 1.1.9.1 Sending chat request to experts or other users
+Users should be able to  send chat request to other users or experts of the language that user want to learn.
+###### 1.1.9.2 Accepting the received chat request
+Users should be able to accept the chat request that received from other users. 
 ##### 1.1.10 Search
+###### 1.1.10.1 Advanced searching
+Users should be able to do advanced search to filter the content by topic, difficulty, scope and tag.
+###### 1.1.10.2 Basic searching
+Users should be able to do basic search by using keywords.
 
 
 #### 1.2 System Requirements
 ##### 1.2.1 Level Determination
 ###### 1.2.1.1 Level Determination for New Users
+System should provide a test to new users to determine their level of knowledge about language. 
 ###### 1.2.1.2 Level Determination for Users
+System should provide a test to users after completing certain amount exercises or any arbitrary time that is choosen by user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
+System should automatically grade exercises(except writing) and should be capable of highlighting the correct answer if the provided one by the user is wrong.
 ##### 1.2.3 Language Expert Recommendation
+System should provide recommendation to learners about experts.
 ##### 1.2.4 Progress Statistics
+System should provide statistics about completed/uncompleted exercises, achievement.
 ##### 1.2.5 Expert Determination
+System should provide a proficiency test to users that want to become an expert on any language.
 
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements
-* **2.1.1** The platform and the materials should be accessible at any time, from anywhere.
-
+The platform and the materials should be accessible at any time, from anywhere.
 #### 2.2 Portability Requirements
-* **2.2.1** The Web application should be usable with the Modern Web Browsers on Mobile, Tablet, and Desktop devices. 
-* **2.2.2** The Android Application should be usable with the latest version of the Android Mobile Operating System.
-* **2.2.3** The API Application should be deployable on a remote and manually configurable remote server. Using Amazon EC2 or DigitalOcean for this purpose is strongly recommended.
+##### 2.2.1 Web application
+The Web application should be usable with the Modern Web Browsers on Mobile, Tablet, and Desktop devices. 
+##### 2.2.2 Android
+The Android Application should be usable with the latest version of the Android Mobile Operating System.
+##### 2.2.3 API 
+The API Application should be deployable on a remote and manually configurable remote server. Using Amazon EC2 or DigitalOcean for this purpose is strongly recommended.
 #### 2.3 Performance Requirements
+System should response to any request in 5 seconds at most.
 #### 2.4 Security Requirements
+##### 2.4.1 Encryption
+System should encrypt the traffic by using HTTPS.
+##### 2.4.2 Password
+System should force the users to pick at least six characters long password.
 #### 2.5 Privacy Requirements
-* The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
+The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms should be respected and considered.
 #### 2.6 Standards
 * W3C Web Annotation Data Model should be used for Annotation.
 * The implementation of this system should follow the standards introduced by the World Wide Web Consortium (W3C). 

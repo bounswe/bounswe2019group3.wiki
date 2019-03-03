@@ -7,7 +7,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Requirement Questions](./Requirement-Questions)
 
 ## Mockups
-* [Scenario 2](./Scenario-2
+* [Scenario 2](./Scenario-2)
 
 ## [Communication Plan](./Communication-Plan)
 

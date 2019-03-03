@@ -6,6 +6,8 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Requirements](./Requirements)
 * [Requirement Questions](./Requirement-Questions)
 
+## Mockups
+
 ## [Communication Plan](./Communication-Plan)
 
 ## [Meeting Notes](./Meetings)

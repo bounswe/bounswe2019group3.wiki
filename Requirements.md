@@ -58,8 +58,8 @@ Experts' rating in terms of average response time, appreciation by users shall b
 * **1.1.6.4.2** Users should be able to change their own avatars.
 ###### 1.1.6.5 Bio
 Users should be able to add some information about their biography.
-##### 1.1.7 Annotation for Writing Exercises
-Both learners and experts shall be able to annotate on the uploaded writing exercises.
+##### 1.1.7 Annotation
+Users shall be able to annotate texts or images within the system.
 ##### 1.1.8 New Materials
 * **1.1.8.1** Experienced users shall be able to upload new learning materials and exercises.
 * **1.1.8.2** Newly-added materials shall be evaluated by the experts of the corresponding language. 

@@ -72,7 +72,6 @@ Users shall be able to annotate texts or images within the system.
 ##### 1.1.10 Search
 * **1.1.10.1** Users shall be able to do a basic search by using keywords.
 * **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
-* **1.1.10.3** Users shall be able to do a semantic search.
 
 
 #### 1.2 System Requirements
@@ -90,7 +89,8 @@ The system shall recommend experts to the learner based on the level of the lear
 The system shall provide statistics about completed/uncompleted exercises, achievement.
 ##### 1.2.5 Expert Determination
 The system shall provide a proficiency test to users that want to become an expert on any language.
-
+##### 1.2.6 Semantic Searching
+The system shall provide semantic searching mechanism.
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements

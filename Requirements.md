@@ -72,6 +72,7 @@ Users shall be able to annotate texts or images within the system.
 ##### 1.1.10 Search
 * **1.1.10.1** Users shall be able to do a basic search by using keywords.
 * **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
+* **1.1.10.3** Users shall be able to do a semantic search.
 
 
 #### 1.2 System Requirements

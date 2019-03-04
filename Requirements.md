@@ -22,54 +22,56 @@
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-Users shall register with their e-mail, pick a unique username and password or can continue as a guest. No social plugin is required.
+Users shall register with their e-mail, pick a unique username and password or can continue as a guest.
 ###### 1.1.1.2 Login
-Registered users log in by entering their username/e-mail and password. If username, e-mail or password is not entered correctly, an error message should be shown. 
+* **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
+* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message should be shown. 
 ##### 1.1.2 Multi-Language Selection
 A registered user shall be able to choose one or more languages for learning purposes or for experting.
 ##### 1.1.3 Access to Materials and Exercises
-###### 1.1.3.1 Listening 
-A learner shall be able to listen to materials according to his/her level and access the exercises related to the listening materials.
-###### 1.1.3.2 Reading
-A learner shall be able to access the reading materials according to his/her level and do the corresponding exercises.
-###### 1.1.3.3 Grammar
-A learner shall be able to access the grammar topics according to his/her level and do the corresponding exercises.
-###### 1.1.3.4 Vocabulary
-A learner shall be able to access the vocabulary materials according to his/her level and do the corresponding exercises.
-###### 1.1.3.5 Writing
-A learner shall be able to access how to write all types of texts.  
+* **1.1.3.1** A learner shall be able to listen to the materials according to his/her level.
+* **1.1.3.2** A learner shall be able to access the exercises related to the listening materials.
+* **1.1.3.3** A learner shall be able to access the reading materials according to his/her level.
+* **1.1.3.4** A learner shall be able to access the exercises related to the reading materials.
+* **1.1.3.5** A learner shall be able to access the grammar topics according to his/her level 
+* **1.1.3.6** A learner shall be able to access the exercises related to the grammar materials.
+* **1.1.3.7** A learner shall be able to access the vocabulary materials according to his/her level 
+* **1.1.3.8** A learner shall be able to access the exercises related to the vocabulary materials.
+* **1.1.3.9** A learner shall be able to access the writing materials.
+* **1.1.3.10** A learner shall be able to access the exercises related to the writing materials.
+* **1.1.3.11** A learner shall be able to upload handwritten writing exercises.
 ##### 1.1.4 Customized Access to Materials and Exercises
-A learner shall reach the materials and exercises that are for their current level and also should be able to reach materials and exercises of the lower levels.
+* **1.1.4.1** A learner shall reach the materials and exercises that are for their current level.
+* **1.1.4.2** A learner shall be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultancy for Writing Exercises
-The system shall recommend experts to the learner based on the level of the learner. A learner shall be able to choose to which expert he/she wants to consult and upload his/her writing exercises to get feedback.
+* **1.1.5.1** A learner shall be able to choose an expert from recommended experts in order to consult.  
+* **1.1.5.2** A learner shall be able to send his/her writing exercises to get feedback.
 ##### 1.1.6 User Profiles 
 ###### 1.1.6.1 Username
-Users shall be able to use their username that picked while registering or be able to change existing username.
+Username of a user shall be able to seen from User Profile of the user.
 ###### 1.1.6.2 Progress in the languages
 Users shall be able to see the progress of themselves or other users in the languages. 
 ###### 1.1.6.3 Rating
 Experts' rating in terms of average response time, appreciation by users shall be able to seen other users.
 ###### 1.1.6.4 Avatar 
-Users shall be able to change their own avatars.
+* **1.1.6.4.1** A user should have an avatar.
+* **1.1.6.4.2** Users should be able to change their own avatars.
 ###### 1.1.6.5 Bio
-Users shall be able to add some information about their biography.
+Users should be able to add some information about their biography.
 ##### 1.1.7 Annotation for Writing Exercises
 Both learners and experts shall be able to annotate on the uploaded writing exercises.
 ##### 1.1.8 New Materials
-###### 1.1.8.1 Adding New Materials
-Experienced users shall be able to upload new learning materials and exercises.
-###### 1.1.8.2 Approving New Material
-Added new materials shall be evaluated by the experts of the corresponding language. Approved materials shall be integrated into the system.
+* **1.1.8.1** Experienced users shall be able to upload new learning materials and exercises.
+* **1.1.8.2** Newly-added materials shall be evaluated by the experts of the corresponding language. 
+* **1.1.8.3** Approved materials shall be integrated into the system.
 ##### 1.1.9 Messaging
-###### 1.1.9.1 Sending chat request to experts or other users
-Users shall be able to send a chat request to other users or experts of the language that user want to learn.
-###### 1.1.9.2 Accepting the received chat request
-Users shall be able to accept the chat request received from other users. 
+* **1.1.9.1** Users shall be able to send a chat request to other users or experts of the language that user want to learn.
+* **1.1.9.2** Users shall be able to accept the chat request received from other users.
+* **1.1.9.3** Users shall be able to send text messages to other users.
+* **1.1.9.4** Users shall be able to receive text messages from other users.
 ##### 1.1.10 Search
-###### 1.1.10.1 Advanced searching
-Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
-###### 1.1.10.2 Basic searching
-Users shall be able to do a basic search by using keywords.
+* **1.1.10.1** Users shall be able to do a basic search by using keywords.
+* **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
 
 
 #### 1.2 System Requirements
@@ -79,9 +81,10 @@ The system shall provide a test to new users to determine their level of knowled
 ###### 1.2.1.2 Level Determination for Users
 The system shall provide a test to users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
-The system shall automatically grade exercises(except writing) and should be capable of highlighting the correct answer if the provided one by the user is wrong.
+* **1.2.2.1** The system shall automatically grade exercises except writing exercises 
+* **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
 ##### 1.2.3 Language Expert Recommendation
-The system shall recommend experts to learners.
+The system shall recommend experts to the learner based on the level of the learner.
 ##### 1.2.4 Progress Statistics
 The system shall provide statistics about completed/uncompleted exercises, achievement.
 ##### 1.2.5 Expert Determination
@@ -97,7 +100,8 @@ The Web application should be usable with the Modern Web Browsers on Mobile, Tab
 ##### 2.2.2 Android
 The Android Application should be usable with the latest version of the Android Mobile Operating System.
 ##### 2.2.3 API 
-The API Application shall be deployable on a remote and manually configurable remote server. The remote server should be Amazon EC2 or DigitalOcean.
+* **2.2.3.1** The API Application shall be deployable on a remote and manually configurable remote server. 
+* **2.2.3.2** The API Application should be deployed to Amazon EC2 or DigitalOcean remote server.
 #### 2.3 Performance Requirements
 The system should respond to any request in 5 seconds at most.
 #### 2.4 Security Requirements
@@ -108,6 +112,6 @@ The system should force the users to pick at least six characters long password.
 #### 2.5 Privacy Requirements
 The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms shall be respected and considered.
 #### 2.6 Standards
-* W3C Web Annotation Data Model shall be used for Annotation.
-* The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C). 
-* Any related software standards shall be followed.
+* **2.6.1** W3C Web Annotation Data Model shall be used for Annotation.
+* **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C). 
+* **2.6.3**  Any related software standards shall be followed.

@@ -104,8 +104,8 @@ The platform and the materials should be accessible at any time, from anywhere.
 * **2.2.1.5** The Web application should support Microsoft Edge and later.
 * **2.2.1.6** The Web application should support Apple Safari 8 and later.
 * **2.2.1.7** The Web application shall support desktop devices.
-* **2.2.1.8** The Web application should support mobile devices.
-* **2.2.1.9** The Web application should support tablet devices.
+* **2.2.1.8** The Web application should support mobile devices through responsive design.
+* **2.2.1.9** The Web application should support tablet devices through responsive design.
 ##### 2.2.2 Android
 * **2.2.2.1** The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.
 * **2.2.2.2** The Android Application should support Android 4.4: KitKat and later in order to support older devices.

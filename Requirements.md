@@ -97,9 +97,18 @@ The system shall provide semantic searching mechanism.
 The platform and the materials should be accessible at any time, from anywhere.
 #### 2.2 Portability Requirements
 ##### 2.2.1 Web application
-The Web application should be usable with the Modern Web Browsers on Mobile, Tablet, and Desktop devices. 
+* **2.2.1.1** The Web application shall support Google Chrome 48 and later.
+* **2.2.1.2** The Web application should support Google Chrome 32 and later.
+* **2.2.1.3** The Web application should support Mozilla Firefox 27 and later.
+* **2.2.1.4** The Web application should support Opera 19 and later.
+* **2.2.1.5** The Web application should support Microsoft Edge and later.
+* **2.2.1.6** The Web application should support Apple Safari 8 and later.
+* **2.2.1.7** The Web application shall support desktop devices.
+* **2.2.1.8** The Web application should support mobile devices.
+* **2.2.1.9** The Web application should support tablet devices.
 ##### 2.2.2 Android
-The Android Application should be usable with the latest version of the Android Mobile Operating System.
+* **2.2.2.1** The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.
+* **2.2.2.2** The Android Application should support Android 4.4: KitKat and later in order to support older devices.
 ##### 2.2.3 API 
 * **2.2.3.1** The API Application shall be deployable on a remote and manually configurable remote server. 
 * **2.2.3.2** The API Application should be deployed to Amazon EC2 or DigitalOcean remote server.

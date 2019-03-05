@@ -104,8 +104,8 @@ The platform and the materials should be accessible at any time, from anywhere.
 * **2.2.1.5** The Web application should support Microsoft Edge and later.
 * **2.2.1.6** The Web application should support Apple Safari 8 and later.
 * **2.2.1.7** The Web application shall support desktop devices.
-* **2.2.1.8** The Web application should support mobile devices through responsive design.
-* **2.2.1.9** The Web application should support tablet devices through responsive design.
+* **2.2.1.8** The Web application should support mobile devices by responsive design.
+* **2.2.1.9** The Web application should support tablet devices by responsive design.
 ##### 2.2.2 Android
 * **2.2.2.1** The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.
 * **2.2.2.2** The Android Application should support Android 4.4: KitKat and later in order to support older devices.
@@ -123,5 +123,4 @@ The system should force the users to pick at least six characters long password.
 The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms shall be respected and considered.
 #### 2.6 Standards
 * **2.6.1** W3C Web Annotation Data Model shall be used for Annotation.
-* **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C). 
-* **2.6.3**  Any related software standards shall be followed.
+* **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).

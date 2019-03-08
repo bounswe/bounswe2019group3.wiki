@@ -43,4 +43,4 @@
 | 8 | Creating the first scenario and mock-up | Orkan | 09.03.19 |
 | 9 | Creating the third scenario and mock-up | Bartu, Egemen | 09.03.19 |
 | 10 | Improving the second scenario and mock-up | Cihat, Mert | 09.03.19 |
-| 11 | Improving the Requirements page | Everyone   | 09.03.19 |
+| 11 | Improving the Requirements page | Samet   | 09.03.19 |

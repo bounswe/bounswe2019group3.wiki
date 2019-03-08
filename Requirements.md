@@ -1,15 +1,7 @@
 ## Glossary
-* **Learner / Student:** a user whose purpose is to learn from the platform 
-   * A learner can be an expert for another language.
-   * A learner can contact an expert via writing exercises.
-   * A learner can rate/comment an expert during/after communication.
-   * A learner can message a user after sending a message request.
-* **Expert / Language Expert:** A user whose purpose is to provide an expert skill or knowledge in one or more languages
-   * An expert can be a learner for another language.
-   * An expert can communicate a learner via writing exercises if the learner chooses them.
-   * An expert can rate/comment a learner during/after communication.
-   * An expert can message a user after sending a message request.
-* **Admin:** a user whose purpose is to keep the platform intact
+* **User:** a person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
+* **Guest User:** a person who have not logged in or registered yet
+* **Admin:** a person whose purpose is to keep the platform intact
 * **The platform:** the product with its whole functionality
 * **Web Application:** a software which provides a user interface to browse the content on a Web Browser
 * **Android Application:** a software which provides a user interface to browse the content on Android Mobile Operating System without using a Web Browser
@@ -22,37 +14,41 @@
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-Users shall register with their e-mail, pick a unique username and password or can continue as a guest.
+Users shall register with their e-mail, pick a unique username and password or can continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
 * **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message should be shown. 
 ##### 1.1.2 Multi-Language Selection
-A registered user shall be able to choose one or more languages for learning purposes or for experting.
+A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
 ##### 1.1.3 Access to Materials and Exercises
-* **1.1.3.1** A learner shall be able to listen to the materials according to his/her level.
-* **1.1.3.2** A learner shall be able to access the exercises related to the listening materials.
-* **1.1.3.3** A learner shall be able to access the reading materials according to his/her level.
-* **1.1.3.4** A learner shall be able to access the exercises related to the reading materials.
-* **1.1.3.5** A learner shall be able to access the grammar topics according to his/her level 
-* **1.1.3.6** A learner shall be able to access the exercises related to the grammar materials.
-* **1.1.3.7** A learner shall be able to access the vocabulary materials according to his/her level 
-* **1.1.3.8** A learner shall be able to access the exercises related to the vocabulary materials.
-* **1.1.3.9** A learner shall be able to access the writing materials.
-* **1.1.3.10** A learner shall be able to access the exercises related to the writing materials.
-* **1.1.3.11** A learner shall be able to upload handwritten writing exercises.
+* **1.1.3.1** A user shall be able to access the listening materials according to his/her level.
+* **1.1.3.2** A user shall be able to access the exercises related to the listening materials.
+* **1.1.3.3** A user shall be able to access the reading materials according to his/her level.
+* **1.1.3.4** A user shall be able to access the exercises related to the reading materials.
+* **1.1.3.5** A user shall be able to access the grammar topics according to his/her level 
+* **1.1.3.6** A user shall be able to access the exercises related to the grammar materials.
+* **1.1.3.7** A user shall be able to access the vocabulary materials according to his/her level 
+* **1.1.3.8** A user shall be able to access the exercises related to the vocabulary materials.
+* **1.1.3.9** A user shall be able to access the writing materials.
+* **1.1.3.10** A user shall be able to access the exercises related to the writing materials.
+* **1.1.3.11** A user shall be able to upload handwritten writing exercises.
+* **1.1.3.12** A guest user shall be able to access to a directory of listening materials categorized by language level.
+* **1.1.3.13** A guest user shall be able to access to a directory of reading materials categorized by language level.
+* **1.1.3.14** A guest user shall be able to access to a directory of grammar materials categorized by language level.
+* **1.1.3.15** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
 ##### 1.1.4 Customized Access to Materials and Exercises
-* **1.1.4.1** A learner shall reach the materials and exercises that are for their current level.
-* **1.1.4.2** A learner shall be able to reach materials and exercises of the lower levels.
+* **1.1.4.1** A user shall reach the materials and exercises that are for their current level.
+* **1.1.4.2** A user shall be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultancy for Writing Exercises
-* **1.1.5.1** A learner shall be able to choose an expert from recommended experts in order to consult.  
-* **1.1.5.2** A learner shall be able to send his/her writing exercises to get feedback.
+* **1.1.5.1** A user shall be able to choose a proficient user from the recommended list of proficient users in order to consult.  
+* **1.1.5.2** A user shall be able to send his/her writing exercises to other users who are proficient in order to get feedback.
 ##### 1.1.6 User Profiles 
 ###### 1.1.6.1 Username
-Username of a user shall be able to seen from User Profile of the user.
+Username of a user shall be able to seen from the profile of the user.
 ###### 1.1.6.2 Progress in the languages
 Users shall be able to see the progress of themselves or other users in the languages. 
 ###### 1.1.6.3 Rating
-Experts' rating in terms of average response time, appreciation by users shall be able to seen other users.
+User's rating in terms of average response time, appreciation by users shall be able to seen other users.
 ###### 1.1.6.4 Avatar 
 * **1.1.6.4.1** A user should have an avatar.
 * **1.1.6.4.2** Users should be able to change their own avatars.
@@ -61,11 +57,11 @@ Users should be able to add some information about their biography.
 ##### 1.1.7 Annotation
 Users shall be able to annotate texts or images within the system.
 ##### 1.1.8 New Materials
-* **1.1.8.1** Experienced users shall be able to upload new learning materials and exercises.
-* **1.1.8.2** Newly-added materials shall be evaluated by the experts of the corresponding language. 
+* **1.1.8.1** Users who are proficient in the corresponding language shall be able to upload new learning materials and exercises.
+* **1.1.8.2** Newly-added materials shall be evaluated by other proficient users of the corresponding language. 
 * **1.1.8.3** Approved materials shall be integrated into the system.
 ##### 1.1.9 Messaging
-* **1.1.9.1** Users shall be able to send a chat request to other users or experts of the language that user want to learn.
+* **1.1.9.1** Users shall be able to send a chat request to other users who are proficient in the corresponding language that user want to learn.
 * **1.1.9.2** Users shall be able to accept the chat request received from other users.
 * **1.1.9.3** Users shall be able to send text messages to other users.
 * **1.1.9.4** Users shall be able to receive text messages from other users.
@@ -81,16 +77,16 @@ The system shall provide a test to new users to determine their level of knowled
 ###### 1.2.1.2 Level Determination for Users
 The system shall provide a test to users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
-* **1.2.2.1** The system shall automatically grade exercises except writing exercises 
+* **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
 * **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
-##### 1.2.3 Language Expert Recommendation
-The system shall recommend experts to the learner based on the level of the learner.
+##### 1.2.3 Proficient User Recommendation
+The system shall recommend users who are proficient in the corresponding language to a user based on the level of the user.
 ##### 1.2.4 Progress Statistics
 The system shall provide statistics about completed/uncompleted exercises, achievement.
 ##### 1.2.5 Expert Determination
 The system shall provide a proficiency test to users that want to become an expert on any language.
 ##### 1.2.6 Semantic Searching
-The system shall provide semantic searching mechanism.
+The system shall provide a semantic searching mechanism.
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements

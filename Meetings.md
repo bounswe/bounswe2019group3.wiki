@@ -6,6 +6,7 @@ Here is the list of notes we take on our meetings.
 * [Meeting #1 (13.02.2019)](./Meeting-%231-(13.02.2019))
 * [Meeting #2 (20.02.2019)](./Meeting-%232--(-20.02.19-))
 * [Meeting #3 (27.02.2019)](./Meeting-%233-(27.02.2019))
+* [Meeting #4 (06.03.2019)](./Meeting-%234-(06.03.2019))
 
 
 ### Meeting note template

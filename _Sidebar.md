@@ -3,9 +3,9 @@
 ## Project: Language Learning Platform
 * [Requirements](./Requirements)
 * [Requirement Questions](./Requirement-Questions)
-
-## Mockups
-* [Scenario 2](./Scenario-2)
+* [User Scenarios](./User-Scenarios)
+* [Mock-Ups](./Mock-Ups)
+* [Use Case Diagram](./Use-Case-Diagram)
 
 ## [Communication Plan](./Communication-Plan)
 

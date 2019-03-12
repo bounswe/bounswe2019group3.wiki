@@ -17,7 +17,9 @@
 A guest user shall register with their e-mail, pick a unique username and password or can continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
-* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message is shown. 
+* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message is shown.
+###### 1.1.1.3 Guest User
+* **1.1.1.3.1** A guest user shall access limited material, in order to get whole material, he/she must register first.
 ##### 1.1.2 Multi-Language Selection
 A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
 ##### 1.1.3 Access to Materials and Exercises
@@ -70,8 +72,9 @@ Users shall be able to annotate texts or images within the system.
 ##### 1.1.10 Search
 * **1.1.10.1** Users shall be able to do a basic search by using keywords.
 * **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
-
-
+##### 1.1.11 Report Harrasment
+* **1.1.11.1** Users should be able to report disturbing behavioral acts.
+* **1.1.11.2** Users should be able to report materials, if they contain racist insultions or inappropriate contents.
 #### 1.2 System Requirements
 ##### 1.2.1 Level Determination
 ###### 1.2.1.1 Level Determination for New Users
@@ -89,6 +92,9 @@ The system shall provide statistics about completed/uncompleted exercises, achie
 The system shall provide a proficiency test to users that want to become an expert on any language.
 ##### 1.2.6 Semantic Searching
 The system shall provide a semantic searching mechanism.
+##### 1.2.7 Admin
+* **1.2.7.1** The system shall have some admins who are responsible of reports.
+* **1.2.7.2** An admin shall evaluate the report that come from the users.
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements

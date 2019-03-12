@@ -8,7 +8,7 @@ Mert Kara is a freshman student and studying Computer Engineering. He has a dece
 
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock1.png)
 
-2. Mert selects a language to learn.
+2. Mert chooses to learn French.
 
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock2.png)
 

@@ -17,25 +17,27 @@
 A guest user shall register with their e-mail, pick a unique username and password or can continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
-* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message should be shown. 
+* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message is shown. 
 ##### 1.1.2 Multi-Language Selection
 A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
 ##### 1.1.3 Access to Materials and Exercises
-* **1.1.3.1** A user shall be able to access the listening materials according to his/her level.
-* **1.1.3.2** A user shall be able to access the exercises related to the listening materials.
-* **1.1.3.3** A user shall be able to access the reading materials according to his/her level.
-* **1.1.3.4** A user shall be able to access the exercises related to the reading materials.
-* **1.1.3.5** A user shall be able to access the grammar topics according to his/her level 
-* **1.1.3.6** A user shall be able to access the exercises related to the grammar materials.
-* **1.1.3.7** A user shall be able to access the vocabulary materials according to his/her level 
-* **1.1.3.8** A user shall be able to access the exercises related to the vocabulary materials.
-* **1.1.3.9** A user shall be able to access the writing materials.
-* **1.1.3.10** A user shall be able to access the exercises related to the writing materials.
-* **1.1.3.11** A user shall be able to upload handwritten writing exercises.
-* **1.1.3.12** A guest user shall be able to access to a directory of listening materials categorized by language level.
-* **1.1.3.13** A guest user shall be able to access to a directory of reading materials categorized by language level.
-* **1.1.3.14** A guest user shall be able to access to a directory of grammar materials categorized by language level.
-* **1.1.3.15** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
+###### 1.1.3.1 Registered User
+* **1.1.3.1.1** A registered user shall be able to access the listening materials according to his/her level.
+* **1.1.3.1.2** A registered user shall be able to access the exercises related to the listening materials.
+* **1.1.3.1.3** A registered user shall be able to access the reading materials according to his/her level.
+* **1.1.3.1.4** A registered user shall be able to access the exercises related to the reading materials.
+* **1.1.3.1.5** A registered user shall be able to access the grammar topics according to his/her level 
+* **1.1.3.1.6** A registered user shall be able to access the exercises related to the grammar materials.
+* **1.1.3.1.7** A registered user shall be able to access the vocabulary materials according to his/her level 
+* **1.1.3.1.8** A registered user shall be able to access the exercises related to the vocabulary materials.
+* **1.1.3.1.9** A registered user shall be able to access the writing materials.
+* **1.1.3.1.10** A registered user shall be able to access the exercises related to the writing materials.
+* **1.1.3.1.11** A registered user shall be able to upload handwritten writing exercises.
+###### 1.1.3.2 Guest User
+* **1.1.3.2.1** A guest user shall be able to access to a directory of listening materials categorized by language level.
+* **1.1.3.2.2** A guest user shall be able to access to a directory of reading materials categorized by language level.
+* **1.1.3.2.3** A guest user shall be able to access to a directory of grammar materials categorized by language level.
+* **1.1.3.2.4** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
 ##### 1.1.4 Customized Access to Materials and Exercises
 * **1.1.4.1** A user shall reach the materials and exercises that are for their current level.
 * **1.1.4.2** A user shall be able to reach materials and exercises of the lower levels.

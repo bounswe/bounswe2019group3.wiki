@@ -42,11 +42,11 @@ Jekyll is a simple, blog-aware, static site generator perfect for personal, proj
 
 [_Burak İlkay Akgün_](./Burak-İlkay-Akgün)
 
-## [MyEtherWallet](https://github.com/MyEtherWallet)
+### [MyEtherWallet](https://github.com/MyEtherWallet)
 
 
 This repository is maintaining lists of fake or malicious URLs, addresses etc. It is easy to follow these URLs and addresses because in the repository there are categories like addresses, contracts, tokens, urls and guides for each of them that clarifies how to conribute to these categories which makes this repository  easy to use for everyone who has Github account.
 
 
-[Hilal Demir](https://github.com/hilal-demir)
+[_Hilal Demir_](https://github.com/hilal-demir)
 ***

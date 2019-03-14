@@ -8,6 +8,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [User Scenarios](./User-Scenarios)
 * [Mock-Ups](./Mock-Ups)
 * [Use Case Diagram](./Use-Case-Diagram)
+* [Class Diagram](./Class-Diagram)
 
 ## [Communication Plan](./Communication-Plan)
 

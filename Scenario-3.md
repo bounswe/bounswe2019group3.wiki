@@ -1,3 +1,6 @@
+## Preconditions
+* Mert already has a registered account.
+* He took a level determination test and placed in his appropriate level.
 
 Mert Kara is a freshman student and studying Computer Engineering. He has a decent English, but he wants to learn French since he wants to work in France in the future. He uses his smartphone to learn French while he uses Metrobus everyday to go to his school. He is mostly interested in vocabulary for the time being.
 

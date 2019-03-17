@@ -7,5 +7,5 @@ Mert is a freshman student in Bogazici University who studies Computer Engineeri
 ## Acceptance Criteria
 * 1.1.3.1.7 - A registered user shall be able to access the vocabulary materials according to his/her level
 * 1.1.3.1.8 - A registered user shall be able to access the exercises related to the vocabulary materials.
-* 1.2.4 - Progress Statistic The system shall provide statistics about completed/uncompleted exercises, achievement.
-* 2.1 - Availability Requirements The platform and the materials should be accessible at any time, from anywhere.
+* 1.2.4 - The system shall provide statistics about completed/uncompleted exercises, achievement.
+* 2.1 - The platform and the materials should be accessible at any time, from anywhere.

@@ -7,6 +7,7 @@
 * [Mock-Ups](./Mock-Ups)
 * [Use Case Diagram](./Use-Case-Diagram)
 * [Class Diagram](./Class-Diagram)
+* [Sequence Diagrams](./Sequence-Diagrams)
 
 
 ## [Communication Plan](./Communication-Plan)

@@ -5,7 +5,7 @@
 ## Persona
 
 
-Cihat is a 20 years old student who studies at Boğaziçi University. He likes to meet new people. He plays football, volleyball, tennis, exacly any kind of sport. He loves chess. He wants to get high grade on TOEFL exam, because he wants to go England for master’s degree on computer engineering. Everything is fine, however he has some minor problems about his essays. He needs some corrections on his essays. He made a research about where he can make his essays graded. Then, he found a our program. In our program he can send his essays and get feedback from the experts of that language. It sounds good for him. He send his first essay to one of our best experts.
+Cihat is a 20 years old student who studies at Boğaziçi University. He likes to meet new people. He plays football, volleyball, tennis, exacly any kind of sport. He loves chess. He wants to get high grade on TOEFL exam, because he wants to go England for master’s degree on computer engineering. Everything is fine, however he has some minor problems about his essays. He needs some corrections on his essays. He made a research about where he can make his essays graded. Then, he found our program. In our program he can send his essays and get feedback from the experts of that language. It sounds good for him. He send his first essay to one of our best experts.
 
 ## User Stories
 

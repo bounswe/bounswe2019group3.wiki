@@ -34,3 +34,4 @@
 * [Bartu Ören](./Bartu-Ören)
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
 * [Sabri Bayrakdar](./Sabri-Bayrakdar)
+* [Hilal Demir](./Hilal-Demir)

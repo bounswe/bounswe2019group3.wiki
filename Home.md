@@ -36,3 +36,4 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Bartu Ören](./Bartu-Ören)
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
 * [Sabri Bayrakdar](./Sabri-Bayrakdar)
+* [Hilal Demir](./Hilal-Demir)

@@ -50,3 +50,7 @@ This repository is maintaining lists of fake or malicious URLs, addresses etc. I
 
 [_Hilal Demir_](https://github.com/hilal-demir)
 ***
+### [Subsync](https://github.com/smacke/subsync)
+Subsync is a tool which syncs your subtitles with your video automatically. It discretizes video and subtitles into a time window of 10 ms then determines whether video contains any speech. Comparing two strings from the subtitles and the video, they are synched.
+
+[Bartu Ören](./Bartu-Ören)

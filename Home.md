@@ -21,6 +21,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Meeting #4 (06.03.2019)](./Meeting-%234-(06.03.2019))
 * [Meeting #5 (13.03.2019)](./Meeting-%235-(13.03.2019))
 * [Meeting #6 (20.03.2019)](./Meeting-%236-(20.03.2019))
+* [Meeting #7 (27.03.2019)](./Meeting-%237-(27.03.2019))
 
 
 ## [GitHub Research](./GitHub-Research)

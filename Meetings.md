@@ -8,6 +8,8 @@ Here is the list of notes we take on our meetings.
 * [Meeting #3 (27.02.2019)](./Meeting-%233-(27.02.2019))
 * [Meeting #4 (06.03.2019)](./Meeting-%234-(06.03.2019))
 * [Meeting #5 (13.03.2019)](./Meeting-%235-(13.03.2019))
+* [Meeting #6 (20.03.2019)](./Meeting-%236-(20.03.2019))
+* [Meeting #7 (27.03.2019)](./Meeting-%237-(27.03.2019))
 
 
 

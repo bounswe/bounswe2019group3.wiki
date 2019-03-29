@@ -46,7 +46,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 |Bartu Ören| write contribute here... |
 |Ahmet Mert Tahran| write contribute here...|
 |Sabri Bayrakdar| write contribute here... |
-|Hilal Demir| write contribute here... |
+|Hilal Demir| I did some of the sequence diagrams and updated all of them according to feedbacks |
 
 ## Communication Plan
 Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Communicator |

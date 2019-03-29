@@ -10,7 +10,12 @@ Güzel readme
 1 paragraph
 
 ## List and status of deliverables
---DOONE-- Table
+| Name  | Delivery Date| Delivered| 
+|:---:| :------: | :---: | 
+| Requeriments | Februay 25,2019 |  :white_check_mark:| 
+| User Stories & Mockups | March 4,2019|:white_check_mark:|
+| Usercase Diagrams  | March 11,2019| :white_check_mark:| 
+| Design Diagrams  | March 18,2019| :white_check_mark:|
 
 ## Evaluation of the status of deliverables and its impact on your project plan
 ###Requirement

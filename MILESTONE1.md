@@ -25,9 +25,11 @@ Güzel readme
 ####State
 
 ## A summary of work done by each team member (in tabular format)
+| Team Member | Contributes| 
+|---| :------: |
+|:---:| :------: |
+|:---:| :------: |
 
-
---DONE----
 ## Communication plan
 
 ## Requirements and mockups

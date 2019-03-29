@@ -27,8 +27,17 @@ Güzel readme
 ## A summary of work done by each team member (in tabular format)
 | Team Member | Contributes| 
 |---| :------: |
-|:---:| :------: |
-|:---:| :------: |
+|Burak İlkay Akgün| write contribute here... |
+|Orkan Akısü| write contribute here... |
+|Samet Demir| write contribute here... |
+|Muhammet Ekrem Gezgen| write contribute here... |
+|Yağmur Kahyaoğlu| write contribute here... |
+|Egemen Kaplan| write contribute here... |
+|Cihat Kapusuz| write contribute here... |
+|Bartu Ören| write contribute here... |
+|Ahmet Mert Tahran| write contribute here...|
+|Sabri Bayrakdar| write contribute here... |
+|Hilal Demir| write contribute here... |
 
 ## Communication plan
 

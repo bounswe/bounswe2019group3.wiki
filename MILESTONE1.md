@@ -2,8 +2,8 @@
 
 ## Exec Summary:
 ### Introduction
-1 paragraph
-Güzel readme
+Apex Linguae is a platform which people can learn new languages and people can help others to learn new languages. Apex Linguage provides materials about grammar, reading, listening and writing on which language user wants to work on. Apex Linguae has materials and exercises in Turkish, English, Chinese and so on. Users can be an expert on some languages and they can help the other users about the language that they are an expert. This platform allows these two actions in one interface. In this platform people can improve their daily language skills with the other users via chat. Apex Linguae can be accessed from anywhere, anytime. 
+
 ### Current Status
 2 pars
 ### Next

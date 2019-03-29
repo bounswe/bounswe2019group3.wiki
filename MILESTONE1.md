@@ -1,13 +1,15 @@
 # Milestone 1
 
-## Exec Summary:
+## Executive Summary
+
 ### Introduction
 Apex Linguae is a platform which people can learn new languages and people can help others to learn new languages. Apex Linguage provides materials about grammar, reading, listening and writing on which language user wants to work on. Apex Linguae has materials and exercises in Turkish, English, Chinese and so on. Users can be an expert on some languages and they can help the other users about the language that they are an expert. Users can rate other users, in that way users can distinguish helpful ones from the others, so they can utilize their efficiency. This platform allows these two actions in one interface. In this platform people can improve their daily language skills with the other users via chat. Apex Linguae can be accessed from anywhere, anytime. 
 
 ### Current Status
 2 pars
-### Next
-1 paragraph
+
+### Ahead of Us
+From this point on, we are planning to increase the communication between us and focus on division of tasks and control of these tasks by other team members. We plan to organize the work and estimate the real time progress so that when we begin to implement this project we see where we are and where are we going to. We cannot wait to use our theoratical knowledge we got from this course in the next course and start to implement the project’s platform, it’s backend, web app and etc. We hope to create a product that everyone loves and uses.
 
 ## List and status of deliverables
 | Name  | Delivery Date| Delivered| 
@@ -18,11 +20,18 @@ Apex Linguae is a platform which people can learn new languages and people can h
 | Design Diagrams  | March 18,2019| :white_check_mark:|
 
 ## Evaluation of the status of deliverables and its impact on your project plan
-###Requirement
-###Stories&mockups
-###Diagrams
-####Usercase
-####State
+
+### Requirement
+
+### Stories&mockups
+
+### Diagrams
+
+#### Sequence Diagrams
+We designed sequence diagrams as a team and stayed well communicated during the process. Whenever a diagram is updated we kept in mind that it is contolled by another teammate and gets approval. After the feedback adjustments, we think that the final diagrams are satisfactory and thanks to that we have a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
+### Usercase
+
+### State
 
 ## A summary of work done by each team member (in tabular format)
 | Team Member | Contributes| 

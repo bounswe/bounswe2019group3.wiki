@@ -39,8 +39,290 @@ Apex Linguae is a platform which people can learn new languages and people can h
 |Sabri Bayrakdar| write contribute here... |
 |Hilal Demir| write contribute here... |
 
-## Communication plan
+## Communication Plan
+Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Communicator |
+|:--------:|:--------:|:-------:|:---------:|:---------:|:---------:|
+|Every Member|Evaluation of Previous Work, General Discussion & Deciding What to Do Next|Face to Face|Boğaziçi Uni. BM Building|Every Wednesday @ 18.00 (GMT+3)| Group Communicator |
+|Every Member|General Communication|Asynchronous Online|Whatsapp|As Needed| Any Member|
+|Every Member|Keeping Track of Work|Asynchronous Online|GitHub Issues|As Needed|Any Member|
+|Customer & Group Members|Clarification of Project Details|Asynchronous Online| Piazza|As Needed| Custormer or Any Member|
 
-## Requirements and mockups
+### Customer
+* [Suzan Üsküdarlı](https://www.cmpe.boun.edu.tr/tr/people/suzan.uskudarli)
+* [Cihat Baktır](https://www.cmpe.boun.edu.tr/tr/people/ahmet-cihat.baktır)
 
-## Design
+### Group Communicator: [Orkan Akısü](./Orkan-Akısü)
+
+### Group Members
+* [Burak İlkay Akgün](./Burak-İlkay-Akgün)
+* [Orkan Akısü](./Orkan-Akısü) 
+* [Samet Demir](./Samet-Demir)
+* [Muhammet Ekrem Gezgen](./Muhammet-Ekrem-Gezgen)
+* [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)
+* [Egemen Kaplan](./Egemen-Kaplan)
+* [Cihat Kapusuz](./Cihat-Kapusuz)
+* [Bartu Ören](./Bartu-Ören)
+* [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
+
+## Requirements
+### Glossary
+* **User:** a person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
+* **Guest User:** a person who have not logged in or registered yet
+* **Admin:** a person whose purpose is to keep the platform intact
+* **The platform:** the product with its whole functionality
+* **Web Application:** a software which provides a user interface to browse the content on a Web Browser
+* **Android Application:** a software which provides a user interface to browse the content on Android Mobile Operating System without using a Web Browser
+* **API**: an Application Programming Interface
+* **API Application:** a software which provides necessary data to the user interface applications
+
+
+### Requirements
+### 1. Functional Requirements
+#### 1.1 User Requirements
+##### 1.1.1 Registration and Login
+###### 1.1.1.1 Registration
+A guest user shall register with their e-mail, pick a unique username and password or can continue as a guest user.
+###### 1.1.1.2 Login
+* **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
+* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message is shown.
+###### 1.1.1.3 Guest User
+* **1.1.1.3.1** A guest user shall access limited material, in order to get whole material, he/she must register first.
+##### 1.1.2 Multi-Language Selection
+A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
+##### 1.1.3 Access to Materials and Exercises
+###### 1.1.3.1 Registered User
+* **1.1.3.1.1** A registered user shall be able to access the listening materials according to his/her level.
+* **1.1.3.1.2** A registered user shall be able to access the exercises related to the listening materials.
+* **1.1.3.1.3** A registered user shall be able to access the reading materials according to his/her level.
+* **1.1.3.1.4** A registered user shall be able to access the exercises related to the reading materials.
+* **1.1.3.1.5** A registered user shall be able to access the grammar topics according to his/her level 
+* **1.1.3.1.6** A registered user shall be able to access the exercises related to the grammar materials.
+* **1.1.3.1.7** A registered user shall be able to access the vocabulary materials according to his/her level 
+* **1.1.3.1.8** A registered user shall be able to access the exercises related to the vocabulary materials.
+* **1.1.3.1.9** A registered user shall be able to access the writing materials.
+* **1.1.3.1.10** A registered user shall be able to access the exercises related to the writing materials.
+* **1.1.3.1.11** A registered user shall be able to upload handwritten writing exercises.
+###### 1.1.3.2 Guest User
+* **1.1.3.2.1** A guest user shall be able to access to a directory of listening materials categorized by language level.
+* **1.1.3.2.2** A guest user shall be able to access to a directory of reading materials categorized by language level.
+* **1.1.3.2.3** A guest user shall be able to access to a directory of grammar materials categorized by language level.
+* **1.1.3.2.4** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
+##### 1.1.4 Customized Access to Materials and Exercises
+* **1.1.4.1** A user shall reach the materials and exercises that are for their current level.
+* **1.1.4.2** A user shall be able to reach materials and exercises of the lower levels.
+##### 1.1.5 Consultancy for Writing Exercises
+* **1.1.5.1** A user shall be able to choose a proficient user from the recommended list of proficient users in order to consult.  
+* **1.1.5.2** A user shall be able to send his/her writing exercises to other users who are proficient in order to get feedback.
+##### 1.1.6 User Profiles 
+###### 1.1.6.1 Username
+Username of a user shall be able to seen from the profile of the user.
+###### 1.1.6.2 Progress in the languages
+Users shall be able to see the progress of themselves or other users in the languages. 
+###### 1.1.6.3 Rating
+User's rating in terms of average response time, appreciation by users shall be able to seen other users.
+###### 1.1.6.4 Avatar 
+* **1.1.6.4.1** A user should have an avatar.
+* **1.1.6.4.2** Users should be able to change their own avatars.
+###### 1.1.6.5 Bio
+Users should be able to add some information about their biography.
+##### 1.1.7 Annotation
+Users shall be able to annotate texts or images within the system.
+##### 1.1.8 New Materials
+* **1.1.8.1** Users who are proficient in the corresponding language shall be able to upload new learning materials and exercises.
+* **1.1.8.2** Newly-added materials shall be evaluated by other proficient users of the corresponding language. 
+* **1.1.8.3** Approved materials shall be integrated into the system.
+##### 1.1.9 Messaging
+* **1.1.9.1** Users shall be able to send a chat request to other users who are proficient in the corresponding language that user want to learn.
+* **1.1.9.2** Users shall be able to accept the chat request received from other users.
+* **1.1.9.3** Users shall be able to send text messages to other users.
+* **1.1.9.4** Users shall be able to receive text messages from other users.
+##### 1.1.10 Search
+* **1.1.10.1** Users shall be able to do a basic search by using keywords.
+* **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
+##### 1.1.11 Report Harrasment
+* **1.1.11.1** Users should be able to report disturbing behavioral acts.
+* **1.1.11.2** Users should be able to report materials, if they contain racist insultions or inappropriate contents.
+#### 1.2 System Requirements
+##### 1.2.1 Level Determination
+###### 1.2.1.1 Level Determination for New Users
+The system shall provide a test to new users to determine their level of knowledge about language. 
+###### 1.2.1.2 Level Determination for Users
+The system shall provide a test to users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
+##### 1.2.2 Automated Grading
+* **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
+* **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
+##### 1.2.3 Proficient User Recommendation
+The system shall recommend users who are proficient in the corresponding language to a user based on the level of the user.
+##### 1.2.4 Progress Statistics
+The system shall provide statistics about completed/uncompleted exercises, achievement.
+##### 1.2.5 Expert Determination
+The system shall provide a proficiency test to users that want to become an expert on any language.
+##### 1.2.6 Semantic Searching
+The system shall provide a semantic searching mechanism.
+##### 1.2.7 Admin
+* **1.2.7.1** The system shall have some admins who are responsible of reports.
+* **1.2.7.2** An admin shall evaluate the report that come from the users.
+
+### 2. Nonfunctional Requirements
+#### 2.1 Availability Requirements
+The platform and the materials should be accessible at any time, from anywhere.
+#### 2.2 Portability Requirements
+##### 2.2.1 Web application
+* **2.2.1.1** The Web application shall support Google Chrome 48 and later.
+* **2.2.1.2** The Web application should support Google Chrome 32 and later.
+* **2.2.1.3** The Web application should support Mozilla Firefox 27 and later.
+* **2.2.1.4** The Web application should support Opera 19 and later.
+* **2.2.1.5** The Web application should support Microsoft Edge and later.
+* **2.2.1.6** The Web application should support Apple Safari 8 and later.
+* **2.2.1.7** The Web application shall support desktop devices.
+* **2.2.1.8** The Web application should support mobile devices by responsive design.
+* **2.2.1.9** The Web application should support tablet devices by responsive design.
+##### 2.2.2 Android
+* **2.2.2.1** The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.
+* **2.2.2.2** The Android Application should support Android 4.4: KitKat and later in order to support older devices.
+##### 2.2.3 API 
+* **2.2.3.1** The API Application shall be deployable on a remote and manually configurable remote server. 
+* **2.2.3.2** The API Application should be deployed to Amazon EC2 or DigitalOcean remote server.
+#### 2.3 Performance Requirements
+The system should respond to any request in 5 seconds at most.
+#### 2.4 Security Requirements
+##### 2.4.1 Encryption
+The system should encrypt the traffic by using HTTPS.
+##### 2.4.2 Password
+The system should force the users to pick at least six characters long password.
+#### 2.5 Privacy Requirements
+The personal information, contact information, copyrighted contents, license issues and everything related to these paradigms shall be respected and considered.
+#### 2.6 Standards
+* **2.6.1** W3C Web Annotation Data Model shall be used for Annotation.
+* **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
+
+## Mock-ups
+### Scenario 1
+Esra Sarar has just graduated with a Foreign Language Education degree. Next semester, she’s going abroad to Bologna to start her Masters program. Before she begins, she wants to both learn Italian and teach English. Esra uses both her phone and her computer. On her phone, she prefers vocabulary and reading exercises since it is more convenient most of the time. Esra prefers typing on her computer, so writing exercises and feedbacks are committed on her computer.
+
+#### Acceptance Criteria
+* A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.(1.1.2)
+* A registered user shall be able to access the vocabulary materials according to his/her level. (1.1.3.1.7)
+* A registered user shall be able to access the reading materials according to his/her level. (1.1.3.1.3)
+* A registered user shall be able to access the exercises related to the reading materials.(1.1.3.1.4)
+* Users shall be able to annotate texts or images within the system. (1.1.7)
+* The platform and the materials should be accessible at any time, from anywhere.(2.1)
+* The Web application shall support desktop devices. (2.2.1.7)
+* The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.(2.2.2.1)
+
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app1.png?raw=true)
+
+_Choosing languages_
+
+---
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true)
+
+_Vocabulary flashcards_
+
+
+---
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png)
+
+_Reading exercises_
+---
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/pc1.png?raw=true)
+
+_Giving feedback_
+
+### Scenario 2
+
+####  Precondition
+* User has registered
+
+Cihat makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel unconfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/Homepage.PNG)
+
+Chooses which language he/she wants to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/CourseSelection.PNG)
+
+Chooses which course type he/she wants to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/EssayWriting.PNG)
+
+Writes an essay for his/her preparation about TOEFL exam.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertOverwiev.PNG)
+
+Chooses an expert from the expert pool to send his/her essay.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertDetail.PNG)
+
+Gains detailed information about the expert before sending his/her essay.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertRewiev.PNG)
+
+Expert reads the essay then gives the feedback.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/RewievAnswer.PNG)
+
+Reads the given feedback from the expert.
+
+### Scenario 3
+
+#### Preconditions
+* Mert already has a registered account.
+* He took a level determination test and placed in his appropriate level.
+
+Mert Kara is a freshman student and studying Computer Engineering. He has a decent English, but he wants to learn French since he wants to work in France in the future. He uses his smartphone to learn French while he uses Metrobus everyday to go to his school. He is mostly interested in vocabulary for the time being.
+
+
+1. Mert logs in to his account using his credentials.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock1.png)
+
+2. Mert chooses to learn French.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock2.png)
+
+3. Mert selects vocabulary exercises to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock3.png)
+
+4. As Mert marks questions, he sees that his answer is wrong. Later he finds out that vine is the only beverage in the choices.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock4.png)
+
+5. Mert finishes the exercise and decides to view his stats.
+6. He can see both his overall grade and individual grades for various exercies.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock5.png)
+
+
+## Design Diagrams
+
+### Use Case Diagram
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Use%20Cases.png)
+
+### Class Diagram
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Class%20Diagram.png)
+
+### Sequence Diagrams
+#### Sign Up
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Sign%20Up.png)
+#### Login
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Log%20In.png)
+#### Level Determination
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Level%20Determination.png)
+#### Use Language Materials
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Use%20Language%20Materials.png)
+#### Writing and Annotation
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Annotatiton.png)
+#### Search
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Search%20seq%20diag.png)
+#### Chat
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Chat%20Diagram.png)
+#### Comment
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Comment.png)
+#### Rate
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Rate.png)
+#### Report Harassment
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Harassment%20Report.png)

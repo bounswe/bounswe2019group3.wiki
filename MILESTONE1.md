@@ -72,6 +72,7 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * [Cihat Kapusuz](./Cihat-Kapusuz)
 * [Bartu Ören](./Bartu-Ören)
 * [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
+* [Hilal Demir](./Hilal-Demir)
 
 ## Requirements
 ### Glossary

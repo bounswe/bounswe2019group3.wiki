@@ -27,11 +27,12 @@ From this point on, we are planning to increase the communication between us and
 
 ### Diagrams
 
+#### Use Case Diagrams
+A part of the team designed the use case diagrams and throughout the process we shared our opinions and criticism as the whole team. We received feedback and after preparing the second version and considering the new reviews from the teammates we brought the diagrams to their final state. We believe that we have diagrams that successfully specify the events of the system and their flows by gathering the system requirements and actors.
+
 #### Sequence Diagrams
 We designed sequence diagrams as a team and stayed well communicated during the process. Whenever a diagram is updated we kept in mind that it is contolled by another teammate and gets approval. After the feedback adjustments, we think that the final diagrams are satisfactory and thanks to that we have a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
-### Usercase
 
-### State
 
 ## A summary of work done by each team member (in tabular format)
 | Team Member | Contributes| 

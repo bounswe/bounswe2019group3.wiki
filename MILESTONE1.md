@@ -244,6 +244,24 @@ _Giving feedback_
 
 ### Scenario 2
 
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/dalibor-matura_1.jpg)
+
+#### Persona
+
+
+Cihat is a 20 years old student who studies at Boğaziçi University. He likes to meet new people. He plays football, volleyball, tennis, exacly any kind of sport. He loves chess. He wants to get high grade on TOEFL exam, because he wants to go England for master’s degree on computer engineering. Everything is fine, however he has some minor problems about his essays. He needs some corrections on his essays. He made a research about where he can make his essays graded. Then, he found our program. In our program he can send his essays and get feedback from the experts of that language. It sounds good for him. He send his first essay to one of our best experts.
+
+#### User Stories
+
+* As a user, he makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel unconfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
+
+#### Acceptance Criteria
+* He wants to be able to choose a proficient user from the recommended list of proficient users in order to consult. (Requirements 1.1.5.1)
+* He wants to be able to send his/her writing exercises to other users who are proficient in order to get feedback. (Requirements 1.1.5.2)
+* He wants to be able to annotate texts or images within the system. (Requirements 1.1.7)
+
+
 ####  Precondition
 * User has registered
 
@@ -278,6 +296,17 @@ Expert reads the essay then gives the feedback.
 Reads the given feedback from the expert.
 
 ### Scenario 3
+#### Persona
+Mert is a freshman student in Bogazici University who studies Computer Engineering. He had French lessons in his primary school, but giving a break to learning French in high school, he forgot most of it. However, he is interested in French culture and France -where he would like to work in the future- so he wants to pick up where he is left. His primary hobby is reading books and he spends considerable amount of time doing so. Being interested in French culture, he wants to take it to the next level and read French Classics in their original language. Even though he could understand the sentence structures, he is having trouble with vocabulary. Therefore he started to use our Language Learning Platform to get a better knowledge of French words.
+
+#### User Stories
+* Mert likes reading books and also would like to read them in French. Even though he could understand the grammar, he is having issues with vocabulary. Therefore in his spare time, like when he is in Metrobus, he practices vocabulary to be able to read books.
+
+#### Acceptance Criteria
+* 1.1.3.1.7 - A registered user shall be able to access the vocabulary materials according to his/her level
+* 1.1.3.1.8 - A registered user shall be able to access the exercises related to the vocabulary materials.
+* 1.2.4 - The system shall provide statistics about completed/uncompleted exercises, achievement.
+* 2.1 - The platform and the materials should be accessible at any time, from anywhere.
 
 #### Preconditions
 * Mert already has a registered account.

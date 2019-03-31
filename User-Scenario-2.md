@@ -14,5 +14,5 @@ Cihat is a 20 years old student who studies at Boğaziçi University. He likes t
 ## Acceptance Criteria
 * He wants to be able to choose a proficient user from the recommended list of proficient users in order to consult. (Requirements 1.1.5.1)
 * He wants to be able to send his/her writing exercises to other users who are proficient in order to get feedback. (Requirements 1.1.5.2)
-* He wants to be able to annotate texts or images within the system. (Requirements 1.1.7)
+* He wants to be able to annotate texts and images within the system. (Requirements 1.1.7)
 

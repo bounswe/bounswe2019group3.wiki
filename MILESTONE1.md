@@ -52,7 +52,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 |Cihat Kapusuz| write contribute here... |
 |Bartu Ören| write contribute here... |
 |Ahmet Mert Tahran| Drafting a scenario, Preparing a mock-up, and fixing the requirements according to the feedbacks|
-|Sabri Bayrakdar| write contribute here... |
+|Sabri Bayrakdar| I prepared use case diagram. |
 |Hilal Demir| I did some of the sequence diagrams and updated all of them according to feedbacks |
 
 ## Communication Plan

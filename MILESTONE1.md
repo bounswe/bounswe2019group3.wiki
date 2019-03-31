@@ -40,14 +40,14 @@ A part of the team designed the use case diagrams and throughout the process we 
 We designed sequence diagrams as a team and stayed well communicated during the process. Whenever a diagram is updated we kept in mind that it is contolled by another teammate and gets approval. After the feedback adjustments, we think that the final diagrams are satisfactory and thanks to that we have a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
 
 
-## A summary of work done by each team member (in tabular format)
+## A summary of work done by each team member
 | Team Member | Contributes| 
 |---| :------: |
 |Burak İlkay Akgün| write contribute here... |
 |Orkan Akısü| write contribute here... |
 |Samet Demir| write contribute here... |
 |Muhammet Ekrem Gezgen| write contribute here... |
-|Yağmur Kahyaoğlu| write contribute here... |
+|Yağmur Kahyaoğlu| Prepared two of the use case diagrams and four of the sequence diagrams. Also was a part of the subgroup that revised all of the design diagrams according to the feedback. |
 |Egemen Kaplan| write contribute here... |
 |Cihat Kapusuz| write contribute here... |
 |Bartu Ören| write contribute here... |

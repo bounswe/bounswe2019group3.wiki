@@ -6,7 +6,7 @@
 Apex Linguae is a platform which people can learn new languages and people can help others to learn new languages. Apex Linguage provides access to materials about grammar, reading, listening and writing on which language user wants to work on. Apex Linguae has materials and exercises in Turkish, English, Chinese and so on. Users can be an expert on some languages and they can help the other users about the language that they are an expert. Users can rate other users, in that way users can distinguish helpful ones from the others, so they can utilize their efficiency. This platform allows these two actions in one interface. In this platform people can improve their daily language skills with the other users via chat. Apex Linguae can be accessed from anywhere, anytime. 
 
 ### Current Status
-We rearranged requirements and diagrams (user case, class and sequence) according to feedback we got from customers.
+We rearranged requirements and diagrams (user case, class and sequence) according to feedback we got from customers.Also, we have mock-ups (which composed of 3 scenarios) and 2 user scenarios.These have not changed except a few minor changes.
 
 ### Ahead of Us
 From this point on, we are planning to increase the communication between us and focus on division of tasks and control of these tasks by other team members. We plan to organize the work and estimate the real time progress so that when we begin to implement this project we see where we are and where are we going to. We cannot wait to use our theoratical knowledge we got from this course in the next course and start to implement the project’s platform, it’s backend, web app and etc. We hope to create a product that everyone loves and uses.

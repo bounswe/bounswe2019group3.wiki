@@ -45,7 +45,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 |Egemen Kaplan| write contribute here... |
 |Cihat Kapusuz| write contribute here... |
 |Bartu Ören| write contribute here... |
-|Ahmet Mert Tahran| write contribute here...|
+|Ahmet Mert Tahran| Drafting a scenario, Preparing a mock-up, and fixing the requirements according to the feedbacks|
 |Sabri Bayrakdar| write contribute here... |
 |Hilal Demir| I did some of the sequence diagrams and updated all of them according to feedbacks |
 

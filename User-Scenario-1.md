@@ -1,3 +1,4 @@
+![](https://pbs.twimg.com/profile_images/477583703238254592/UqsIdgNE.jpeg)
 ## Persona
 
 Esra Sarar has just graduated with a Foreign Language Education degree. Next semester, she’s going abroad to Bologna to start her Masters program. Before she begins, she wants to both learn Italian and teach English. Esra uses both her phone and her computer. On her phone, she prefers vocabulary and reading exercises since it is more convenient most of the time. Esra prefers typing on her computer, so writing exercises and feedbacks are committed on her computer.

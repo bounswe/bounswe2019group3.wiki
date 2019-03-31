@@ -24,7 +24,7 @@ From this point on, we are planning to increase the communication between us and
 ### Requirement
 
 ### Stories&mockups
-
+We come up with three varying personas that represent Apex Linguae's different kind of users. With the personas chosen, we added stories that reflect how these personas would use Apex Linguae. Later, we created mock-ups for the personas and their stories as a visualisation of how the platform implements its requirements
 ### Diagrams
 
 #### Use Case Diagrams

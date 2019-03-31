@@ -9,7 +9,7 @@ Cihat is a 20 years old student who studies at Boğaziçi University. He likes t
 
 ## User Stories
 
-* As a user, he makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel unconfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
+* As a user, he makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel uncomfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
 
 ## Acceptance Criteria
 * He wants to be able to choose a proficient user from the recommended list of proficient users in order to consult. (Requirements 1.1.5.1)

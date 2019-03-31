@@ -70,16 +70,16 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 ### Group Communicator: [Orkan Akısü](./Orkan-Akısü)
 
 ### Group Members
-* [Burak İlkay Akgün](./Burak-İlkay-Akgün)
-* [Orkan Akısü](./Orkan-Akısü) 
-* [Samet Demir](./Samet-Demir)
-* [Muhammet Ekrem Gezgen](./Muhammet-Ekrem-Gezgen)
-* [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)
-* [Egemen Kaplan](./Egemen-Kaplan)
-* [Cihat Kapusuz](./Cihat-Kapusuz)
-* [Bartu Ören](./Bartu-Ören)
-* [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
-* [Hilal Demir](./Hilal-Demir)
+* [Burak İlkay Akgün](https://github.com/bounswe/bounswe2019group3/wiki/Burak-İlkay-Akgün)
+* [Orkan Akısü](https://github.com/bounswe/bounswe2019group3/wiki/Orkan-Akısü) 
+* [Samet Demir](https://github.com/bounswe/bounswe2019group3/wiki/Samet-Demir)
+* [Muhammet Ekrem Gezgen](https://github.com/bounswe/bounswe2019group3/wiki/Muhammet-Ekrem-Gezgen)
+* [Yağmur Kahyaoğlu](https://github.com/bounswe/bounswe2019group3/wiki/Yağmur-Kahyaoğlu)
+* [Egemen Kaplan](https://github.com/bounswe/bounswe2019group3/wiki/Egemen-Kaplan)
+* [Cihat Kapusuz](https://github.com/bounswe/bounswe2019group3/wiki/Cihat-Kapusuz)
+* [Bartu Ören](https://github.com/bounswe/bounswe2019group3/wiki/Bartu-Ören)
+* [Ahmet Mert Tahran](https://github.com/bounswe/bounswe2019group3/wiki/Ahmet-Mert-Tahran)
+* [Hilal Demir](https://github.com/bounswe/bounswe2019group3/wiki/Hilal-Demir)
 
 ## Requirements
 ### Glossary
@@ -231,30 +231,30 @@ Esra Sarar has just graduated with a Foreign Language Education degree. Next sem
 * The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.(2.2.2.1)
 
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app1.png?raw=true)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app1.png?raw=true" width="300" />
 
 _Choosing languages_
 
 ---
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true" width="300" />
 
 _Vocabulary flashcards_
 
 
 ---
-![](https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png)
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png" width="300" />
 
 _Reading exercises_
 ---
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/pc1.png?raw=true)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/pc1.png?raw=true" height="500" />
 
 _Giving feedback_
 
 ### Scenario 2
 
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/dalibor-matura_1.jpg)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/dalibor-matura_1.jpg?raw=true)
 
 #### Persona
 
@@ -276,31 +276,31 @@ Cihat is a 20 years old student who studies at Boğaziçi University. He likes t
 
 Cihat makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel unconfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/Homepage.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/Homepage.PNG?raw=true)
 
 Chooses which language he/she wants to work on.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/CourseSelection.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/CourseSelection.PNG?raw=true)
 
 Chooses which course type he/she wants to work on.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/EssayWriting.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/EssayWriting.PNG?raw=true)
 
 Writes an essay for his/her preparation about TOEFL exam.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertOverwiev.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertOverwiev.PNG?raw=true)
 
 Chooses an expert from the expert pool to send his/her essay.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertDetail.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertDetail.PNG?raw=true)
 
 Gains detailed information about the expert before sending his/her essay.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertRewiev.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertRewiev.PNG?raw=true)
 
 Expert reads the essay then gives the feedback.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/RewievAnswer.PNG)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/RewievAnswer.PNG?raw=true)
 
 Reads the given feedback from the expert.
 
@@ -326,52 +326,53 @@ Mert Kara is a freshman student and studying Computer Engineering. He has a dece
 
 1. Mert logs in to his account using his credentials.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock1.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock1.png?raw=true" height="500"/>
 
 2. Mert chooses to learn French.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock2.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock2.png?raw=true" height="500"/>
 
 3. Mert selects vocabulary exercises to work on.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock3.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock3.png?raw=true" height="500"/>
 
 4. As Mert marks questions, he sees that his answer is wrong. Later he finds out that vine is the only beverage in the choices.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock4.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock4.png?raw=true" height="500"/>
 
 5. Mert finishes the exercise and decides to view his stats.
 6. He can see both his overall grade and individual grades for various exercies.
 
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock5.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock5.png?raw=true" height="500"/>
 
+<div style="page-break-after: always;"></div>
 
 ## Design Diagrams
 
 ### Use Case Diagram
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Use%20Cases.png)
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Use%20Cases.png?raw=true" height="1000" />
 
 ### Class Diagram
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Class%20Diagram.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Class%20Diagram.png?raw=true)
 
 ### Sequence Diagrams
 #### Sign Up
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Sign%20Up.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Sign%20Up.png?raw=true)
 #### Login
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Log%20In.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Log%20In.png?raw=true)
 #### Level Determination
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Level%20Determination.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Level%20Determination.png?raw=true)
 #### Use Language Materials
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Use%20Language%20Materials.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Use%20Language%20Materials.png?raw=true)
 #### Writing and Annotation
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Annotatiton.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Annotatiton.png?raw=true)
 #### Search
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Search%20seq%20diag.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Search%20seq%20diag.png?raw=true)
 #### Chat
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Chat%20Diagram.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Chat%20Diagram.png?raw=true)
 #### Comment
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Comment.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Comment.png?raw=true)
 #### Rate
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Rate.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Rate.png?raw=true)
 #### Report Harassment
-![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Harassment%20Report.png)
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Harassment%20Report.png?raw=true)

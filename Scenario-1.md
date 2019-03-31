@@ -6,7 +6,7 @@ Esra Sarar has just graduated with a Foreign Language Education degree. Next sem
 * A registered user shall be able to access the vocabulary materials according to his/her level. (1.1.3.1.7)
 * A registered user shall be able to access the reading materials according to his/her level. (1.1.3.1.3)
 * A registered user shall be able to access the exercises related to the reading materials.(1.1.3.1.4)
-* Users shall be able to annotate texts or images within the system. (1.1.7)
+* Registered users shall be able to annotate texts and images within the system. (1.1.7)
 * The platform and the materials should be accessible at any time, from anywhere.(2.1)
 * The Web application shall support desktop devices. (2.2.1.7)
 * The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.(2.2.2.1)

@@ -23,8 +23,14 @@ From this point on, we are planning to increase the communication between us and
 
 ### Requirement
 
-### Stories&mockups
-We come up with three varying personas that represent Apex Linguae's different kind of users. With the personas chosen, we added stories that reflect how these personas would use Apex Linguae. Later, we created mock-ups for the personas and their stories as a visualisation of how the platform implements its requirements
+### Scenarios & Mock-ups
+
+#### Scenarios
+User scenarios are the example use case scenarios of Apex Linguae. The user scenarios are prepared for different kind of potential users and distinct kind of possible uses such as Web and smartphone. We prepared three user scenarios. We believe user scenarios are ready and finished.
+
+#### Mock-ups
+We prepared three mock-ups for web and mobile mock-ups. We can use those mock-ups while designing and implementing actual platform. On those pages, The main goal is to visualize how the platform meets its requirements. To this visualization, our web mock-ups include Language Page, Course Type Page, Writing Page, Expert Selection Page, Profile Page, Reading The Essay Page, Evaluation Page, Feedback Page and Submit Page. To this visualization, our mobile mock-ups include Sign-up page, Language Page, Course Type Page, Exercise Page, and Stats Page.
+
 ### Diagrams
 
 #### Use Case Diagrams

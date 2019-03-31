@@ -76,7 +76,7 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * [Hilal Demir](./Hilal-Demir)
 
 ## Requirements
-## Glossary
+### Glossary
 * **Registered User:** a  registered  person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
 * **Guest User:** a person who have not logged in or registered yet
 * **Admin:** a person whose purpose is to keep the platform intact
@@ -87,7 +87,7 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * **API Application:** a software which provides necessary data to the user interface applications
 
 
-## Requirements
+### Requirements
 ### 1. Functional Requirements
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login

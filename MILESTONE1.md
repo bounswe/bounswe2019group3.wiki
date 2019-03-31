@@ -76,8 +76,8 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * [Hilal Demir](./Hilal-Demir)
 
 ## Requirements
-### Glossary
-* **User:** a person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
+## Glossary
+* **Registered User:** a  registered  person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
 * **Guest User:** a person who have not logged in or registered yet
 * **Admin:** a person whose purpose is to keep the platform intact
 * **The platform:** the product with its whole functionality
@@ -87,17 +87,16 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * **API Application:** a software which provides necessary data to the user interface applications
 
 
-### Requirements
+## Requirements
 ### 1. Functional Requirements
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-A guest user shall register with their e-mail, pick a unique username and password or can continue as a guest user.
+A guest user shall be able register with their e-mail, pick a unique username and password or continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
-* **1.1.1.2.2** If username, e-mail or password is not entered correctly, an error message is shown.
 ###### 1.1.1.3 Guest User
-* **1.1.1.3.1** A guest user shall access limited material, in order to get whole material, he/she must register first.
+* **1.1.1.3.1** A guest user shall be able to access limited material, in order to get whole material, he/she must register first.
 ##### 1.1.2 Multi-Language Selection
 A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
 ##### 1.1.3 Access to Materials and Exercises
@@ -119,46 +118,50 @@ A registered user shall be able to choose one or more languages in order to lear
 * **1.1.3.2.3** A guest user shall be able to access to a directory of grammar materials categorized by language level.
 * **1.1.3.2.4** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
 ##### 1.1.4 Customized Access to Materials and Exercises
-* **1.1.4.1** A user shall reach the materials and exercises that are for their current level.
-* **1.1.4.2** A user shall be able to reach materials and exercises of the lower levels.
+* **1.1.4.1** A registered user shall be able reach the materials and exercises that are for their current level.
+* **1.1.4.2** A registered  user shall be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultancy for Writing Exercises
-* **1.1.5.1** A user shall be able to choose a proficient user from the recommended list of proficient users in order to consult.  
-* **1.1.5.2** A user shall be able to send his/her writing exercises to other users who are proficient in order to get feedback.
+* **1.1.5.1** A registered  user shall be able to choose a proficient user from the recommended list of proficient users in order to consult.  
+* **1.1.5.2** A registered user shall be able to send his/her writing exercises to other users who are proficient in order to get feedback.
 ##### 1.1.6 User Profiles 
 ###### 1.1.6.1 Username
-Username of a user shall be able to seen from the profile of the user.
+Username of a registered user shall be able to seen from the profile of the user.
 ###### 1.1.6.2 Progress in the languages
-Users shall be able to see the progress of themselves or other users in the languages. 
+Registered users shall be able to see the progress of themselves or other users in the languages in terms of the percentage of correct answers, and  the current level. 
 ###### 1.1.6.3 Rating
-User's rating in terms of average response time, appreciation by users shall be able to seen other users.
+Registered user's rating in terms of average response time, appreciation by registered users shall be able to seen other users.
 ###### 1.1.6.4 Avatar 
-* **1.1.6.4.1** A user should have an avatar.
-* **1.1.6.4.2** Users should be able to change their own avatars.
+* **1.1.6.4.1** A registered user should have an avatar.
+* **1.1.6.4.2** Registered users should be able to change their own avatars.
 ###### 1.1.6.5 Bio
-Users should be able to add some information about their biography.
+Registered users should be able to add the information about their biography.
+###### 1.1.6.6 Guest User 
+A guest user should have no profile.
 ##### 1.1.7 Annotation
-Users shall be able to annotate texts or images within the system.
+Registered users shall be able to annotate texts and images within the system.
 ##### 1.1.8 New Materials
-* **1.1.8.1** Users who are proficient in the corresponding language shall be able to upload new learning materials and exercises.
-* **1.1.8.2** Newly-added materials shall be evaluated by other proficient users of the corresponding language. 
-* **1.1.8.3** Approved materials shall be integrated into the system.
+* **1.1.8.1** Registered users in the corresponding language shall be able to upload new learning materials and exercises.
+* **1.1.8.2** Newly-added materials shall be evaluated by the proficient users of the corresponding language. 
+* **1.1.8.3** Materials which are approved by any proficient user or admin shall be integrated into the system.
 ##### 1.1.9 Messaging
-* **1.1.9.1** Users shall be able to send a chat request to other users who are proficient in the corresponding language that user want to learn.
-* **1.1.9.2** Users shall be able to accept the chat request received from other users.
-* **1.1.9.3** Users shall be able to send text messages to other users.
-* **1.1.9.4** Users shall be able to receive text messages from other users.
+* **1.1.9.1** Registered users shall be able to send a chat request to other users in the corresponding language that user want to learn.
+* **1.1.9.2** Registered users shall be able to accept the chat request received from other registered users.
+* **1.1.9.3** Registered users shall be able to send text messages to other registered users.
+* **1.1.9.4** Registered users shall be able to receive text mes	sages from other registered users.
 ##### 1.1.10 Search
-* **1.1.10.1** Users shall be able to do a basic search by using keywords.
-* **1.1.10.2** Users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
+* **1.1.10.1** All users shall be able to do a basic search by using keywords.
+* **1.1.10.2** Registered users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
 ##### 1.1.11 Report Harrasment
-* **1.1.11.1** Users should be able to report disturbing behavioral acts.
-* **1.1.11.2** Users should be able to report materials, if they contain racist insultions or inappropriate contents.
+* **1.1.11.1** Registered users should be able to report disturbing behavioral acts.
+* **1.1.11.2** All users should be able to report materials, if they contain racist insultions or inappropriate contents.
+##### 1.1.12 Commenting
+Registered users should be able to send a comment which will be appended to the commented user’s profile page, to any user.
 #### 1.2 System Requirements
 ##### 1.2.1 Level Determination
 ###### 1.2.1.1 Level Determination for New Users
 The system shall provide a test to new users to determine their level of knowledge about language. 
 ###### 1.2.1.2 Level Determination for Users
-The system shall provide a test to users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
+The system shall provide a test to registered users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
 * **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
 * **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
@@ -216,7 +219,7 @@ Esra Sarar has just graduated with a Foreign Language Education degree. Next sem
 * A registered user shall be able to access the vocabulary materials according to his/her level. (1.1.3.1.7)
 * A registered user shall be able to access the reading materials according to his/her level. (1.1.3.1.3)
 * A registered user shall be able to access the exercises related to the reading materials.(1.1.3.1.4)
-* Users shall be able to annotate texts or images within the system. (1.1.7)
+* Users shall be able to annotate texts and images within the system. (1.1.7)
 * The platform and the materials should be accessible at any time, from anywhere.(2.1)
 * The Web application shall support desktop devices. (2.2.1.7)
 * The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.(2.2.2.1)
@@ -259,7 +262,7 @@ Cihat is a 20 years old student who studies at Boğaziçi University. He likes t
 #### Acceptance Criteria
 * He wants to be able to choose a proficient user from the recommended list of proficient users in order to consult. (Requirements 1.1.5.1)
 * He wants to be able to send his/her writing exercises to other users who are proficient in order to get feedback. (Requirements 1.1.5.2)
-* He wants to be able to annotate texts or images within the system. (Requirements 1.1.7)
+* He wants to be able to annotate texts and images within the system. (Requirements 1.1.7)
 
 
 ####  Precondition

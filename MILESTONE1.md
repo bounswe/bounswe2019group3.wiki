@@ -52,7 +52,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 |Muhammet Ekrem Gezgen| write contribute here... |
 |Yağmur Kahyaoğlu| Prepared two of the use case diagrams and four of the sequence diagrams. Also was a part of the subgroup that revised all of the design diagrams according to the feedback. |
 |Egemen Kaplan| write contribute here... |
-|Cihat Kapusuz| write contribute here... |
+|Cihat Kapusuz| Created mock-up and scenario number 2 with Mert and edited according to the given feedback. Edited mockup number 1 and created scenario number 1 according to the general structure. Was part of the subgroup who created the class diagrams and sequence diagrams. Added some missing features (admin, report harrasment) to the requirements. Attended most of the customer meetings(P.S.). |
 |Bartu Ören| write contribute here... |
 |Ahmet Mert Tahran| Drafting a scenario, Preparing a mock-up, and fixing the requirements according to the feedbacks|
 |Sabri Bayrakdar| I prepared use case diagram. |

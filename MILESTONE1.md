@@ -50,7 +50,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 |Orkan Akısü| Created communication plan, have a customer meeting , wrote a scenario and made its mock-up, helped with the sequence diagrams |
 |Samet Demir| I tried to follow the progress by creating issues and following them. I wrote a big part of the first version of the requirements. I followed the feedbacks for the requirements and processed some of the feedbacks. I took part in the design of the class diagram. I updated the class diagram according to the feedbacks. I reviewed the use case & sequence diagrams and helped the teammates improve the diagrams. |
 |Muhammet Ekrem Gezgen| write contribute here... |
-|Yağmur Kahyaoğlu| Prepared two of the use case diagrams and four of the sequence diagrams. Also was a part of the subgroup that revised all of the design diagrams according to the feedback. |
+|Yağmur Kahyaoğlu| Prepared two of the use case diagrams and four of the sequence diagrams. Also was a part of the subgroups that created the class diagram and revised all of the design diagrams according to the feedback. Took notes during the meetings and documented two of the meeting notes. Attended some of the customer meetings(P.S.).|
 |Egemen Kaplan| write contribute here... |
 |Cihat Kapusuz| Created mock-up and scenario number 2 with Mert and edited according to the given feedback. Edited mockup number 1 and created scenario number 1 according to the general structure. Was part of the subgroup who created the class diagrams and sequence diagrams. Added some missing features (admin, report harrasment) to the requirements. Attended most of the customer meetings(P.S.). |
 |Bartu Ören| write contribute here... |

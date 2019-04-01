@@ -70,7 +70,7 @@ Audience | Purpose/Message | Delivery Method |  Where | Delivery Frequency | Com
 * [Suzan Üsküdarlı](https://www.cmpe.boun.edu.tr/tr/people/suzan.uskudarli)
 * [Cihat Baktır](https://www.cmpe.boun.edu.tr/tr/people/ahmet-cihat.baktır)
 
-### Group Communicator: [Orkan Akısü](./Orkan-Akısü)
+### Group Communicator: [Orkan Akısü](https://github.com/bounswe/bounswe2019group3/wiki/Orkan-Akısü)
 
 ### Group Members
 * [Burak İlkay Akgün](https://github.com/bounswe/bounswe2019group3/wiki/Burak-İlkay-Akgün)

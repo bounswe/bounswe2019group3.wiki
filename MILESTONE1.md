@@ -19,7 +19,7 @@ From this point on, we are planning to increase the communication between us and
 | Usercase Diagrams  | March 11,2019| :white_check_mark:| 
 | Design Diagrams  | March 18,2019| :white_check_mark:|
 
-## Evaluation of the status of deliverables and its impact on our project plan
+## Evaluation of the status of deliverables and its impact on your project plan
 
 ### Requirements
 Requirements are the foundation basis for Apex Linguae. We held meetings to agree upon what the platform should be and shaped our findings with each revision. From then on, the requirements became the jumping board for our future work.
@@ -220,39 +220,41 @@ The personal information, contact information, copyrighted contents, license iss
 * **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
 
 ## Mock-ups
+
 ### Scenario 1
+
+
+![](https://pbs.twimg.com/profile_images/477583703238254592/UqsIdgNE.jpeg)
+#### Persona
+
 Esra Sarar has just graduated with a Foreign Language Education degree. Next semester, she’s going abroad to Bologna to start her Masters program. Before she begins, she wants to both learn Italian and teach English. Esra uses both her phone and her computer. On her phone, she prefers vocabulary and reading exercises since it is more convenient most of the time. Esra prefers typing on her computer, so writing exercises and feedbacks are committed on her computer.
+
+#### User Stories
+
+* As a user, she wants to learn Italian for making herself comfortable. In that way, she can feel good when her colleagues speak Italian, because she can understand what they are trying to say her. She wants to work on vocabulary because if she knows the words of Italian, she can understand most of the sentences without knowing the grammar. She wants to work on reading materials also. If she gets used to Italian readings, she can work on Italian articles to enlarge her horizon. Apex Linguage provides best experience, that is why she chooses Apex Linguage.
 
 #### Acceptance Criteria
 * A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.(1.1.2)
 * A registered user shall be able to access the vocabulary materials according to his/her level. (1.1.3.1.7)
 * A registered user shall be able to access the reading materials according to his/her level. (1.1.3.1.3)
 * A registered user shall be able to access the exercises related to the reading materials.(1.1.3.1.4)
-* Users shall be able to annotate texts and images within the system. (1.1.7)
 * The platform and the materials should be accessible at any time, from anywhere.(2.1)
-* The Web application shall support desktop devices. (2.2.1.7)
 * The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.(2.2.2.1)
 
+### Preconditions:
 
-<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app1.png?raw=true" width="300" />
+* User has registered
+* User has chosen Italian to work on.
 
-_Choosing languages_
+Esra wants to work on vocabulary because if she knows the words of Italian, she can understand most of the sentences without knowing the grammar. She wants to work on reading materials also. If she gets used to Italian readings, she can work on Italian articles to enlarge her horizon. Apex Linguage provides best experience, that is why she chooses Apex Linguage.
 
----
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true)
 
-<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true" width="300" />
+Esra practices with flashcards, in that way she can learn new words easily.
 
-_Vocabulary flashcards_
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png)
 
-
----
-<img src="https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png" width="300" />
-
-_Reading exercises_
----
-<img src="https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/pc1.png?raw=true" height="500" />
-
-_Giving feedback_
+She reads readings and answers questions based on the reading
 
 ### Scenario 2
 

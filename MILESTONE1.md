@@ -19,9 +19,9 @@ From this point on, we are planning to increase the communication between us and
 | Usercase Diagrams  | March 11,2019| :white_check_mark:| 
 | Design Diagrams  | March 18,2019| :white_check_mark:|
 
-## Evaluation of the status of deliverables and its impact on your project plan
+## Evaluation of the status of deliverables and its impact on our project plan
 
-### Requirement
+### Requirements
 Requirements are the foundation basis for Apex Linguae. We held meetings to agree upon what the platform should be and shaped our findings with each revision. From then on, the requirements became the jumping board for our future work.
 ### Scenarios & Mock-ups
 

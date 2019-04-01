@@ -36,6 +36,9 @@ We prepared three mock-ups for web and mobile mock-ups. We can use those mock-up
 #### Use Case Diagrams
 A part of the team designed the use case diagrams and throughout the process we shared our opinions and criticism as the whole team. We received feedback and after preparing the second version and considering the new reviews from the teammates we brought the diagrams to their final state. We believe that we have diagrams that successfully specify the events of the system and their flows by gathering the system requirements and actors.
 
+#### Class Diagram
+Since the design of the class diagram is hard to split into small tasks, we arranged a meeting for our team to work on the class diagram. Firstly, we think through the requirements and the use case diagrams to find the necessary parts of the class diagram. While we were designing the class diagram, we discussed the critical parts and remaining parts were designed in parallel by some of the team members. After the feedback related to the class diagram has arrived, we processed the feedback respecting other diagrams which are affected by the class diagram. Some of the team members also checked the final class diagram in order to eliminate potential problems which can be determined by the team. 
+
 #### Sequence Diagrams
 We designed sequence diagrams as a team and stayed well communicated during the process. Whenever a diagram is updated we kept in mind that it is contolled by another teammate and gets approval. After the feedback adjustments, we think that the final diagrams are satisfactory and thanks to that we have a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
 

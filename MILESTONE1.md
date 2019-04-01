@@ -46,7 +46,7 @@ We designed sequence diagrams as a team and stayed well communicated during the 
 ## A summary of work done by each team member
 | Team Member | Contributes| 
 |---| :------: |
-|Burak İlkay Akgün| write contribute here... |
+|Burak İlkay Akgün| I wrote some requirements and improve them according feedback , participated creating class diagram with teammates,and also I documented two meeting notes. |
 |Orkan Akısü| Created communication plan, have a customer meeting , wrote a scenario and made its mock-up, helped with the sequence diagrams |
 |Samet Demir| I tried to follow the progress by creating issues and following them. I wrote a big part of the first version of the requirements. I followed the feedbacks for the requirements and processed some of the feedbacks. I took part in the design of the class diagram. I updated the class diagram according to the feedbacks. I reviewed the use case & sequence diagrams and helped the teammates improve the diagrams. |
 |Muhammet Ekrem Gezgen| write contribute here... |

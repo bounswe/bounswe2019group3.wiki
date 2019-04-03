@@ -38,4 +38,3 @@
 | 6 | Listing duties and dates about sequence diagram on project libre  | Hilal | 08.04.19 |
 | 7 | Listing duties and dates about milestone 1 on project libre  | Hilal | 08.04.19 |
 | 8 | Listing duties and dates about project plan on project libre  | Sabri | 08.04.19 |
-| 9 | Listing duties and dates about requirements on project libre  | Hilal | 08.04.19 |

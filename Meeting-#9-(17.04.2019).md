@@ -18,10 +18,10 @@
 
 ## Discussions
 
-1. Java & Spring Framework is selected as the programming language
-2. MySQL is selected as the database
-3. Selected "single word-based search engine" as the concept of the implementation assignment
-4. Discussed the features of the implementation assignment
+1. Java & Spring Framework is selected as the programming language & framework for the backend of the Implementation Assignment
+2. MySQL is selected as the database for the Implementation Assignment
+3. Selected "single word-based search engine" as the concept of the Implementation Assignment
+4. Discussed the features of the Implementation Assignment
 
 ## Actions
 

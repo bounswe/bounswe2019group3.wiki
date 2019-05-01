@@ -20,7 +20,7 @@
 4. Design of product  (Wiki)
 5. Deployed system (AWS)
 6. Source code (tested, reviewed) (Git)
-7. Documentation
+7. Documentation of APIs
 
 ## Discussions
 
@@ -32,4 +32,6 @@
 |   | Action | Who | Deadline |
 |---| :------: | :---: | :--------: |
 | 1 | Action1  | Person1 | xx.xx.19 |
+| 2 | Action2 | Person1, Person2  | xx.xx.19 | 
+| 2 | Action2 | Person1, Person2  | xx.xx.19 | 
 | 2 | Action2 | Person1, Person2  | xx.xx.19 | 

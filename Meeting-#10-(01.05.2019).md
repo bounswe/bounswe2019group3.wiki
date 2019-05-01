@@ -24,14 +24,19 @@
 
 ## Discussions
 
-1. Discussion #1
-2. Discussion #2
+1. We talked about dealing with deployed system after we finished other parts
+2. We examined API Documentation tools
+3. We talked about division of tasks
+4. We talked about getting information about design product
+5. We talked about updating source code while we are making test cases and pull requests with teams as we defined before
 
 ## Actions
 
 |   | Action | Who | Deadline |
 |---| :------: | :---: | :--------: |
-| 1 | Action1  | Person1 | xx.xx.19 |
-| 2 | Action2 | Person1, Person2  | xx.xx.19 | 
-| 2 | Action2 | Person1, Person2  | xx.xx.19 | 
-| 2 | Action2 | Person1, Person2  | xx.xx.19 | 
+| 1 | Brief description of software | Hilal | 06.05.19 |
+| 2 | System requirements | Yağmur | 06.05.19 | 
+| 3 | User manual | Hilal  | 06.05.19 | 
+| 4 | Design of product | İlkay  | 06.05.19 | 
+| 5 | Deployed system | Samet  | 06.05.19 | 
+| 6 | Documentation of APIs | Cihat, Mert  | 06.05.19 | 

@@ -10,7 +10,8 @@
 * [Sequence Diagrams](./Sequence-Diagrams)
 * [Milestone1](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M1-Group3.pdf)
 * [Project Plan](./Project-Plan)
-* [Practice App](./Practice-App)
+
+## [Practice App](./Practice-App)
 
 
 ## [Communication Plan](./Communication-Plan)

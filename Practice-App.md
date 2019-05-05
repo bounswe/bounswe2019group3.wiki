@@ -10,7 +10,9 @@ This software has single word-based search engine concept. It has translation fe
 ### 2.3. User manual
 * Open browser
 * Visit URL
-* Enter any word in search box in Turkish
+* Enter any word in search box in Turkish and press enter
+* Visitor will see 3 parts in the homepage: Image, song, synonym search according to translation word
+* Visitor can change any time the word s/he wants to search in search box.
 ### 2.4. Design of product
 #### Class Diagram
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/API%20diagrams/API-Class%20Diagram.png)

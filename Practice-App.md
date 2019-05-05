@@ -1,0 +1,10 @@
+# Practice App
+## 1. Source Code and Deployed System:
+### 1.1. Deployed system (AWS): [TBA]()
+### 1.2. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
+
+## 2. Documentation
+### 2.1. Brief description of software
+### 2.2. System requirements
+### 2.3. User manual
+### 2.4. Design of product

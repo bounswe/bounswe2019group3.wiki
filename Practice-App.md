@@ -8,3 +8,12 @@
 ### 2.2. System requirements
 ### 2.3. User manual
 ### 2.4. Design of product
+#### Class Diagram
+![](https://github.com/bounswe/bounswe2019group3/blob/master/API%20diagrams/API-Class%20Diagram.png)
+#### Sequence Diagrams
+##### Translation
+![](https://github.com/bounswe/bounswe2019group3/blob/master/API%20diagrams/API-translation.png)
+##### Lyrics Song Search
+![](https://github.com/bounswe/bounswe2019group3/blob/master/API%20diagrams/API-lyrics%20song%20search.png)
+##### Synonyms Search
+![](https://github.com/bounswe/bounswe2019group3/blob/master/API%20diagrams/API-Synonyms%20Search.png)

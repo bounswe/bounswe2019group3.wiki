@@ -1,7 +1,8 @@
 # Practice App
 ## 1. Source Code and Deployed System:
-### 1.1. Deployed system (AWS): [TBA]()
-### 1.2. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
+### 1.1. Deployed system URL (AWS): [http://3.122.232.187](http://3.122.232.187)
+### 1.2  Deployed API URL (AWS): [http://3.122.232.187/api/](http://3.122.232.187/api/)
+### 1.3. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
 
 ## 2. Documentation
 ### 2.1. Brief description of software
@@ -18,7 +19,7 @@ The system shall provide the name, artist, album, type and rating information of
 The system shall provide images that identifies the searched Turkish word.
 ### 2.3. User manual
 * Open browser
-* Visit URL
+* Visit [http://3.122.232.187](http://3.122.232.187)
 * Enter any word in search box in Turkish and press enter
 * Visitor will see 3 parts in the homepage: Image, song, synonym search according to translation word
 * Visitor can change any time the word s/he wants to search in search box.

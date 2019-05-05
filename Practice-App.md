@@ -7,6 +7,15 @@
 ### 2.1. Brief description of software
 This software has single word-based search engine concept. It has translation feature and according to this translation word it operates image search, lyrics&songs search and finding synonyms features. Software has a basic application interface.  
 ### 2.2. System requirements
+#### 2.2.1 Search
+##### 2.2.1.1 Translation
+The system shall provide the English translation of a Turkish word through a searching mechanism.
+##### 2.2.1.2 Synonyms Search
+The system shall provide the English synonyms of a Turkish word through a searching mechanism.
+##### 2.2.1.3 Song Search
+The system shall provide the name, artist, album, type and rating information of five songs with the highest ratings that contains the English translation of the searched Turkish word in their titles.
+##### 2.2.1.4 Image Search
+The system shall provide images that identifies the searched Turkish word.
 ### 2.3. User manual
 * Open browser
 * Visit URL

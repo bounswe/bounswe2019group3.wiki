@@ -1,8 +1,9 @@
 # Practice App
-## 1. Source Code and Deployed System:
+## 1. Deployed System, API Documentation and Source Code:
 ### 1.1. Deployed system URL (AWS): [http://3.122.232.187](http://3.122.232.187)
-### 1.2  Deployed API URL (AWS): [http://3.122.232.187/api/](http://3.122.232.187/api/)
-### 1.3. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
+### 1.2. Deployed API URL (AWS): [http://3.122.232.187/api/](http://3.122.232.187/api/)
+### 1.3. API Documentation: [http://3.122.232.187/api/swagger-ui.html](http://3.122.232.187/api/swagger-ui.html)
+### 1.4. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
 
 ## 2. Documentation
 ### 2.1. Brief description of software

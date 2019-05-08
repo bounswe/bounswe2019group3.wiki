@@ -1,0 +1,46 @@
+# Milestone 2
+
+## 1) Executive Summary
+### 1.1) Introduction
+
+### 1.2) Work done so far
+
+### 1.3) Road Ahead
+
+### 1.4) Challenges you met as a group
+
+## 2) List and status of deliverables
+| Name  | Delivery Date| Delivered| 
+|:---:| :------: | :---: | 
+| Project Plan | April 8,2019 |  :white_check_mark:| 
+| Implementation Assignment | May 6,2019|:white_check_mark:|
+
+## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
+
+## 4) Brief and clear summary of work done by each team member
+| Team Member | Contributes| 
+|---| :------: |
+|Burak İlkay Akgün| - |
+|Orkan Akısü| - |
+|Samet Demir| - |
+|Muhammet Ekrem Gezgen| - |
+|Yağmur Kahyaoğlu| - |
+|Egemen Kaplan| - |
+|Cihat Kapusuz| - |
+|Bartu Ören| - |
+|Ahmet Mert Tahran| - |
+|Sabri Bayrakdar| - |
+|Hilal Demir| - |
+
+
+## 5) Project plan
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/ProjectPlan.png?raw=true" />
+
+## 6) Evaluation of tools and processes you have used to manage your team project
+
+## 7) URLs:
+### 7.1) Deployed system URL (AWS): http://3.122.232.187
+
+### 7.2) Deployed API URL (AWS): http://3.122.232.187/api/
+
+### 7.3) API Documentation: http://3.122.232.187/api/swagger-ui.html

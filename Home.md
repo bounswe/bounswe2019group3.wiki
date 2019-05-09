@@ -29,7 +29,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [Meeting #8 (03.04.2019)](./Meeting-%238-(03.04.2019))
 * [Meeting #9 (17.04.2019)](./Meeting-%239-(17.04.2019))
 * [Meeting #10 (01.05.2019)](https://github.com/bounswe/bounswe2019group3/wiki/Meeting-%2310-(01.05.2019))
-
+* [Meeting #11 (08.05.2019)](./Meeting-%2311-(08.05.2019))
 
 ## [GitHub Research](./GitHub-Research)
 

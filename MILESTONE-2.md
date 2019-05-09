@@ -19,8 +19,13 @@
 ### Project Plan
 For Project Plan, we decided to work as a team and we divided the project plan among us.  Until this time of the term, we almost did everything on time so we did not have faced any difficulties while we were preparing the project plan. We succesfully managed to create the project plan and we updated it according to feedbacks later. We kept updating it as we move forward and do other projects and tasks.
 ### Implementation Assignment
-#### Backend
-#### Frontend
+#### Brief description of software
+This software has single word-based search engine concept. It has translation feature and according to this translation word it operates image search, lyrics&songs search and finding synonyms features. Software has a basic application interface.
+#### System requirements
+#### User manual 
+We created the user manual as it should guide the user to website application and answer the questions on her/his mind. It was not difficult to prepare user manual since our application has a basic interface.
+#### Design of product
+#### Deployed system
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributes| 

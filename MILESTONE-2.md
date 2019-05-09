@@ -1,4 +1,4 @@
-# Milestone 2
+# MILESTONE 2
 
 ## 1) Executive Summary
 ### 1.1) Introduction
@@ -16,6 +16,11 @@
 | Implementation Assignment | May 6,2019|:white_check_mark:|
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
+### Project Plan
+For Project Plan, we decided to work as a team and we divided the project plan among us.  Until this time of the term, we almost did everything on time so we did not have faced any difficulties while we were preparing the project plan. We succesfully managed to create the project plan and we updated it according to feedbacks later. We kept updating it as we move forward and do other projects and tasks.
+### Implementation Assignment
+#### Backend
+#### Frontend
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributes| 
@@ -30,7 +35,7 @@
 |Bartu Ören| - |
 |Ahmet Mert Tahran| - |
 |Sabri Bayrakdar| - |
-|Hilal Demir| - |
+|Hilal Demir| I did the sequence diagrams part in the project plan. For implementation project, I did the lyrics$songs search part in the frontend and created the general structure of application with Samet. I followed other parts that my friends did and tried to review them as much as I can.  |
 
 
 ## 5) Project plan

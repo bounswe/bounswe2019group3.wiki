@@ -40,7 +40,7 @@ We created the user manual as it should guide the user to website application an
 |Bartu Ören| - |
 |Ahmet Mert Tahran| - |
 |Sabri Bayrakdar| - |
-|Hilal Demir| I did the sequence diagrams part in the project plan. For implementation project, I did the lyrics$songs search part in the frontend and created the general structure of application with Samet. I followed other parts that my friends did and tried to review them as much as I can.  |
+|Hilal Demir| I did the sequence diagrams part in the project plan. For implementation project, I did the lyrics$songs search part in the frontend with Samet and helped him while creating the general structure of the application. I followed other parts that my friends did and tried to review them as much as I can.  |
 
 
 ## 5) Project plan

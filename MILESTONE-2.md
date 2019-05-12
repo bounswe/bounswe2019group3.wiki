@@ -48,6 +48,12 @@ We designed the class and sequence diagrams according to our previous experience
 <img src="https://github.com/bounswe/bounswe2019group3/blob/master/ProjectPlan.png?raw=true" />
 
 ## 6) Evaluation of tools and processes you have used to manage your team project
+There are 4 different tools to manage the team which we have used: WhatsApp, GitHub via Projects and Pull Request, and Discord.
+Firstly, due to asynchronous connection, there are some misunderstanding issues and non-replied messages on WhatsApp; therefore, it can easily be said that only WhatsApp is not an appropriate tool to manage a project. On the other hand, it has some advantages for instance, because WhatsApp can be used on mobile and computer, its notifications disturb you and when they are noticed, they have quick return; this feature can lead the project to gain speed. 
+GitHub Projects has the chance to be a beautiful tool to manage a project. it is a useful tool to stalk the other group member’s progress over their own parts. Therefore, it can be easily said that GitHub Projects is useful and easy tool to manage a project. 
+GitHub Pull Request give us the chance about check whether the assignments are implemented truly or not. Also, it enforces us to learn about something about the others’ part therefore every member knows something about most of the code.
+Discord connections were not effective because there was someone who does not join the connections and there was someone who did not enough speak during the meeting. Also, these connections need the special time and location to use. Furthermore, due to different internet connections, voice qualities are not equal. This fact leads undesired breaks to happen when we talk. Therefore, any call over discord is too hard for a group.
+
 
 ## 7) URLs:
 ### 7.1) Deployed system URL (AWS): http://3.122.232.187

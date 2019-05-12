@@ -2,11 +2,14 @@
 
 ## 1) Executive Summary
 ### 1.1) Introduction
-
+Our responsibilities were Project Plan and Implementation Assignment about this Milestone. In Project Plan assignment, the work done so far should be ordered in chronological order. In that way we can see how did we used our time on our project whole semester. In Implementation Assignment, we learn how to use the API’s and how to code in a group. Since most of us did only individual coding so far, that was a new experience. In this assignment we had a thought on what we are going to do in CMPE 451. 
 ### 1.2) Work done so far
+On Project Plan, we seperated the contents into titles, in that way it is easier to find a task we did very before. We used Project Lible tool for our Project Plan. Then we did the division of the labor according to these titles. Then everybody did their task and fill the Project Plan and uploaded the updated version of the Project Plan. After all the tasks on first division of labor, we checked the validness of our Project Plan and updated the necessity informations.
+	
+On Implementation Assignment, we chose Java as our language to write our assignment, Spring framework as framework and made decision on the functionalities that we will provide when we have done our job. There were 4 functionalities and these were translation, finding synonyms, images, song&lyrics. We made the division of labor according to these tasks, and implemented these functionalities. The Restful API selection is left for these tasks themselves. For the translation and finding synonyms functionalities we chose the Yandex API, for the songs&lyrics functionality we chose musixmatch API. We implemented the frontend also. We provide the unit tests about our functionalities.
 
 ### 1.3) Road Ahead
-
+Images part of Implementation Assignment is left undone and we can reassign some of us to do this part further. Our API works fine with other functionalities but with image part it would provide better experience to our user. We will update the Project Plan when we do new tasks.
 ### 1.4) Challenges you met as a group
 
 ## 2) List and status of deliverables
@@ -37,7 +40,7 @@ We designed the class and sequence diagrams according to our previous experience
 |Muhammet Ekrem Gezgen| - |
 |Yağmur Kahyaoğlu| I did the use case diagrams part in the project plan. I worked on the song and lyrics search feature for the backend part of the implementation assignment with İlkay and also implemented a unit test. I documented the system requirements of our API. |
 |Egemen Kaplan| - |
-|Cihat Kapusuz| - |
+|Cihat Kapusuz| I did the class diagrams part in the project plan. For implementation project, I did the translation feature for the backend with Mert and unit tests for the translation feature with Mert also. I merged and opened a pull request. |
 |Bartu Ören| - |
 |Ahmet Mert Tahran| I worked over the backend of the app and coded the translation part and test cases of translation with Cihat. I tried to review the other members’ codes accordingly, I merged the some of them. |
 |Sabri Bayrakdar| - |

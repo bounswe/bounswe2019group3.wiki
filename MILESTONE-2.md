@@ -35,7 +35,7 @@ We designed the class and sequence diagrams according to our previous experience
 |Orkan Akısü| - |
 |Samet Demir| - |
 |Muhammet Ekrem Gezgen| - |
-|Yağmur Kahyaoğlu| - |
+|Yağmur Kahyaoğlu| I did the use case diagrams part in the project plan. I worked on the song and lyrics search feature for the backend part of the implementation assignment with İlkay and also implemented a unit test. I documented the system requirements of our API. |
 |Egemen Kaplan| - |
 |Cihat Kapusuz| - |
 |Bartu Ören| - |

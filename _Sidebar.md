@@ -8,8 +8,9 @@
 * [Use Case Diagram](./Use-Case-Diagram)
 * [Class Diagram](./Class-Diagram)
 * [Sequence Diagrams](./Sequence-Diagrams)
-* [Milestone1](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M1-Group3.pdf)
+* [Milestone 1](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M1-Group3.pdf)
 * [Project Plan](./Project-Plan)
+* [Milestone 2](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M2-Group3.pdf)
 
 ## [Practice App](./Practice-App)
 

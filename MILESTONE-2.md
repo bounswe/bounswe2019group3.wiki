@@ -30,7 +30,7 @@ We created the user manual as it should guide the user to website application an
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributes| 
 |---| :------: |
-|Burak İlkay Akgün| - |
+|Burak İlkay Akgün| I updated the project plan according the works that are done on the implementation. I worked on the backend part of our project and I studied the song and lyrics search piece with Yağmur. Besides, on the documentation part of our project I draw the class diagram and sequence diagrams |
 |Orkan Akısü| - |
 |Samet Demir| - |
 |Muhammet Ekrem Gezgen| - |

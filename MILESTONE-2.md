@@ -30,6 +30,7 @@ We created the user manual as it should guide the user to website application an
 #### Design of product
 We designed the class and sequence diagrams according to our previous experiences, class diagram shows the general program working and also sequence diagrams show a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
 #### Deployed system
+We deployed the project to an​ Amazon AWS EC2 instance using Docker, nginx & Docker-Compose. It is currently working on http://3.122.232.187. However, we will need to change the ​deployment account since the free-tier of the account will expire soon, which we were not aware while deploying. Therefore, the IP address will be changed.
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributes| 

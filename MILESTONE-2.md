@@ -38,7 +38,7 @@ We created the user manual as it should guide the user to website application an
 |Egemen Kaplan| - |
 |Cihat Kapusuz| - |
 |Bartu Ören| - |
-|Ahmet Mert Tahran| - |
+|Ahmet Mert Tahran| I worked over the backend of the app and coded the translation part and test cases of translation with Cihat. I tried to review the other members’ codes accordingly, I merged the some of them. |
 |Sabri Bayrakdar| - |
 |Hilal Demir| I did the sequence diagrams part in the project plan. For implementation project, I did the lyrics$songs search part in the frontend with Samet and helped him while creating the general structure of the application. I followed other parts that my friends did and tried to review them as much as I can.  |
 

@@ -25,6 +25,7 @@ This software has single word-based search engine concept. It has translation fe
 #### User manual 
 We created the user manual as it should guide the user to website application and answer the questions on her/his mind. It was not difficult to prepare user manual since our application has a basic interface.
 #### Design of product
+We designed the class and sequence diagrams according to our previous experiences, class diagram shows the general program working and also sequence diagrams show a detailed knowledge and visualization of how objects communucate with each other via functions and how our system works.
 #### Deployed system
 
 ## 4) Brief and clear summary of work done by each team member

@@ -11,7 +11,7 @@ On Implementation Assignment, we chose Java as our language to write our assignm
 ### 1.3) Road Ahead
 Images part of Implementation Assignment is left undone and we can reassign some of us to do this part further. Our API works fine with other functionalities but with image part it would provide better experience to our user. We will update the Project Plan when we do new tasks.
 ### 1.4) Challenges you met as a group
-
+Most of us did not made a group project like this. All projects that we have done so far were individual ones so that was a new thing for us. After division of labor, things did not end up as we expected. Images part is left undone. We were not used to use Spring framework so it took some time to adjust using frameworks. Also we could not write documentation via Spring framework so we used Swagger for that as a solution.
 ## 2) List and status of deliverables
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 

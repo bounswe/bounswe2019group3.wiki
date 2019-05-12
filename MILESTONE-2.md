@@ -1,4 +1,4 @@
-# MILESTONE 2
+# CmpE352 Spring 2019 Group3 - MILESTONE 2
 
 ## 1) Executive Summary
 ### 1.1) Introduction
@@ -15,8 +15,11 @@ Most of us did not made a group project like this. All projects that we have don
 ## 2) List and status of deliverables
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
-| Project Plan | April 8,2019 |  :white_check_mark:| 
-| Implementation Assignment | May 6,2019|:white_check_mark:|
+| Project Plan | April 8,2019 | DONE | 
+| Implementation Assignment | May 6,2019| DONE |
+
+<br>
+<br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
 ### Project Plan
@@ -36,8 +39,8 @@ We deployed the project to an​ Amazon AWS EC2 instance using Docker, nginx & D
 | Team Member | Contributes| 
 |---| :------: |
 |Burak İlkay Akgün| I updated the project plan according the works that are done on the implementation. I worked on the backend part of our project and I studied the song and lyrics search piece with Yağmur. Besides, on the documentation part of our project I draw the class diagram and sequence diagrams |
-|Orkan Akısü| - |
 |Samet Demir| I auto-generated and modified the backend & frontend of the project according to our requirements. I developed the backend of a feature what we call "image-search" with Hilal. I also added a unit test to the feature. I developed the whole frontend with Hilal. I reviewed the codes and pull request by other members of our team. I configured Docker, nginx & Docker-Compose to prepare our AWS deployment. I deployed our project as whole to an Amazon AWS EC2 instance. In the whole process, I created issues and pull requests related to the progress. |
+|Orkan Akısü| - |
 |Muhammet Ekrem Gezgen| - |
 |Yağmur Kahyaoğlu| I did the use case diagrams part in the project plan. I worked on the song and lyrics search feature for the backend part of the implementation assignment with İlkay and also implemented a unit test. I documented the system requirements of our API. |
 |Egemen Kaplan| - |
@@ -62,6 +65,7 @@ At the beginning of the assignment as a group, we decided on what to do together
 
 
 ## 7) URLs:
+We will need to change the ​deployment account since the free-tier of the account will expire soon, which we were not aware while deploying. Therefore, the URLs will be changed. 
 ### 7.1) Deployed system URL (AWS): http://3.122.232.187
 
 ### 7.2) Deployed API URL (AWS): http://3.122.232.187/api/

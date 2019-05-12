@@ -36,7 +36,7 @@ We designed the class and sequence diagrams according to our previous experience
 |---| :------: |
 |Burak İlkay Akgün| I updated the project plan according the works that are done on the implementation. I worked on the backend part of our project and I studied the song and lyrics search piece with Yağmur. Besides, on the documentation part of our project I draw the class diagram and sequence diagrams |
 |Orkan Akısü| - |
-|Samet Demir| - |
+|Samet Demir| I auto-generated and modified the backend & frontend of the project according to our requirements. I developed the backend of a feature what we call "image-search" with Hilal. I also added a unit test to the feature. I developed the whole frontend with Hilal. I reviewed the codes and pull request by other members of our team. I configured Docker, nginx & Docker-Compose to prepare our AWS deployment. I deployed our project as whole to an Amazon AWS EC2 instance. In the whole process, I created issues and pull requests related to the progress. |
 |Muhammet Ekrem Gezgen| - |
 |Yağmur Kahyaoğlu| I did the use case diagrams part in the project plan. I worked on the song and lyrics search feature for the backend part of the implementation assignment with İlkay and also implemented a unit test. I documented the system requirements of our API. |
 |Egemen Kaplan| - |

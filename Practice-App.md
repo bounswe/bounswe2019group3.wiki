@@ -2,11 +2,11 @@
 ## 1. Deployed System, API Documentation and Source Code:
 Note: URLs have been updated since AWS Account Free Tier was expiring.
 ### 1.1. Deployed system URL (AWS): [http://18.196.122.131](http://18.196.122.131)  
-OLD (will be canceled on May 31): [http://3.122.232.187](http://3.122.232.187)
+OLD (will be cancelled on May 31): [http://3.122.232.187](http://3.122.232.187)
 ### 1.2. Deployed API URL (AWS): [http://18.196.122.131/api/](http://18.196.122.131/api/)
-OLD (will be canceled on May 31): [http://3.122.232.187/api/](http://3.122.232.187/api/)
+OLD (will be cancelled on May 31): [http://3.122.232.187/api/](http://3.122.232.187/api/)
 ### 1.3. API Documentation: [http://18.196.122.131/api/swagger-ui.html](http://18.196.122.131/api/swagger-ui.html)
-OLD (will be canceled on May 31): [http://3.122.232.187/api/swagger-ui.html](http://3.122.232.187/api/swagger-ui.html)
+OLD (will be cancelled on May 31): [http://3.122.232.187/api/swagger-ui.html](http://3.122.232.187/api/swagger-ui.html)
 ### 1.4. Source code (tested, reviewed) (Git): [practice-app](https://github.com/bounswe/bounswe2019group3/tree/master/practice-app)
 
 ## 2. Documentation

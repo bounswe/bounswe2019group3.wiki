@@ -5,8 +5,16 @@
 * **Time:** 18.00-19.30
 
 ## Attendees
-* Person 1
-* Person 2
+* Burak İlkay Akgün
+* Samet Demir
+* Yağmur Kahyaoğlu
+* Bartu Ören
+* Sabri Bayrakdar
+* Ebru Zorlu
+* Neval Tüllük
+* Hilal Mente
+* Berke Can Gürer
+* Berkay Özerbay
 
 ## Agenda
 

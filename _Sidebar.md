@@ -33,13 +33,12 @@
 
 ## Group Members
 * [Burak İlkay Akgün](./Burak-İlkay-Akgün)
-* [Orkan Akısü](./Orkan-Akısü) 
 * [Samet Demir](./Samet-Demir)
-* [Muhammet Ekrem Gezgen](./Muhammet-Ekrem-Gezgen)
 * [Yağmur Kahyaoğlu](./Yağmur-Kahyaoğlu)
-* [Egemen Kaplan](./Egemen-Kaplan)
-* [Cihat Kapusuz](./Cihat-Kapusuz)
 * [Bartu Ören](./Bartu-Ören)
-* [Ahmet Mert Tahran](./Ahmet-Mert-Tahran)
 * [Sabri Bayrakdar](./Sabri-Bayrakdar)
-* [Hilal Demir](./Hilal-Demir)
+* [Ebru Zorlu](./Ebru-Zorlu)
+* [Neval Tüllük](./Neval-Tüllük)
+* [Hilal Mente](./Hilal-Mente)
+* [Berke Can Gürer](./Berke-Can-Gürer)
+* [Berkay Özerbay](./Berkay-Özerbay)

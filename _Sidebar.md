@@ -29,6 +29,7 @@
 * [Meeting #9 (17.04.2019)](./Meeting-%239-(17.04.2019))
 * [Meeting #10 (01.05.2019)](./Meeting-%2310-(01.05.2019))
 * [Meeting #11 (08.05.2019)](./Meeting-%2311-(08.05.2019))
+* [Meeting #12 (01.10.2019)](./Meeting-%2312-(01.10.2019))
 ## [GitHub Research](./GitHub-Research)
 
 ## Group Members

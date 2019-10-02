@@ -31,8 +31,8 @@
 * [Meeting #11 (08.05.2019)](./Meeting-%2311-(08.05.2019))
 
 ## Meeting Notes-451
-* [Meeting #1 (01.10.2019)](./Meeting-%2312-(01.10.2019))
-* [Meeting #2 (01.10.2019)](./Meeting-%2313-(01.10.2019))
+* [Meeting #12 (01.10.2019)](./Meeting-%2312-(01.10.2019))
+* [Meeting #13 (01.10.2019)](./Meeting-%2313-(01.10.2019))
 ## [GitHub Research](./GitHub-Research)
 
 ## Group Members

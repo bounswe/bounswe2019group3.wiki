@@ -17,7 +17,7 @@
 
 ## [Communication Plan](./Communication-Plan)
 
-## Meeting Notes
+## Meeting Notes-352
 * [Meeting #1 (13.02.2019)](./Meeting-%231-(13.02.2019))
 * [Meeting #2 (20.02.2019)](./Meeting-%232--(-20.02.19-))
 * [Meeting #3 (27.02.2019)](./Meeting-%233-(27.02.2019))
@@ -29,8 +29,10 @@
 * [Meeting #9 (17.04.2019)](./Meeting-%239-(17.04.2019))
 * [Meeting #10 (01.05.2019)](./Meeting-%2310-(01.05.2019))
 * [Meeting #11 (08.05.2019)](./Meeting-%2311-(08.05.2019))
-* [Meeting #12 (01.10.2019)](./Meeting-%2312-(01.10.2019))
-* [Meeting #13 (01.10.2019)](./Meeting-%2313-(01.10.2019))
+
+## Meeting Notes-451
+* [Meeting #1 (01.10.2019)](./Meeting-%2312-(01.10.2019))
+* [Meeting #2 (01.10.2019)](./Meeting-%2313-(01.10.2019))
 ## [GitHub Research](./GitHub-Research)
 
 ## Group Members

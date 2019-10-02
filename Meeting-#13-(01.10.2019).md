@@ -21,11 +21,17 @@
 1. Decide database language and frameworks.
 2. Determine database table fields for authentication.
 3. Determine api endpoint for authentication.
+4. Decide frontend language and frameworks.
+5. Determine the color and logo will be used in project.
+6. Determine the design of registration, login and profil pages.
 
 ## Discussions
 
 1. Discussion about database language and frameworks.
 2. Discussion about database table fields.
+3. Discussion about frontend language and frameworks.
+4. Discussion about the color and logo.
+5. Discussion about the design and functionality of registration, login and profil pages.
 
 
 ## Actions
@@ -33,3 +39,4 @@
 |   | Action | Who | Deadline |
 |---| :------: | :---: | :--------: |
 | 1 | Create server and database and connect them to each other. | Samet, Berkay, Sabri  | 08.10.19 | 
+| 2 | Implementation of registration and login pages (and also optionally profile page) | Hilal, Neval, İlkay | 08.10.19 | 

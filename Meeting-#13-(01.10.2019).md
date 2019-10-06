@@ -18,7 +18,7 @@
 
 ## Agenda
 
-1. Decide database language and frameworks.
+1. Decide database, language and frameworks for the backend.
 2. Determine database table fields for authentication.
 3. Determine api endpoint for authentication.
 4. Decide frontend language and frameworks.
@@ -28,8 +28,8 @@
 
 ## Discussions
 
-1. Discussion about database language and frameworks.
-2. Discussion about database table fields.
+1. Discussion about database, language and frameworks for the backend.
+2. Discussion about authentication table fields.
 3. Discussion about frontend language and frameworks.
 4. Discussion about the color and logo.
 5. Discussion about the design and functionality of registration, login and profil pages.
@@ -39,6 +39,7 @@
 
 |   | Action | Who | Deadline |
 |---| :------: | :---: | :--------: |
-| 1 | Create server and database and connect them to each other. | Samet, Berkay, Sabri  | 08.10.19 | 
-| 2 | Implementation of registration and login pages (and also optionally profile page) | Hilal, Neval, İlkay | 08.10.19 | 
-| 3 | Implementation of registration and login pages for Android | Ebru, Bartu, Berke, Yağmur | 08.10.19 | 
+| 1 | Implementation of authentication(signup, login, logout) | Samet, Berkay, Sabri  | 08.10.19 | 
+| 2 | Deployment of the backend to Amazon AWS | Samet, Berkay, Sabri  | 08.10.19 | 
+| 3 | Implementation of registration and login pages (and also optionally profile page) | Hilal, Neval, İlkay | 08.10.19 | 
+| 4 | Implementation of registration and login pages for Android | Ebru, Bartu, Berke, Yağmur | 08.10.19 | 

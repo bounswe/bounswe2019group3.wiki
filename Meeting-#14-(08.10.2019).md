@@ -30,6 +30,8 @@
 2. Discussion about backend - frontend - android exam page connection.
 3. Discussion about Updates on profile page.
 4. Discussion about Logout property of web frontend.
+5. Discussion about the related API endpoints.
+6. Discussion about the design of the related database tables. 
 
 
 
@@ -39,4 +41,6 @@
 |---| :------: | :---: | :--------: |
 | 1 | Implementation of exam page of web application | Hilal, Neval, İlkay | 15.10.19 | 
 | 2 | Changes on exam page of web application | Hilal, Neval, İlkay | 15.10.19 | 
-| 3 | Implementation of Logout | Hilal, Neval, İlkay | 15.10.19 | 
+| 3 | Implementation of Logout for web application | Hilal, Neval, İlkay | 15.10.19 | 
+| 4 | Implementation of the API endpoints related to language level determination exam | Samet, Sabri, Berkay | 15.10.19 | 
+| 5 | Updating the deployment according to the changes made on the backend | Samet, Sabri, Berkay | 15.10.19 | 

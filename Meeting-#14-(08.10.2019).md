@@ -32,6 +32,9 @@
 4. Discussion about Logout property of web frontend.
 5. Discussion about the related API endpoints.
 6. Discussion about the design of the related database tables. 
+7. Discussion about usage of activities and fragments for Android.
+8. Discussion about user flows for recently signed in users.
+9. Discussion about question screen design.
 
 
 
@@ -44,3 +47,8 @@
 | 3 | Implementation of Logout for web application | Hilal, Neval, İlkay | 15.10.19 | 
 | 4 | Implementation of the API endpoints related to language level determination exam | Samet, Sabri, Berkay | 15.10.19 | 
 | 5 | Updating the deployment according to the changes made on the backend | Samet, Sabri, Berkay | 15.10.19 | 
+| 6 | Implementation of language selection screen for mobile application | Ebru, Berke, Bartu, Yağmur | 15.10.19 | 
+| 7 | Implementation of question screen for mobile application | Ebru, Berke, Bartu, Yağmur | 15.10.19 |
+| 8 | Making connections with backend for new endpoints (mobile) | Ebru, Berke, Bartu, Yağmur | 15.10.19 | 
+ 
+

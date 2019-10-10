@@ -1,5 +1,5 @@
 ## Glossary
-* **Registered User:** a  registered  person whose purpose is to learn and/or to provide expert skill or knowledge in one or more languages
+* **Registered User:** a  registered  person whose purpose is to learn and/or to provide skill or knowledge in one or more languages
 * **Guest User:** a person who have not logged in or registered yet
 * **Admin:** a person whose purpose is to keep the platform intact
 * **The platform:** the product with its whole functionality
@@ -34,6 +34,7 @@ A registered user shall be able to choose one or more languages in order to lear
 * **1.1.3.1.9** A registered user shall be able to access the writing materials.
 * **1.1.3.1.10** A registered user shall be able to access the exercises related to the writing materials.
 * **1.1.3.1.11** A registered user shall be able to upload handwritten writing exercises.
+* **1.1.3.1.12** A registered user shall be able to accept providing writing consultancy to other users.
 ###### 1.1.3.2 Guest User
 * **1.1.3.2.1** A guest user shall be able to access to a directory of listening materials categorized by language level.
 * **1.1.3.2.2** A guest user shall be able to access to a directory of reading materials categorized by language level.
@@ -43,8 +44,8 @@ A registered user shall be able to choose one or more languages in order to lear
 * **1.1.4.1** A registered user shall be able reach the materials and exercises that are for their current level.
 * **1.1.4.2** A registered  user shall be able to reach materials and exercises of the lower levels.
 ##### 1.1.5 Consultancy for Writing Exercises
-* **1.1.5.1** A registered  user shall be able to choose a proficient user from the recommended list of proficient users in order to consult.  
-* **1.1.5.2** A registered user shall be able to send his/her writing exercises to other users who are proficient in order to get feedback.
+* **1.1.5.1** A registered  user shall be able to choose a user from the recommended list of users or by searching a user by his/her username in order to consult.
+* **1.1.5.2** A registered user shall be able to send his/her writing exercises to other users who accept to provide writing consultancy in order to get feedback.
 ##### 1.1.6 User Profiles 
 ###### 1.1.6.1 Username
 Username of a registered user shall be able to seen from the profile of the user.
@@ -63,8 +64,8 @@ A guest user should have no profile.
 Registered users shall be able to annotate texts and images within the system.
 ##### 1.1.8 New Materials
 * **1.1.8.1** Registered users in the corresponding language shall be able to upload new learning materials and exercises.
-* **1.1.8.2** Newly-added materials shall be evaluated by the proficient users of the corresponding language. 
-* **1.1.8.3** Materials which are approved by any proficient user or admin shall be integrated into the system.
+* **1.1.8.2** Newly-added materials shall be evaluated by the admin users. 
+* **1.1.8.3** Materials which are approved by any admin user shall be integrated into the system.
 ##### 1.1.9 Messaging
 * **1.1.9.1** Registered users shall be able to send a chat request to other users in the corresponding language that user want to learn.
 * **1.1.9.2** Registered users shall be able to accept the chat request received from other registered users.
@@ -87,17 +88,18 @@ The system shall provide a test to registered users after completing a certain a
 ##### 1.2.2 Automated Grading
 * **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
 * **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
-##### 1.2.3 Proficient User Recommendation
-The system shall recommend users who are proficient in the corresponding language to a user based on the level of the user.
+##### 1.2.3 User Recommendation
+The system shall recommend other users to users to consult for writing according to their proficiency level in the corresponding language.
 ##### 1.2.4 Progress Statistics
 The system shall provide statistics about completed/uncompleted exercises, achievement.
-##### 1.2.5 Expert Determination
-The system shall provide a proficiency test to users that want to become an expert on any language.
+##### 1.2.5 Accepting Consultancy
+The system shall provide an option for users to accept if they are willing to provide writing consultancy for other users.
 ##### 1.2.6 Semantic Searching
 The system shall provide a semantic searching mechanism.
 ##### 1.2.7 Admin
-* **1.2.7.1** The system shall have some admins who are responsible of reports.
+* **1.2.7.1** The system shall have some admins who are responsible of reports and new materials.
 * **1.2.7.2** An admin shall evaluate the report that come from the users.
+* **1.2.7.3** An admin shall evaluate the new materials that are added by users and shall accept or reject the material to be entegrated to the system.
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements
@@ -106,6 +108,7 @@ The platform and the materials should be accessible at any time, from anywhere.
 ##### 2.2.1 Web application
 * **2.2.1.1** The Web application shall support Google Chrome 48 and later.
 * **2.2.1.2** The Web application should support Google Chrome 32 and later.
+
 ##### 2.2.2 Android
 * **2.2.2.1** The Android Application shall support Android 6: Marshmallow and later in order to support modern devices.
 * **2.2.2.2** The Android Application should support Android 4.4: KitKat and later in order to support older devices.

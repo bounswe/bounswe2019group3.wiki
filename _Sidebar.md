@@ -34,6 +34,7 @@
 * [Meeting #12 (01.10.2019)](./Meeting-%2312-(01.10.2019))
 * [Meeting #13 (01.10.2019)](./Meeting-%2313-(01.10.2019))
 * [Meeting #14 (08.10.2019)](./Meeting-%2314-(08.10.2019))
+* [Meeting #15 (15.10.2019)](./Meeting-%2314-(15.10.2019))
 
 ## [GitHub Research](./GitHub-Research)
 

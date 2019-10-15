@@ -18,7 +18,7 @@
 
 ## Agenda
 
-1. Update&Sidebar Profile Page
+1. Update Sidebar&Profile Page
 2. Logout property of web frontend.
 3. Static Homepage Edit of Web frontend.
 4. Error Notation of web frontend.
@@ -26,7 +26,7 @@
 
 ## Discussions
 
-1. Discussion about update&Sidebar Profile Page on frontend.
+1. Discussion about Sidebar Profile Page on frontend.
 2. Discussion about logout property of web frontend.
 3. Discussion about static Homepage Edit of Web frontend.
 4. Discussion about error Notation of web frontend.

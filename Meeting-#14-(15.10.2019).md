@@ -13,7 +13,7 @@ Back-up Meeting Notes:
 * Berkay Özerbay
 
 ## What's done:
-Issues due to Docker installations have been resolved
+* Issues due to Docker installations have been resolved
 
 ## Agenda
 
@@ -21,9 +21,10 @@ Issues due to Docker installations have been resolved
 
 ## Discussions
 
-1. Which properties should be in the columns of the Profile table
-1. Which tags should be used for exercises in Db
-1. Endpoints
+* Which properties should be in the columns of the Profile table
+* Which tags should be used for exercises in Db
+* Endpoints
 
 ## Action
-1. Agenda-1 is assigned to Berkay and Sabri.
+
+| 1 | Agenda- 1 | Sabri,Berkay | 21.10.19 |

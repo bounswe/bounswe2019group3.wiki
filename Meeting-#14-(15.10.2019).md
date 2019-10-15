@@ -21,9 +21,9 @@ Back-up Meeting Notes:
 
 ## Discussions
 
-1.Which properties should be in the columns of the Profile table
-2.Which tags should be used for exercises in Db
-3.Endpoints
+Which properties should be in the columns of the Profile table
+Which tags should be used for exercises in Db
+Endpoints
 
 ## Action
 1. Agenda-1 is assigned to Berkay and Sabri.

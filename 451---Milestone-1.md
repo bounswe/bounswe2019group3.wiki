@@ -1,4 +1,4 @@
-# CmpE352 Spring 2019 Group3 - MILESTONE 2
+# CmpE451 Fall 2019 Group3 - MILESTONE 1
 
 ## 1) Executive Summary
 ### 1.1) Introduction

@@ -13,7 +13,7 @@ Welcome to the BOUN SWE 2019 Group 3 wiki!
 * [352 - Milestone 1](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M1-Group3.pdf)
 * [Project Plan](./Project-Plan)
 * [352 - Milestone 2](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/M2-Group3.pdf)
-* [451 - Milestone 1]()
+* [451 - Milestone 1](./451---Milestone-1)
 
 ## [Practice App](./Practice-App)
 

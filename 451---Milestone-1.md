@@ -44,10 +44,10 @@ agile plan where we can argue and decide to add a certain feature and do the imp
 then review it before moving to the next feature.
 
 ### 3.1) Authentication Feature
-According to our requirements there are certain things that a registered user can do but a guest user can not. To design our application according to this requirement we implemented authentication feature so after signing up a user can access all features a registered user can and if the user doesn't login or doesn't have an account, s/he only can access to the restiricted material.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; According to our requirements there are certain things that a registered user can do but a guest user can not. To design our application according to this requirement we implemented authentication feature so after signing up a user can access all features a registered user can and if the user doesn't login or doesn't have an account, s/he only can access to the restiricted material.
 
 ### 3.2) Language Level Exam Feature
-This feature implemented first because the first thing the user should do after signing up to start learning a language is to determine how well s/he knows the language. With this evaluation the user wont struggle for the exercises which are too hard for him/her or wont waste time on the exercises s/he already knows. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This feature implemented first because the first thing the user should do after signing up to start learning a language is to determine how well s/he knows the language. With this evaluation the user wont struggle for the exercises which are too hard for him/her or wont waste time on the exercises s/he already knows. 
 
 ### 3.3) User Profile Feature
 

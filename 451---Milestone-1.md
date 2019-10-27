@@ -14,8 +14,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We will continue to our implementations following our requirements to add more features to our application. We are planning to add features like sending an essay to another user, level specific reading, writing and listening exercises and a chatting feature for the users. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are also planning to add a search feature, rating other users and commenting on their profile in the following weeks and finally we will be trying to make our application annotation-friendly.<br> 
 
-### 1.4) Challenges you met as a group
-
 ## 2) List and status of deliverables
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
@@ -458,3 +456,11 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 
 
 ## 10) Evaluation of tools and managing the project
+
+### Challenges you met as a group
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Even though we work properly as a group, sometimes we have a lack of communication.And these tiny conflict may cause some problems.In our case, we have a misunderstanding for describing id of question choices to check whether the answer is true or false.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Some of us think that:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“The id of choices should be unique ( independent from question ) and has a autoincrement property”<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the other hand the others think like that:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; “The id of choices should be a representation for each question as 0,1,2,3 for A,B,C,D.”<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result of this conflict was a waste of time.Because some members of group who send request to server got wrong evaluation grade.Anyway it didn't take so long, as soon as we find out that situation, we synchronize the server with mobile and web apps.

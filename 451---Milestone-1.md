@@ -432,7 +432,7 @@ GET /api/user/:username/language/level
 
 ### the workflow
 - a) Whole group discusses what functionalities are needed to provide the next feature
-#### b) Backend team determines the API endpoints related to the functionalities and provides API documentation for them
+- b) Backend team determines the API endpoints related to the functionalities and provides API documentation for them
 - c) Each team implements their side with respect to the specified API endpoints on their own branch
 - d) Each team merges its code to master branch regularly
 - e) Master branch is merged to the ​production branch in order to deploy the feature

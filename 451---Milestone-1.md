@@ -22,11 +22,12 @@
 | Implementation of authentication (backend)  | October 8,2019 | DONE |
 | Implementation of registration and login pages for web  | October 8,2019 | DONE  | 
 | Implementation of registration and login pages for mobile | October 8,2019 | DONE  | 
-| Implementation of the API endpoints (backend) | October 15,2019 | DONE  |
+| Implementation of level exam (backend) | October 15,2019 | DONE  |
 | Implementation of profile page for web | October 15,2019| DONE  | 
 | Implementation of exam page for web | October 15,2019| DONE  |
 | Implementation of language selection screen for mobile | October 15,2019| DONE  |
 | Implementation of question screen for mobile | October 15,2019| DONE  |
+| Implementation of user profile (backend) | October 22,2019| DONE  |
 | Implementation of profile page for mobile | October 22,2019| DONE  |
 | Implementation of Logout for web | October 22,2019| DONE  |
 
@@ -34,10 +35,14 @@
 <br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
-### Status of deliverables
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
-that every application should have and some application specific features like our 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout features that every application should have and some application specific features like our 
 profile page and level determination exam. 
+
+### 3.1) Authentication Feature
+
+### 3.2) Language Level Exam Feature
+
+### 3.3) User Profile Feature
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 

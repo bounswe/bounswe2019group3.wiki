@@ -412,4 +412,35 @@ GET /api/user/:username/language/level
 
 ## 9) The code structure and group process
 
+### the code structure:
+- [/project](https://github.com/bounswe/bounswe2019group3/tree/master/project)
+	* [/project/backend](https://github.com/bounswe/bounswe2019group3/tree/master/project/backend) includes backend application
+	* [/project/frontend](https://github.com/bounswe/bounswe2019group3/tree/master/project/frontend) includes frontend application
+	* [/project/mobile](https://github.com/bounswe/bounswe2019group3/tree/master/project/mobile) includes mobile application
+	* [/project/nginx](https://github.com/bounswe/bounswe2019group3/tree/master/project/nginx) includes nginx configurations
+	* [/project/docker-compose.yml](https://github.com/bounswe/bounswe2019group3/tree/master/project/docker-compose.yml) includes docker-compose configurations for production environment
+	* [/project/docker-compose.dev.yml](https://github.com/bounswe/bounswe2019group3/tree/master/project/docker-compose.dev.yml) includes docker-compose configurations for development environment
+	* [/project/docker-compose.test.yml](https://github.com/bounswe/bounswe2019group3/tree/master/project/docker-compose.test.yml) includes docker-compose configurations for test environment
+- [/.travis.yml](https://github.com/bounswe/bounswe2019group3/tree/master/.travis.yml) includes travis configurations
+
+### the branches
+- [backend-dev](https://github.com/bounswe/bounswe2019group3/tree/backend-dev) is used for backend development
+- [frontend](https://github.com/bounswe/bounswe2019group3/tree/frontend) is used for frontend development
+- [mobile](https://github.com/bounswe/bounswe2019group3/tree/mobile) is used for mobile development
+- [master](https://github.com/bounswe/bounswe2019group3/tree/master) is used to keep the code together
+- [production](https://github.com/bounswe/bounswe2019group3/tree/master) is used for continues (auto) deployment 
+
+### the workflow
+#### a) Whole group discusses what functionalities are needed to provide the next feature
+#### b) Backend team determines the API endpoints related to the functionalities and provides API documentation for them
+#### c) Each team implements their side with respect to the specified API endpoints on their own branch
+#### d) Each team merges their code to master branch regularly
+#### e) Master branch is merged to production branch in order to deploy the feature
+
+### teams
+#### backend: Samet, Sabri, Berkay
+#### fronend: Ilkay, Neval, Hilal
+#### mobile: Yağmur, Bartu, Ebru, Berke
+
+
 ## 10) Evaluation of tools and managing the project

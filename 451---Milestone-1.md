@@ -188,8 +188,237 @@ The personal information, contact information, copyrighted contents, license iss
 * **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
 
 ## 6) API documentation
+<a name="top"></a>
+# bounswe2019group3-backend v1.0.0
 
-## 7) Project plan (to be updated)
+backend project
+
+- [auth](#auth)
+	- [login](#login)
+	- [logout](#logout)
+	- [signup](#signup)
+	
+- [language](#language)
+	- [returns available languages](#returns-available-languages)
+	- [evaluates level determination exam](#evaluates-level-determination-exam)
+	- [returns level determination exam questions](#returns-level-determination-exam-questions)
+	
+- [user](#user)
+	- [returns all users](#returns-all-users)
+	- [returns user details](#returns-user-details)
+	- [update user details](#update-user-details)
+	- [returns user comments](#returns-user-comments)
+	- [returns user language level details](#returns-user-language-level-details)
+	
+
+# <a name='auth'></a> auth
+
+## <a name='login'></a> login
+[Back to top](#top)
+
+
+
+```
+POST /api/auth/login
+```
+
+### Request body(JSON) Parameters
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| id | `String` | <p>username or email of the user.</p> |
+| password | `String` | <p>password of the user.</p> |
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| username | `String` |  |
+| email | `String` |  |
+## <a name='logout'></a> logout
+[Back to top](#top)
+
+
+
+```
+POST /api/auth/logout
+```
+
+### Success 204
+
+## <a name='signup'></a> signup
+[Back to top](#top)
+
+
+
+```
+POST /api/auth/signup
+```
+
+### Request body(JSON) Parameters
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| username | `String` |  |
+| email | `String` |  |
+| password | `String` |  |
+
+### Success 204
+
+# <a name='language'></a> language
+
+
+
+## <a name='returns-available-languages'></a> returns available languages
+[Back to top](#top)
+
+
+
+```
+GET /api/language/
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| language | `Object[]` | <p>list of languages</p> |
+| language.name | `String` | <p>language name</p> |
+| language.abbr | `String` | <p>language abbreviation</p> |
+## <a name='evaluates-level-determination-exam'></a> evaluates level determination exam
+[Back to top](#top)
+
+
+
+```
+POST /api/language/:language_abbr/exam/evaluate
+```
+
+### Request body(JSON) Parameters
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| answers | `Object[]` | <p>list of answers</p> |
+| answers.question_id | `Integer` | <p>question id</p> |
+| answers.choices_id | `Integer` | <p>choices id</p> |
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| grade | `String` | <p>result of evaluation</p> |
+## <a name='returns-level-determination-exam-questions'></a> returns level determination exam questions
+[Back to top](#top)
+
+
+
+```
+GET /api/language/:language_abbr/exam/questions
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| questions | `Object[]` | <p>list of exam questions</p> |
+| questions.id | `Integer` | <p>question id</p> |
+| questions.desc | `String` | <p>question description</p> |
+| questions.choices | `Object[]` | <p>answer choices</p> |
+| questions.choices.id | `Integer` | <p>answer choices id</p> |
+| questions.choices.desc | `String` | <p>answer choices description</p> |
+# <a name='user'></a> user
+
+## <a name='returns-all-users'></a> returns all users
+[Back to top](#top)
+
+
+
+```
+GET /api/user/
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| user | `Object` | <p>user object</p> |
+| user.username | `String` | <p>username</p> |
+## <a name='returns-user-details'></a> returns user details
+[Back to top](#top)
+
+
+
+```
+GET /api/user/:username
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| user | `Object` | <p>user object</p> |
+| user.username | `String` | <p>username</p> |
+| user.email | `String` | <p>email</p> |
+| user.bio | `String` | <p>biography text</p> |
+| user.avatar | `String` | <p>avatar url</p> |
+| user.rating | `Float` | <p>rating from comments</p> |
+## <a name='update-user-details'></a> update user details
+[Back to top](#top)
+
+
+
+```
+POST /api/user/:username
+```
+
+### Request body(JSON) Parameters
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| user | `Object` | <p>user object</p> |
+| user.bio | `String` | <p>biography text</p> |
+| user.avatar | `String` |  |
+
+
+## <a name='returns-user-comments'></a> returns user comments
+[Back to top](#top)
+
+
+
+```
+GET /api/user/:username/comments
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| comments | `Object[]` | <p>comments</p> |
+| comments.text | `String` | <p>comment text</p> |
+| comments.rating | `String` | <p>comment rating</p> |
+| comments.comment_by | `String` | <p>author of comment</p> |
+| comments.comment_to | `String` | <p>target of comment</p> |
+| comments.createdAt | `String` | <p>creation time of comment</p> |
+## <a name='returns-user-language-level-details'></a> returns user language level details
+[Back to top](#top)
+
+
+
+```
+GET /api/user/:username/language/level
+```
+
+
+
+### Success 200
+| Name     | Type       | Description                           |
+|:---------|:-----------|:--------------------------------------|
+| language_levels | `Object[]` | <p>language levels</p> |
+| language_levels.lang_abbr | `String` | <p>language abbr</p> |
+| language_levels.grade | `String` | <p>language level</p> |
+
+
+## 7) Project plan
 <img src="https://github.com/bounswe/bounswe2019group3/blob/master/451-project_plan/ProjectPlan-1.png" />
 
 ## 8) User scenarios you presented during the milestone presentation

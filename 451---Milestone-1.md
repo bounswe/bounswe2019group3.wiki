@@ -49,6 +49,18 @@ We are also planning to add a search feature, rating other users and commenting 
 
 ## 5) Requirements
 
+## Glossary
+* **Registered User:** a  registered  person whose purpose is to learn and/or to provide skill or knowledge in one or more languages
+* **Guest User:** a person who have not logged in or registered yet
+* **Admin:** a person whose purpose is to keep the platform intact
+* **The platform:** the product with its whole functionality
+* **Web Application:** a software which provides a user interface to browse the content on a Web Browser
+* **Android Application:** a software which provides a user interface to browse the content on Android Mobile Operating System without using a Web Browser
+* **API**: an Application Programming Interface
+* **API Application:** a software which provides necessary data to the user interface applications
+
+
+## Requirements
 
 ### 1. Functional Requirements
 #### 1.1 User Requirements

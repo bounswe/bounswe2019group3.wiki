@@ -460,7 +460,7 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 
 
 ### Tools
-These are the tools used by our team which are not essentially required.
+These are the tools and services used by our team which are not essentially required.
 
 #### Sequelize
 This is an Object Relational Mapping(ORL) solution that the backend team uses in order to avoid writing SQL queries directly. It helped us write less, do more. It is good to abstract away the database details with an ORL solution.
@@ -468,11 +468,11 @@ This is an Object Relational Mapping(ORL) solution that the backend team uses in
 #### Docker / Docker-Compose
 These are used to containerize the code so that we do not need to deal with environment-specific situations such as version management and installation of tools for each machine. It helps us focus more on development and avoid configuration problems such as database connection configurations.
 
-### Deployment: Amazon AWS EC2 Instance 
-An interesting problem that we have recently experienced was kind of related to the overuse of the free-tier Amazon AWS EC2 instance. We were trying to compile the android application inside a docker container on the server for each time the production branch is changed. The purpose is to generate the latest android application apk so that it could be accessed online. The problem was that the android compilation process takes much of computational resources​ for a few minutes and the EC2 instance that we are using was only allowed​ to give %10 of the CPU to our usage. This means that if we operate over %10 for enough time Amazon system blocks our CPU usage and our server becomes unresponsive. It took some time to understand the issue. We resolved the problem by limiting the computational resources of the docker container. Now, the android application apk is compiled and updated approximately 5-8 hours for each time there is a change in​ the production branch. The takeaway is to know the limit of the available resources before you attempt to do something unusual.
-
 #### Travis
 We currently use Travis for Continues Deployment purposes​. It helps save time when the code needs to deployed by automating the deployment. We almost never need to ssh into the server or do anything on the server excluding ​some special problems such as the disc space problem that we have recently experienced.
+
+#### Deployment: Amazon AWS EC2 Instance 
+An interesting problem that we have recently experienced was kind of related to the overuse of the free-tier Amazon AWS EC2 instance. We were trying to compile the android application inside a docker container on the server for each time the production branch is changed. The purpose is to generate the latest android application apk so that it could be accessed online. The problem was that the android compilation process takes much of computational resources​ for a few minutes and the EC2 instance that we are using was only allowed​ to give %10 of the CPU to our usage. This means that if we operate over %10 for enough time Amazon system blocks our CPU usage and our server becomes unresponsive. It took some time to understand the issue. We resolved the problem by limiting the computational resources of the docker container. Now, the android application apk is compiled and updated approximately 5-8 hours for each time there is a change in​ the production branch. The takeaway is to know the limit of the available resources before you attempt to do something unusual.
 
 
 ### Challenges you met as a group

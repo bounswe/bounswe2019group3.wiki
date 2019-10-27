@@ -62,7 +62,7 @@ then review it before moving to the next feature.
 |Bartu Ören| - |
 |Sabri Bayrakdar| - |
 |Ebru Zorlu| - |
-|Neval Tüllük| implementation of signup page with Hilal and İlkay <br> implementation of the login page with Hilal and İlkay <br> implementation of the router <br> implementation of the profile page with Hilal and İlkay <br> implementation of the exam page with Hilal and İlkay <br> implementation of the language selection for the exam page with Hilal and İlkay |
+|Neval Tüllük| I implement signup, signin profile and exam pages with İlkay and Hilal, the sidebar navigation and sending answers to database logic with Hilal. I also implemented the router.|
 |Hilal Mente| - |
 |Berke Can Gürer| - |
 |Berkay Özerbay| -  |

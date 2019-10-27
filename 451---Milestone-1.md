@@ -34,7 +34,10 @@
 <br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+#Status of deliverables
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
+that every application should have and some application specific features like our 
+profile page and level determination exam. 
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 

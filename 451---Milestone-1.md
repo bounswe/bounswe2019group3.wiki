@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we completed the login, sign-up, and log-out features of our web and mobile applications, and the language level determination feature to correctly identify how well the user knows a certain language. We also completed the profile page for both web and android application as the default page that the user will see when s/he sign-up or login, and after s/he completes the level determination test for a language.<br>
 ### 1.3) Road ahead
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We will continue to our implementations following our requirements to add more features to our application. We are planning to add features like sending an essay to another user, level specific reading, writing and listening exercises and a chatting feature for the users. <br>
-We are also planning to add a search feature, rating other users and commenting on their profile in the following weeks.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We are also planning to add a search feature, rating other users and commenting on their profile in the following weeks and finally we will be trying to make our application annotation-friendly.<br> 
 
 ### 1.4) Challenges you met as a group
 

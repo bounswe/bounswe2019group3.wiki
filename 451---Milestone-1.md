@@ -32,7 +32,7 @@
 <br>
 <br>
 
-## 3) Evaluation of the status​ of deliverables and its impact on your project plan
+## 3) Evaluation of the status of deliverables and its impact on your project plan
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
 that every application should have and some application specific features like our 
 profile page and level determination exam. Our application is building up and we are
@@ -55,7 +55,7 @@ then review it before moving to the next feature.
 | Team Member | Contributions | 
 |---| :------: |
 |Burak İlkay Akgün| We implemented signup, signin, profile and exam pages with Neval and Hilal as frontend team, and I implemented connections of login, register, profile and exam pages with backend(databases).Moreover, I converted exam and profile pages to dynamic form from static version, also I used cookies to save some data and provide logout mechanism. I prepared the project plan according the process of works done. |
-|Samet Demir| I am a member of the backend team. I manage the integrity between teams. I am also the one helping other teams when they need help. As a member of backend team, up to now, I took the lead in the determination of all API endpoints, I implemented authentication API endpoints, developed tests for them, helped Sabri & Berkay to learn the tools and processes we used for backend development, and reviewed the code developed by them. I configured Nginx, Docker, Docker-Compose & Travis. These configurations include containerization of the whole code base with Docker, Continues Deployment with Travis, redirection configurations for the frontend, backend, mobile(.apk file) applications and a maintenance page with Nginx. I configured the Amazon AWS EC2 instance for deployment with Sabri. I helped the android team to handle the cookie(authentication token). I helped the frontend team about CORS(Cross Origin Resource Sharing) problem they face in their development environment. I occasionally helped the frontend team about the ​usage of ReactJS, React-Router and Axios. |
+|Samet Demir| I am a member of the backend team. I manage the integrity between teams. I am also the one helping other teams when they need help. As a member of backend team, up to now, I took the lead in the determination of all API endpoints, I implemented authentication API endpoints, developed tests for them, helped Sabri & Berkay to learn the tools and processes we used for backend development, and reviewed the code developed by them. I configured Nginx, Docker, Docker-Compose & Travis. These configurations include containerization of the whole code base with Docker, Continues Deployment with Travis, redirection configurations for the frontend, backend, mobile(.apk file) applications and a maintenance page with Nginx. I configured the Amazon AWS EC2 instance for deployment with Sabri. I helped the android team to handle the cookie(authentication token). I helped the frontend team about CORS(Cross Origin Resource Sharing) problem they face in their development environment. I occasionally helped the frontend team about the usage of ReactJS, React-Router and Axios. |
 |Yağmur Kahyaoğlu| - |
 |Bartu Ören| - |
 |Sabri Bayrakdar| - |
@@ -447,7 +447,7 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 - b) Backend team determines the API endpoints related to the functionalities and provides API documentation for them
 - c) Each team implements their side with respect to the specified API endpoints on their own branch
 - d) Each team merges its code to master branch regularly
-- e) Master branch is merged to the ​production branch in order to deploy the feature
+- e) Master branch is merged to the production branch in order to deploy the feature
 
 ### teams
 - backend: Samet, Sabri, Berkay
@@ -466,7 +466,10 @@ These are the tools used by our team which are not essentially required.
 This is an Object Relational Mapping(ORL) solution that the backend team uses in order to avoid writing SQL queries directly. It helped us write less, do more. It is good to abstract away the database details with an ORL solution.
 
 #### Docker / Docker-Compose
-These are used to containerize the code so that we do not need to deal with environment-specific situations such as version management and installation of tools for​ each machine. It helps us focus more on development and avoid configuration problems such as database connection configurations.
+These are used to containerize the code so that we do not need to deal with environment-specific situations such as version management and installation of tools for each machine. It helps us focus more on development and avoid configuration problems such as database connection configurations.
+
+### Deployment: Amazon AWS EC2 Instance 
+An interesting problem that we have recently experienced was kind of related to the overuse of the free-tier Amazon AWS EC2 instance. We were trying to compile the android application inside a docker container on the server for each time the production branch is changed. The purpose is to generate the latest android application apk so that it could be accessed online. The problem was that the android compilation process takes much of computational resources​ for a few minutes and the EC2 instance that we are using was only allowed​ to give %10 of the CPU to our usage. This means that if we operate over %10 for enough time Amazon system blocks our CPU usage and our server becomes unresponsive. It took some time to understand the issue. We resolved the problem by limiting the computational resources of the docker container. Now, the android application apk is compiled and updated approximately 5-8 hours for each time there is a change in​ the production branch. The takeaway is to know the limit of the available resources before you attempt to do something unusual.
 
 #### Travis
 We currently use Travis for Continues Deployment purposes​. It helps save time when the code needs to deployed by automating the deployment. We almost never need to ssh into the server or do anything on the server excluding ​some special problems such as the disc space problem that we have recently experienced.

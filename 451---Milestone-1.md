@@ -50,6 +50,8 @@ then review it before moving to the next feature.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; This feature implemented first because the first thing the user should do after signing up to start learning a language is to determine how well s/he knows the language. With this evaluation the user wont struggle for the exercises which are too hard for him/her or wont waste time on the exercises s/he already knows. 
 
 ### 3.3) User Profile Feature
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Currently, users can also access language evaluation exam from profile page. In the future we are planning to update our profile page implementation as we add new features to our application.<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; The profile page implemented for this milestone is an uncomplete version of the profile page. Since we use the profile page as the main page user see after logging in, we implemented a basic profile page that lets the user access our current features. As we add new features to our application we will update the profile page so the user can use this features easily.
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 

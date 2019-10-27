@@ -2,10 +2,12 @@
 
 ## 1) Executive Summary
 ### 1.1) Introduction
-
+Bulingo is a language learning platform. Since language is a tool for communication, Bulingo is also social. In Bulingo each user has a profile where other users can read about the users, also the comments done about them and their rating. Bulingo lets users practise with exercises for their levels, send writings to each other and evaluate the writings from different users to practice both reading and writing and provide a chat platform because we know that the best way to learn a language is to use it in the real life. Bulingo is also like a social platform where users can post comments about other users and rate them.
 ### 1.2) Work done so far
-
+Up to this milestone we completed the login, sign-up, and log-out features of our web and mobile applications, and the language level determination feature to correctly identify how well the user knows a certain language. We also completed the profile page for both web and android application as the default page that the user will see when s/he sign-up or login, and after s/he completes the level determination test for a language.
 ### 1.3) Road ahead
+We will continue to our implementations following our requirements to add more features to our application. We are planning to add features like sending an essay to another user, level specific reading, writing and listening exercises and a chatting feature for the users. <br>
+We are also planning to add a search feature, rating other users and commenting on their profile in the following weeks. 
 
 ### 1.4) Challenges you met as a group
 

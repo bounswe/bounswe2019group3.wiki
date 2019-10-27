@@ -463,4 +463,4 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“The id of choices should be unique ( independent from question ) and has a autoincrement property”<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the other hand the others think like that:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; “The id of choices should be a representation for each question as 0,1,2,3 for A,B,C,D.”<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result of this conflict was a waste of time.Because some members of group who send request to server got wrong evaluation grade.Anyway it didn't take so long, as soon as we find out that situation, we synchronize the server with mobile and web apps.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result of this conflict was a waste of time.Because some members of group who send request to server got wrong evaluation grade.After all, it didn't take so long, as soon as we find out that situation, we synchronize the server with mobile and web apps.

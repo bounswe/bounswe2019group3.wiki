@@ -57,7 +57,7 @@ then review it before moving to the next feature.
 | Team Member | Contributions | 
 |---| :------: |
 |Burak İlkay Akgün| We implemented signup, signin, profile and exam pages with Neval and Hilal as frontend team, and I implemented connections of login, register, profile and exam pages with backend(databases).Moreover, I converted exam and profile pages to dynamic form from static version, also I used cookies to save some data and provide logout mechanism. |
-|Samet Demir| - |
+|Samet Demir| I am a member of the backend team. I manage the integrity between teams. I am also the one helping other teams when they need help. As a member of backend team, up to now, I took the lead in the determination of all API endpoints, I implemented authentication API endpoints, developed tests for them, helped Sabri & Berkay to learn the tools and processes we used for backend development, and reviewed the code developed by them. I configured Nginx, Docker, Docker-Compose & Travis. These configurations include containerization of the whole code base with Docker, Continues Deployment with Travis, redirection configurations for the frontend, backend, mobile(.apk file) applications and a maintenance page with Nginx. I configured the Amazon AWS EC2 instance for deployment with Sabri. I helped the android team to handle the cookie(authentication token). I helped the frontend team about CORS(Cross Origin Resource Sharing) problem they face in their development environment. I occasionally helped the frontend team about the ​usage of ReactJS, React-Router and Axios. |
 |Yağmur Kahyaoğlu| - |
 |Bartu Ören| - |
 |Sabri Bayrakdar| - |

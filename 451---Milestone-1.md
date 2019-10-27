@@ -34,7 +34,7 @@
 <br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
-#Status of deliverables
+### Status of deliverables
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
 that every application should have and some application specific features like our 
 profile page and level determination exam. 

@@ -34,7 +34,7 @@
 <br>
 <br>
 
-## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
+## 3) Evaluation of the status​ of deliverables and its impact on your project plan
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
 that every application should have and some application specific features like our 
 profile page and level determination exam. Our application is building up and we are
@@ -431,16 +431,16 @@ GET /api/user/:username/language/level
 - [production](https://github.com/bounswe/bounswe2019group3/tree/master) is used for continues (auto) deployment 
 
 ### the workflow
-#### a) Whole group discusses what functionalities are needed to provide the next feature
+- a) Whole group discusses what functionalities are needed to provide the next feature
 #### b) Backend team determines the API endpoints related to the functionalities and provides API documentation for them
-#### c) Each team implements their side with respect to the specified API endpoints on their own branch
-#### d) Each team merges their code to master branch regularly
-#### e) Master branch is merged to production branch in order to deploy the feature
+- c) Each team implements their side with respect to the specified API endpoints on their own branch
+- d) Each team merges its code to master branch regularly
+- e) Master branch is merged to the ​production branch in order to deploy the feature
 
 ### teams
-#### backend: Samet, Sabri, Berkay
-#### fronend: Ilkay, Neval, Hilal
-#### mobile: Yağmur, Bartu, Ebru, Berke
+- backend: Samet, Sabri, Berkay
+- fronend: Ilkay, Neval, Hilal
+- mobile: Yağmur, Bartu, Ebru, Berke
 
 
 ## 10) Evaluation of tools and managing the project

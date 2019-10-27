@@ -479,3 +479,6 @@ We currently use Travis for Continues Deployment purposes​. It helps save time
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;On the other hand the others think like that:<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; “The id of choices should be a representation for each question as 0,1,2,3 for A,B,C,D.”<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Result of this conflict was a waste of time.Because some members of group who send request to server got wrong evaluation grade.After all, it didn't take so long, as soon as we find out that situation, we synchronize the server with mobile and web apps.
+
+### What kind of changes are planned
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We don't want to experience the problem which is mentioned above.Therefore we need to take a precaution against communication problems.So we decide to share an example use of completed api endpoints to mobile and web groups.

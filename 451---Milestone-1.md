@@ -208,7 +208,6 @@ backend project
 - [user](#user)
 	- [returns all users](#returns-all-users)
 	- [returns user details](#returns-user-details)
-	- [update user details](#update-user-details)
 	- [returns user comments](#returns-user-comments)
 	- [returns user language level details](#returns-user-language-level-details)
 	
@@ -364,21 +363,7 @@ GET /api/user/:username
 | user.bio | `String` | <p>biography text</p> |
 | user.avatar | `String` | <p>avatar url</p> |
 | user.rating | `Float` | <p>rating from comments</p> |
-## <a name='update-user-details'></a> update user details
-[Back to top](#top)
 
-
-
-```
-POST /api/user/:username
-```
-
-### Request body(JSON) Parameters
-| Name     | Type       | Description                           |
-|:---------|:-----------|:--------------------------------------|
-| user | `Object` | <p>user object</p> |
-| user.bio | `String` | <p>biography text</p> |
-| user.avatar | `String` |  |
 
 
 ## <a name='returns-user-comments'></a> returns user comments

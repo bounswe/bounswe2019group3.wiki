@@ -410,6 +410,18 @@ GET /api/user/:username/language/level
 
 ## 8) User scenarios you presented during the milestone presentation
 
+#### Persona 1
+Elza is a Brazillian newly graduated architect who recently started her new job in Berlin, Germany. She uses her advanced English skills for communicating at work. She also wants to improve her German skills to use in her daily life in Germany to communicate with the locals.
+
+#### Persona 2
+Hans is a German architect living in Berlin, Germany. He is a colleague of Elza. Since he is working at an international company, he uses English at work but he is not very confident with his English skills and he wants to test his English knowledge.
+
+#### Scenario 1
+Elza has been using Bulingo web and mobile application for a while to test her English skills. She also wants to learn her proficiency level in German language hence she opens the app from her mobile phone. Elza enters her username and password and clicks the "Sing in" button in the appearing Sign In page to be directed to the Home page. At the Home page to take a German proficiency test she clicks the "Language Selection" button and selects "German" in the appearing page. After selecting her language she takes the test by clicking the answers she chose for every question and finally sees her calculated German level and her percentage of success. She click "Go Back" to go ack to the Home page. To check her profile after taking the test she clicks "Profile". Elza sees her German level on her profile.
+
+#### Scenario 2
+While passing by, Hans sees Elza taking something like a quiz on her phone. He wonders what the quiz is about and asks her about it and learns about the app Bulingo. Since he has been wanting to test his English level, he find the application very interesting and asks Elza if he can try it. Elza is at her Home page at the moment so she clicks the "Log Out" button before giving her phone to Hans. To register as a new user Hans clicks "Sign Up" button to be redirected to the Sign Up page. He enters his new username, his email and his password. He has to enter the password twice, the second one for the conformation but he enters a different password to the second password field. Hence after clicking "Sign Up", he gets a warning. Then, he reenters the second password and clicks "Sign Up" again. In the Home page he clicks "Language Selection" button and selects "English" for his language. After the exam starts while at the first question he realizes that the exam will take time and decides to take it later. He clicks the back button on the phone and clicks "OK" for the warning telling his progress will be lost. He logs out clicking "Logout" and returns the phone back. Elza tells him that Bulingo also has a web application. After going his home, Hans decides to take the test on his computer. He opens the web page of Bulingo and enters his credentials to sign in. He clicks "Login" and sees his profile page. He clicks "Exams" and selects "English" from the opening page after reading explanations about the proficiency exam. He takes the exam selecting the answers for the questions and clicks "Submit" button to finish the process. He sees his English level at the top left corner of the screen. Hans clicks the "Close" button to be redirected to his profile page and he also sees his language levels on his profile.
+
 ## 9) The code structure and group process
 
 ### the code structure:

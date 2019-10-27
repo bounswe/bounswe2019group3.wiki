@@ -12,8 +12,16 @@
 ## 2) List and status of deliverables
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
-| - | April 8,2019 | DONE | 
-| - | May 6,2019| DONE |
+| Implementation of authentication (backend)  | October 8,2019 | DONE |
+| Implementation of registration and login pages for web  | October 8,2019 | DONE  | 
+| Implementation of registration and login pages for mobile | October 8,2019 | DONE  | 
+| Implementation of the API endpoints (backend) | October 15,2019 | DONE  |
+| Implementation of profile page for web | October 15,2019| DONE  | 
+| Implementation of exam page for web | October 15,2019| DONE  |
+| Implementation of language selection screen for mobile | October 15,2019| DONE  |
+| Implementation of question screen for mobile | October 15,2019| DONE  |
+| Implementation of profile page for mobile | October 22,2019| DONE  |
+| Implementation of Logout for web | October 22,2019| DONE  |
 
 <br>
 <br>
@@ -28,7 +36,6 @@
 |Samet Demir| - |
 |Yağmur Kahyaoğlu| - |
 |Bartu Ören| - |
-|Orkan Akısü| - |
 |Sabri Bayrakdar| - |
 |Ebru Zorlu| - |
 |Neval Tüllük| - |

@@ -172,7 +172,7 @@ The personal information, contact information, copyrighted contents, license iss
 ## 6) API documentation
 
 ## 7) Project plan (to be updated)
-<img src="https://github.com/bounswe/bounswe2019group3/blob/master/ProjectPlan.png?raw=true" />
+<img src="https://github.com/bounswe/bounswe2019group3/blob/master/451-project_plan/ProjectPlan-1.png" />
 
 ## 8) User scenarios you presented during the milestone presentation
 

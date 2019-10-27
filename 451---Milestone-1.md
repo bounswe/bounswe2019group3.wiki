@@ -188,6 +188,8 @@ The personal information, contact information, copyrighted contents, license iss
 * **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
 
 ## 6) API documentation
+Note: API doc is also available online on [http://18.184.207.248/api/docs/](http://18.184.207.248/api/docs/). However, online version includes some work in progress elements. The version given here provides complete documentation of working features as part of Milestone 1 and excludes the work in progress.
+
 <a name="top"></a>
 # bounswe2019group3-backend v1.0.0
 

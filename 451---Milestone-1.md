@@ -6,6 +6,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are lots of language learning platforms in the market but in the most of them you are alone. Just complete the exercises and level up. We believe that this is not the right approach to learn a language. We believe the best way to learn a language properly is to communicate and Bulingo is a great app to learn a language with communication.
 <br>
 ### 1.2) Work done so far
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Firstly we decided on our development platforms and languages. For the web application of our product we decided to use `React` , `HTML` and `CSS`.** ANDROID AND BACKEND PLEASE FILL HERE **. <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we completed the login, sign-up, and log-out features of our web and mobile applications, and the language level determination feature to correctly identify how well the user knows a certain language. We also completed the profile page for both web and android application as the default page that the user will see when s/he sign-up or login, and after s/he completes the level determination test for a language.<br>
 ### 1.3) Road ahead
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We will continue to our implementations following our requirements to add more features to our application. We are planning to add features like sending an essay to another user, level specific reading, writing and listening exercises and a chatting feature for the users. <br>
@@ -31,7 +32,7 @@
 <br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 

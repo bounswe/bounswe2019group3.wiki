@@ -456,6 +456,21 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 
 
 ## 10) Evaluation of tools and managing the project
+### Project Management
+
+
+### Tools
+These are the tools used by our team which are not essentially required.
+
+#### Sequelize
+This is an Object Relational Mapping(ORL) solution that the backend team uses in order to avoid writing SQL queries directly. It helped us write less, do more. It is good to abstract away the database details with an ORL solution.
+
+#### Docker / Docker-Compose
+These are used to containerize the code so that we do not need to deal with environment-specific situations such as version management and installation of tools for​ each machine. It helps us focus more on development and avoid configuration problems such as database connection configurations.
+
+#### Travis
+We currently use Travis for Continues Deployment purposes​. It helps save time when the code needs to deployed by automating the deployment. We almost never need to ssh into the server or do anything on the server excluding ​some special problems such as the disc space problem that we have recently experienced.
+
 
 ### Challenges you met as a group
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Even though we work properly as a group, sometimes we have a lack of communication.And these tiny conflict may cause some problems.In our case, we have a misunderstanding for describing id of question choices to check whether the answer is true or false.<br>

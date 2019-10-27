@@ -35,8 +35,13 @@
 <br>
 
 ## 3) Evaluation of the ​status​ of deliverables and its impact on your project plan
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout features that every application should have and some application specific features like our 
-profile page and level determination exam. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
+that every application should have and some application specific features like our 
+profile page and level determination exam. Our application is building up and we are
+happy to show some of our features like the profile page and the examination.
+We think that the skeleton of our application is ready so we can move forward in an
+agile plan where we can argue and decide to add a certain feature and do the implementation
+then review it before moving to the next feature.
 
 ### 3.1) Authentication Feature
 

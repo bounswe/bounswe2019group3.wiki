@@ -62,7 +62,12 @@ then review it before moving to the next feature.
 |Bartu Ören| - |
 |Sabri Bayrakdar| - |
 |Ebru Zorlu| - |
-|Neval Tüllük| - |
+|Neval Tüllük| implementation of signup page with Hilal and İlkay <br>
+implementation of the login page with Hilal and İlkay <br>
+implementation of the router<br>
+implementation of the profile page with Hilal and İlkay
+implementation of the exam page with Hilal and İlkay
+implementation of the language selection for the exam page with Hilal and İlkay |
 |Hilal Mente| - |
 |Berke Can Gürer| - |
 |Berkay Özerbay| -  |

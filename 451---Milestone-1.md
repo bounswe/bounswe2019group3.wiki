@@ -63,7 +63,7 @@ then review it before moving to the next feature.
 |Neval Tüllük| We implemented signup, signin, profile and exam pages with İlkay and Hilal as frontend team, the sidebar navigation and sending answers to database logic with Hilal. I also implemented the router.|
 |Hilal Mente| We implemented signup, signin, profile and exam pages with ilkay and neval as a frontend team, I implemented sidebar navigation and sending answers/showing grade with neval,additionally I created a new  component which is popup to show grade, I completed error handling for signin page. |
 |Berke Can Gürer| - |
-|Berkay Özerbay| - I am in backend team,so I learned technologies s.t PostgreSQL,SequelizeJS and Docker.I created some database models (comment, level) and their seeder files, and tested their functionalaties in Postman.Additionally, I was one of the member who presented the milestone and prepared its use-case story.
+|Berkay Özerbay| - I am in the backend team,so I learned the technologies s.t PostgreSQL,SequelizeJS and Docker.I created some database models (comment, level) and their seeder files, and tested their functionalaties in Postman.Additionally, I was one of the member who presented the milestone and prepared its use-case story.
 
 
 ## 5) Requirements

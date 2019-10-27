@@ -456,9 +456,6 @@ While passing by, Hans sees Elza taking something like a quiz on her phone. He w
 
 
 ## 10) Evaluation of tools and managing the project
-### Project Management
-
-
 ### Tools
 These are the tools and services used by our team which are not essentially required.
 

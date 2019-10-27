@@ -439,7 +439,7 @@ GET /api/user/:username/language/level
 
 ### teams
 - backend: Samet, Sabri, Berkay
-- fronend: Ilkay, Neval, Hilal
+- frontend: İlkay, Neval, Hilal
 - mobile: Yağmur, Bartu, Ebru, Berke
 
 

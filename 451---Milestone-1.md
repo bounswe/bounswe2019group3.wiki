@@ -56,13 +56,13 @@ then review it before moving to the next feature.
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 
 |---| :------: |
-|Burak İlkay Akgün| I implemented signup, signin, profile and exam pages with Neval and Hilal, and I implemented connections of login, register, profile and exam pages with backend(databases).Moreover, I converted exam and profile pages to dynamic form from static version, also I used cookies to save some data and provide logout mechanism. |
+|Burak İlkay Akgün| We implemented signup, signin, profile and exam pages with Neval and Hilal as frontend team, and I implemented connections of login, register, profile and exam pages with backend(databases).Moreover, I converted exam and profile pages to dynamic form from static version, also I used cookies to save some data and provide logout mechanism. |
 |Samet Demir| - |
 |Yağmur Kahyaoğlu| - |
 |Bartu Ören| - |
 |Sabri Bayrakdar| - |
 |Ebru Zorlu| - |
-|Neval Tüllük| I implement signup, signin profile and exam pages with İlkay and Hilal, the sidebar navigation and sending answers to database logic with Hilal. I also implemented the router.|
+|Neval Tüllük| We implemented signup, signin, profile and exam pages with İlkay and Hilal as frontend team, the sidebar navigation and sending answers to database logic with Hilal. I also implemented the router.|
 |Hilal Mente| - |
 |Berke Can Gürer| - |
 |Berkay Özerbay| -  |

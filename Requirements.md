@@ -8,7 +8,6 @@
 * **API**: an Application Programming Interface
 * **API Application:** a software which provides necessary data to the user interface applications
 
-
 ## Requirements
 ### 1. Functional Requirements
 #### 1.1 User Requirements

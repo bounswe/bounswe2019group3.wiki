@@ -14,7 +14,7 @@
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-A guest user shall be able register with their e-mail, a unique username and password or continue as a guest user.
+* **1.1.1.1.1** A guest user shall be able register with their e-mail, a unique username and password or continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
 ###### 1.1.1.3 Guest User

@@ -7,7 +7,7 @@
 * **Android Application:** a software which provides a user interface to browse the content on Android Mobile Operating System without using a Web Browser
 * **API**: an Application Programming Interface
 * **API Application:** a software which provides necessary data to the user interface applications
-
+* **Level**: the difficulty of exercises or the language proficiency level of the user(6 categories : A1-A2-B1-B2-C1-C2 according to CEFR standards.
 ## Requirements
 ### 1. Functional Requirements
 #### 1.1 User Requirements

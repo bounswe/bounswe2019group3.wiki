@@ -33,12 +33,13 @@ A registered user shall be able to choose one or more languages(available langua
 * **1.1.3.1.9** A registered user shall be able to access the writing materials.
 * **1.1.3.1.10** A registered user shall be able to access the exercises related to the writing materials.
 * **1.1.3.1.11** A registered user shall be able to upload handwritten writing exercises.
-* **1.1.3.1.12** A registered user shall be able to accept providing writing consultancy to other users.
+* **1.1.3.1.12** A registered user shall be able to do writing exercises by typing in the application.
+* **1.1.3.1.13** A registered user shall be able to accept providing writing consultancy to other users.
 ###### 1.1.3.2 Guest User
-* **1.1.3.2.1** A guest user shall be able to access to a directory of listening materials categorized by language level.
-* **1.1.3.2.2** A guest user shall be able to access to a directory of reading materials categorized by language level.
-* **1.1.3.2.3** A guest user shall be able to access to a directory of grammar materials categorized by language level.
-* **1.1.3.2.4** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
+* **1.1.3.2.1** A guest user shall be able to access to a directory of all listening exercises of a selected language categorized by language level.
+* **1.1.3.2.2** A guest user shall be able to access to a directory of all reading exercises of a selected language categorized by language level.
+* **1.1.3.2.3** A guest user shall be able to access to a directory of all grammar exercises of a selected language categorized by language level.
+* **1.1.3.2.4** A guest user shall be able to access to a directory of all vocabulary exercises of a selected language categorized by language level.
 ##### 1.1.4 Customized Access to Materials and Exercises
 * **1.1.4.1** A registered user shall be able reach the materials and exercises that are for their current level.
 * **1.1.4.2** A registered  user shall be able to reach materials and exercises of the lower levels.
@@ -83,7 +84,7 @@ Registered users should be able to make a comment to any user .It will be append
 ###### 1.2.1.1 Level Determination for New Users
 The system shall provide a test to new users to determine their level of knowledge about language. 
 ###### 1.2.1.2 Level Determination for Users
-The system shall provide a test to registered users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
+The system shall provide a test to registered users after completing all the exercises for their current proficiency level or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
 * **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
 * **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.

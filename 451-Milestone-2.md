@@ -57,7 +57,7 @@ then review it before moving to the next feature.
 |Burak İlkay Akgün| |
 |Samet Demir| |
 |Yağmur Kahyaoğlu| |
-|Bartu Ören| |
+|Bartu Ören| I am working in the Android sub-team. For this milestone, I worked on profile pages’ layouts for adding comments, profile page edit screen layout, uploading image from your gallery with Glide. I also worked on Java part to implement profile page button functionalities and sending new profile images to database with Yağmur and Ebru. I also worked on chat feature, for both layout and java part of the job. We used RecylerView for both Chat and Chat History pages and implemented database connections for chat with Yağmur and Ebru. |
 |Sabri Bayrakdar| |
 |Ebru Zorlu| |
 |Neval Tüllük| |

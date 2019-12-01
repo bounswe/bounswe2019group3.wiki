@@ -42,7 +42,7 @@ then review it before moving to the next feature.
  implemented the user search part for the users to be able to search for other users for them to be able to add comments or send messages later on. The exercise search part is only implemented by our backend team and it remains to be implemented by our frontend and mobile teams so that the users will be able to search and filter exercises rather than only selecting them from a list.
 
 ### 3.2) Chat Feature
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  According to our requirements, the users can chat with each other. For this milestone, we implemented chat feature. User can chat with another user. When user sends messages to multiple users, the message box shows all users that have been chatted before. Chat feature is one of the hardest feature in our application.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  According to our requirements, the users can chat with each other. For this milestone, we implemented chat feature. User can chat with another user. When user sends messages to multiple users, the message box shows all users that have been chatted before.
 
 ### 3.3) User Profile update
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Users can update biography and profile picture. Also ,users have the accept writing / do not accept writing selection. It has been designed statically, we may change our decision about implementing selection. <br>

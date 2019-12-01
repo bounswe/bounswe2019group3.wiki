@@ -15,6 +15,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We will also implement searching mechanism for exercises to find the desired content, filtered by type, language and level. We also plan to start working on the annotation feature after the exercises are done in both web and mobile.<br> 
 
 ## 2) List and status of deliverables
+Note: See project plan for more.
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
 | (Backend) Search API: User Search   | 23.10.19 | DONE |

@@ -73,13 +73,13 @@ then review it before moving to the next feature.
 #### 1.1 User Requirements
 ##### 1.1.1 Registration and Login
 ###### 1.1.1.1 Registration
-A guest user shall be able register with their e-mail, pick a unique username and password or continue as a guest user.
+* **1.1.1.1.1** A guest user shall be able register with their e-mail, a unique username and password or continue as a guest user.
 ###### 1.1.1.2 Login
 * **1.1.1.2.1** Registered users log in by entering their username/e-mail and password. 
 ###### 1.1.1.3 Guest User
 * **1.1.1.3.1** A guest user shall be able to access limited material, in order to get whole material, he/she must register first.
 ##### 1.1.2 Multi-Language Selection
-A registered user shall be able to choose one or more languages in order to learn or provide expert skill or knowledge.
+A registered user shall be able to choose one or more languages(available languages:English,German)in order to learn or provide expert skill or knowledge.
 ##### 1.1.3 Access to Materials and Exercises
 ###### 1.1.3.1 Registered User
 * **1.1.3.1.1** A registered user shall be able to access the listening materials according to his/her level.
@@ -93,12 +93,13 @@ A registered user shall be able to choose one or more languages in order to lear
 * **1.1.3.1.9** A registered user shall be able to access the writing materials.
 * **1.1.3.1.10** A registered user shall be able to access the exercises related to the writing materials.
 * **1.1.3.1.11** A registered user shall be able to upload handwritten writing exercises.
-* **1.1.3.1.12** A registered user shall be able to accept providing writing consultancy to other users.
+* **1.1.3.1.12** A registered user shall be able to do writing exercises by typing in the application.
+* **1.1.3.1.13** A registered user shall be able to accept providing writing consultancy to other users.
 ###### 1.1.3.2 Guest User
-* **1.1.3.2.1** A guest user shall be able to access to a directory of listening materials categorized by language level.
-* **1.1.3.2.2** A guest user shall be able to access to a directory of reading materials categorized by language level.
-* **1.1.3.2.3** A guest user shall be able to access to a directory of grammar materials categorized by language level.
-* **1.1.3.2.4** A guest user shall be able to access to a directory of vocabulary materials categorized by language level.
+* **1.1.3.2.1** A guest user shall be able to access to a directory of all listening exercises of a selected language categorized by language level.
+* **1.1.3.2.2** A guest user shall be able to access to a directory of all reading exercises of a selected language categorized by language level.
+* **1.1.3.2.3** A guest user shall be able to access to a directory of all grammar exercises of a selected language categorized by language level.
+* **1.1.3.2.4** A guest user shall be able to access to a directory of all vocabulary exercises of a selected language categorized by language level.
 ##### 1.1.4 Customized Access to Materials and Exercises
 * **1.1.4.1** A registered user shall be able reach the materials and exercises that are for their current level.
 * **1.1.4.2** A registered  user shall be able to reach materials and exercises of the lower levels.
@@ -113,8 +114,8 @@ Registered users shall be able to see the progress of themselves or other users 
 ###### 1.1.6.3 Rating
 Registered user's rating in terms of average response time, appreciation by registered users shall be able to seen other users.
 ###### 1.1.6.4 Avatar 
-* **1.1.6.4.1** A registered user should have an avatar.
-* **1.1.6.4.2** Registered users should be able to change their own avatars.
+* **1.1.6.4.1** A registered user shall have an avatar.
+* **1.1.6.4.2** Registered users shall be able to change their own avatars.
 ###### 1.1.6.5 Bio
 Registered users should be able to add the information about their biography.
 ###### 1.1.6.6 Guest User 
@@ -131,19 +132,19 @@ Registered users shall be able to annotate texts and images within the system.
 * **1.1.9.3** Registered users shall be able to send text messages to other registered users.
 * **1.1.9.4** Registered users shall be able to receive text mes	sages from other registered users.
 ##### 1.1.10 Search
-* **1.1.10.1** All users shall be able to do a basic search by using keywords.
+* **1.1.10.1** All registered users shall be able to do a basic search by using keywords.
 * **1.1.10.2** Registered users shall be able to do an advanced search to filter the content by topic, difficulty, scope, and tag.
-##### 1.1.11 Report Harrasment
+##### 1.1.11 Report Harresment
 * **1.1.11.1** Registered users should be able to report disturbing behavioral acts.
-* **1.1.11.2** All users should be able to report materials, if they contain racist insultions or inappropriate contents.
+* **1.1.11.2** All users should be able to report materials, if they contain racist insults or inappropriate contents.
 ##### 1.1.12 Commenting
-Registered users should be able to send a comment which will be appended to the commented user’s profile page, to any user.
+Registered users should be able to make a comment to any user .It will be appended to the commented user’s profile 
 #### 1.2 System Requirements
 ##### 1.2.1 Level Determination
 ###### 1.2.1.1 Level Determination for New Users
 The system shall provide a test to new users to determine their level of knowledge about language. 
 ###### 1.2.1.2 Level Determination for Users
-The system shall provide a test to registered users after completing a certain amount of exercises or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
+The system shall provide a test to registered users after completing all the exercises for their current proficiency level or any arbitrary time that is chosen by the user to determine their new level of knowledge about language. 
 ##### 1.2.2 Automated Grading
 * **1.2.2.1** The system shall automatically grade exercises except for writing exercises 
 * **1.2.2.2** The system shall highlight the correct answer if the provided one by the user is wrong.
@@ -158,7 +159,8 @@ The system shall provide a semantic searching mechanism.
 ##### 1.2.7 Admin
 * **1.2.7.1** The system shall have some admins who are responsible of reports and new materials.
 * **1.2.7.2** An admin shall evaluate the report that come from the users.
-* **1.2.7.3** An admin shall evaluate the new materials that are added by users and shall accept or reject the material to be entegrated to the system.
+* **1.2.7.3** An admin shall delete the racist or insultive contents that was reported by the users.
+* **1.2.7.4** An admin shall evaluate the new materials that are added by users and shall accept or reject the material to be integrated to the system.
 
 ### 2. Nonfunctional Requirements
 #### 2.1 Availability Requirements
@@ -186,6 +188,7 @@ The personal information, contact information, copyrighted contents, license iss
 #### 2.6 Standards
 * **2.6.1** W3C Web Annotation Data Model shall be used for Annotation.
 * **2.6.2**  The implementation of this system shall follow the standards introduced by the World Wide Web Consortium (W3C).
+
 
 ## 6) API documentation
 Note: API doc is also available online on [http://18.184.207.248/api/docs/](http://18.184.207.248/api/docs/). However, online version includes some work in progress elements. The version given here provides complete documentation of working features as part of Milestone 1 and excludes the work in progress.

@@ -47,7 +47,10 @@ then review it before moving to the next feature.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
 
 ### 3.3) User Profile update
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Users can update biography and profile picture. Also ,users have the accept writing / do not accept writing selection. It has been designed statically, we may change our decision about implementing selection. <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Users can update biography and profile picture. Also ,users have the accept writing / do not accept writing selection. It has been designed statically, we may change our decision about implementing selection. <br>
+
+### 3.4) Comment
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In the application according to the requirements users can chat with each other and also can review writing exercises of each other. After these processes we added a comment section in users' profiles with the comments that the user has received and and a new comment part for users to review their experiences so that when users are looking for another user to chat or send a writing they can check the comments written for that user. 
 
 ## 4) Brief and clear summary of work done by each team member
 | Team Member | Contributions | 

@@ -62,9 +62,7 @@ then review it before moving to the next feature.
 |Ebru Zorlu| |
 |Neval Tüllük| |
 |Berke Can Gürer| |
-|Berkay Özerbay|  I am working in backend team. For this milestone, I implemented the endpoint for creating user comments.I and Yağmur also edited the requirements page according to Cihat's review. Moreover, I also created questions their choices and answers in the exercise seeds(demo-exercise-*.js files).
-
-|
+|Berkay Özerbay|  I am working in backend team. For this milestone, I implemented the endpoint for creating user comments.I and Yağmur also edited the requirements page according to Cihat's review. Moreover, I also created questions their choices and answers in the exercise seeds(demo-exercise-*.js files).|
 
 ## 5) Requirements
 

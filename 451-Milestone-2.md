@@ -16,6 +16,7 @@
 
 ## 2) List and status of deliverables
 Note: See project plan for more.
+
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
 | (Backend) Search API: User Search   | 23.10.19 | DONE |

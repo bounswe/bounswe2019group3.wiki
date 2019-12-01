@@ -17,17 +17,15 @@
 ## 2) List and status of deliverables
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
-| Implementation of authentication (backend)  | October 8,2019 | DONE |
-| Implementation of registration and login pages for web  | October 8,2019 | DONE  | 
-| Implementation of registration and login pages for mobile | October 8,2019 | DONE  | 
-| Implementation of level exam (backend) | October 15,2019 | DONE  |
-| Implementation of profile page for web | October 15,2019| DONE  | 
-| Implementation of exam page for web | October 15,2019| DONE  |
-| Implementation of language selection screen for mobile | October 15,2019| DONE  |
-| Implementation of question screen for mobile | October 15,2019| DONE  |
-| Implementation of user profile (backend) | October 22,2019| DONE  |
-| Implementation of profile page for mobile | October 22,2019| DONE  |
-| Implementation of Logout for web | October 22,2019| DONE  |
+| (Backend) Search API: User Search   | 23.10.19 | DONE |
+| (Backend)Search API: Exercise Search   | 23.10.19 | DONE |
+| (Backend) Updating User Profile | 01.11.19 | DONE  | 
+| (Backend) Creating User Comment | 07.11.19| DONE  |
+| (Backend) Exercise API: Get language level for choosen exercise type  | 15.11.19 | DONE  | 
+| (Backend) Exercise API: Get questions for an exercise  | 15.11.19 | DONE  | 
+| (Backend) Exercise API: Post answers | 15.11.19 | DONE  |
+| (Frontend) Writing: Design | 28.10.19| DONE  |
+| (Frontend) Writing: Implementation | 28.10.19| DONE  |
 
 <br>
 <br>

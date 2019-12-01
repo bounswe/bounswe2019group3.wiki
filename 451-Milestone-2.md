@@ -47,11 +47,12 @@ then review it before moving to the next feature.
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; According to our requirements the users should be able to search other users and also search exercises semantically according to their levels, languages, types and contents. For this milestone we fully 
  implemented the user search part for the users to be able to search for other users for them to be able to add comments or send messages later on. The exercise search part is only implemented by our backend team and it remains to be implemented by our frontend and mobile teams so that the users will be able to search and filter exercises rather than only selecting them from a list.
 
-### 3.2) Chat Feature
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  According to our requirements, the users can chat with each other. For this milestone, we implemented chat feature. User can chat with another user. When user sends messages to multiple users, the message box shows all users that have been chatted before.
+### 3.2) Chat 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  According to our requirements, the users can chat with each other. For this milestone, we implemented chat feature. User can chat with another user. When user sends messages to multiple users, the message box shows all users that have been chatted before. Users can send message from User profile.
 
-### 3.3) User Profile update
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Users can update biography and profile picture. Also ,users have the accept writing / do not accept writing selection. It has been designed statically, we may change our decision about implementing selection. <br>
+### 3.3) User Profile Update
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each user has a profile page where they can see their language levels, the comments done about them, their profile picture and biography. Users can update biography and profile picture. Also ,users has the accept writing / do not accept writing selection. It has been designed statically, we may change our decision about implementing selection part. <br>
+
 
 ### 3.4) Comment
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In the application according to the requirements users can chat with each other and also can review writing exercises of each other. After these processes we added a comment section in users' profiles with the comments that the user has received and and a new comment part for users to review their experiences so that when users are looking for another user to chat or send a writing they can check the comments written for that user. 

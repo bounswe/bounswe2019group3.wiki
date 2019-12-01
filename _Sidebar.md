@@ -14,6 +14,7 @@
 * [451 - Milestone 1](./451---Milestone-1)
 * [451 - Milestone 1 (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/451-M1-Group3.pdf)
 * [451 - Milestone 2](./451-Milestone-2)
+* [451 - Milestone 2 (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/451-M2-Group3.pdf)
 
 ## [Practice App](./Practice-App)
 

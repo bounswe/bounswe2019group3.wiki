@@ -24,8 +24,14 @@
 | (Backend) Exercise API: Get language level for choosen exercise type  | 15.11.19 | DONE  | 
 | (Backend) Exercise API: Get questions for an exercise  | 15.11.19 | DONE  | 
 | (Backend) Exercise API: Post answers | 15.11.19 | DONE  |
-| (Frontend) Writing: Design | 28.10.19| DONE  |
-| (Frontend) Writing: Implementation | 28.10.19| DONE  |
+| (Frontend) Writing | 28.10.19| DONE  |
+| (Frontend) Navbar | 01.11.19 | DONE  |
+| (Frontend) Chat | 08.11.19| DONE  |
+| (Frontend) Setting: Change Bio | 12.11.19 | DONE  |
+| (Frontend) Setting: Change Avatar | 12.11.19 | DONE  |
+| (Frontend) Profile Page: Comment | 12.11.19 | DONE  |
+| (Frontend) Search: User Search | 19.11.19 | DONE  |
+| (Frontend) Search: Exercise Search | 19.11.19 | DONE  |
 
 <br>
 <br>

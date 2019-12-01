@@ -33,16 +33,15 @@
 <br>
 
 ## 3) Evaluation of the status of deliverables and its impact on your project plan
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the sign-up login and logout properties
-that every application should have and some application specific features like our 
-profile page and level determination exam. Our application is building up and we are
-happy to show some of our features like the profile page and the examination.
-We think that the skeleton of our application is ready so we can move forward in an
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Up to this milestone we managed to deliver the search, chat, user profile update and commenting properties. Our application is building up and we are
+happy to show some of our features like the chat and the search.
+We think that the most of our application is ready so we can move forward in an
 agile plan where we can argue and decide to add a certain feature and do the implementation
 then review it before moving to the next feature.
 
-### 3.1) Authentication Feature
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; According to our requirements there are certain things that a registered user can do but a guest user can not. To design our application according to this requirement we implemented authentication feature so after signing up a user can access all features a registered user can and if the user doesn't login or doesn't have an account, s/he only can access to the restiricted material.
+### 3.1) Search
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; According to our requirements the users should be able to search other users and also search exercises semantically according to their levels, languages, types and contents. For this milestone we fully 
+ implemented the user search part for the users to be able to search for other users for them to be able to add comments or send messages later on. The exercise search part is only implemented by our backend team and it remains to be implemented by our frontend and mobile teams so that the users will be able to search and filter exercises rather than only selecting them from a list.
 
 ### 3.2) Chat Feature
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  

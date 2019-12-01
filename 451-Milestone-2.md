@@ -34,6 +34,18 @@ Note: See project plan for more.
 | (Frontend) Profile Page: Comment | 12.11.19 | DONE  |
 | (Frontend) Search: User Search | 19.11.19 | DONE  |
 | (Frontend) Search: Exercise Search | 19.11.19 | DONE  |
+| (Mobile) Chat: Chat screen | 01.11.19 | DONE  |
+| (Mobile) Chat: Get messages | 31.10.19 | DONE  |
+| (Mobile) Chat: Send messages | 06.11.19 | DONE  |
+| (Mobile) Chat: Chat history screen | 07.11.19 | DONE  |
+| (Mobile) Search: Design search screen | 14.11.19 | DONE  |
+| (Mobile) Search: Implement user seach | 19.11.19| DONE  |
+| (Mobile) Comment: Send comment to other user | 21.11.19 | DONE  |
+| (Mobile) Profile Update: Designing profile page to adding setting button | 22.11.19 | DONE  |
+| (Mobile) Profile Update: Implementing permission request activity from device | 26.11.19 | DONE  |
+| (Mobile) Profile Update: Change bio | 22.11.19 | DONE  |
+| (Mobile) Profile Update: Change avatar | 25.11.19 | DONE  |
+| (Mobile) Exercise: Designing Exercise selection screen | 25.11.19 | DONE  |
 
 <br>
 <br>

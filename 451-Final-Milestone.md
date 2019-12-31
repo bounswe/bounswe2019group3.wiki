@@ -52,14 +52,15 @@ Note: See project plan for more.
 | (Mobile) Writing: Implementing writing screen | 23.12.19 | DONE  |
 | (Mobile) Annotation: Implementing annotation | 23.12.19 | DONE  |
 
-Details about deliverables - Android
-Search : User can search for other users. They can search for exercises according to choosen language, type and level.
-Recommendation : User based recommendation when user wants to send writing.
-Comment : User can comments on other user’s bio.
-Chat: User can send and receive messages from/to other users.
-Profile Update : Users can update their own profile pages by changing their avatar and bio. 
-Exercises: User can do listening, reading, grammar and vocabulary exercises.
-Annotation : User can annotate writing exercises that sent to her/him.
+**Details about deliverables - Android**
+
+Search : User can search for other users. They can search for exercises according to choosen language, type and level.<br>
+Recommendation : User based recommendation when user wants to send writing.<br>
+Comment : User can comments on other user’s bio.<br>
+Chat: User can send and receive messages from/to other users.<br>
+Profile Update : Users can update their own profile pages by changing their avatar and bio. <br>
+Exercises: User can do listening, reading, grammar and vocabulary exercises.<br>
+Annotation : User can annotate writing exercises that sent to her/him.<br>
 
 
 

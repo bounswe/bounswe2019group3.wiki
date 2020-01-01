@@ -46,18 +46,6 @@ docker-compose up
 1. Run the following command to start the backend server: ```npm start```
 2. Access the backend server on http://localhost:3000
 
-## 2. User Manual 
-### 2.1 Requirements
-* Android 6.0+
-* Internet Connection
-* User permissions
-
-### 2.2 Usage
-1. Setup APK file on your Android device.
-2. Open the app.
-3. Register or login with your existing account.
-4. Never stop learning!
-
 # Android
 ## 1. System Manual
 

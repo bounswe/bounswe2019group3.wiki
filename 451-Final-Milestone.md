@@ -33,8 +33,8 @@ Note: See project plan for more.
 | (Frontend) Exercise: Implementing exercises pages | 26.11.19 | DONE  |
 | (Frontend) Recommendation: Implementing user recommendation for sending writing| 17.12.19 | DONE  |
 | (Frontend) Progress: Implementing progress page| 18.12.19 | DONE  |
-| (Frontend) Writing: Designing writing screens for both sending and receiving essays| 19.12.19 | DONE  |
-| (Frontend) Writing: Implementing writing screen | 23.12.19 | DONE  |
+| (Frontend) Writing: Designing writing pages for both sending and receiving essays| 19.12.19 | DONE  |
+| (Frontend) Writing: Implementing writing pages| 23.12.19 | DONE  |
 | (Frontend) Exercise: Implementing create exercise page | 23.11.19 | DONE  |
 | (Frontend) Annotation: Implementing text annotation | 23.12.19 | DONE  |
 | (Frontend) Annotation: Implementing image annotation | 24.12.19 | DONE  |

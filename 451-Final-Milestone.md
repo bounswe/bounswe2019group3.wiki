@@ -86,7 +86,7 @@ Annotation : User can annotate writing exercises that sent to her/him.<br>
 ## 3) A summary of coding work done by each team member
 | Team Member | Contributions | 
 |---| :------: |
-|Burak İlkay Akgün|  |
+|Burak İlkay Akgün| I am working in frontend with Neval and Hilal.After milestone 2, I designed and implemented the exercise search page. I and Neval designed and implemented writing sending page with file uploading functionality. I and Neval designed and implemented text annotation for the essays that are been written on browser for sending to other users. Also I and Neval designed and implemented image annotation for the essays that are been uploaded on browser to sending other users. |
 |Samet Demir|  |
 |Yağmur Kahyaoğlu| |
 |Bartu Ören| I am in the Android sub-team. In addition to the previous milestones, we implemented exercise search with Yağmur and Ebru. I designed the filter layout and wrote the Java code for it. We implemented listening, grammar, vocabulary, writing, reading exercise pages with Yağmur and Ebru. I took part mostly in button functionalities and layouts for all of these exercise pages. For text annotation, I worked with Yağmur to implement it for sent & received writing pages. I also implemented the image annotation feature for android, working with Java, xml and handling database connections. |

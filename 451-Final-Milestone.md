@@ -53,6 +53,7 @@ Note: See project plan for more.
 | (Mobile) Profile Update: Change avatar | 25.11.19 | DONE  |
 | (Mobile) Exercise: Designing Exercise selection screen | 25.11.19 | DONE  |
 | (Mobile) Exercise: Implementing exercises pages | 27.11.19 | DONE  |
+| (Mobile) Profile Page : Implementing progress bar for exercises and language | 09.12.19 | DONE  |
 | (Mobile) Recommendation: Implementing user recommendation for sending writing| 17.12.19 | DONE  |
 | (Mobile) Writing: Designing writing screens for both sending and receiving essays| 19.12.19 | DONE  |
 | (Mobile) Writing: Implementing writing screen | 23.12.19 | DONE  |

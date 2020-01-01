@@ -1055,7 +1055,7 @@ Expert reads the essay then gives the feedback.
 
 Reads the given feedback from the expert.
 
-8.4.3) Scenario 3
+### 8.4.3) Scenario 3
 #### Preconditions
 * Mert already has a registered account.
 * He took a level determination test and placed in his appropriate level.

@@ -73,6 +73,8 @@ Annotation : User can annotate writing exercises that sent to her/him.<br>
 |Burak İlkay Akgün|  |
 |Samet Demir|  |
 |Yağmur Kahyaoğlu| |
+|Bartu Ören| |
+|Sabri Bayrakdar| |
 |Ebru Zorlu|  |
 |Neval Tüllük| |
 |Berke Can Gürer| |

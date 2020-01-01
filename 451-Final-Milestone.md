@@ -26,14 +26,20 @@ Note: See project plan for more.
 | (Backend) Exercise API: Get language level for choosen exercise type  | 15.11.19 | DONE  | 
 | (Backend) Exercise API: Get questions for an exercise  | 15.11.19 | DONE  | 
 | (Backend) Exercise API: Post answers | 15.11.19 | DONE  |
-| (Frontend) Writing | 28.10.19| DONE  |
-| (Frontend) Navbar | 01.11.19 | DONE  |
-| (Frontend) Chat | 08.11.19| DONE  |
-| (Frontend) Setting: Change Bio | 12.11.19 | DONE  |
-| (Frontend) Setting: Change Avatar | 12.11.19 | DONE  |
-| (Frontend) Profile Page: Comment | 12.11.19 | DONE  |
-| (Frontend) Search: User Search | 19.11.19 | DONE  |
-| (Frontend) Search: Exercise Search | 19.11.19 | DONE  |
+| (Frontend) Comment: Send comment to a user from user's profile page | 21.11.19 | DONE  |
+| (Frontend) Chat: Send message to a user from user's profile page| 21.11.19 | DONE  |
+| (Frontend) Exercise: Designing Exercise selection page| 25.11.19 | DONE  |
+| (Frontend) Exercise: Designing Exercise list page| 25.11.19 | DONE  |
+| (Frontend) Exercise: Implementing exercises pages | 26.11.19 | DONE  |
+| (Frontend) Recommendation: Implementing user recommendation for sending writing| 17.12.19 | DONE  |
+| (Frontend) Progress: Implementing progress page| 18.12.19 | DONE  |
+| (Frontend) Writing: Designing writing screens for both sending and receiving essays| 19.12.19 | DONE  |
+| (Frontend) Writing: Implementing writing screen | 23.12.19 | DONE  |
+| (Frontend) Exercise: Implementing create exercise page | 23.11.19 | DONE  |
+| (Frontend) Annotation: Implementing text annotation | 23.12.19 | DONE  |
+| (Frontend) Annotation: Implementing image annotation | 24.12.19 | DONE  |
+| (Frontend) Profile Page Update: Implementing radar graph | 24.12.19 | DONE  |
+| (Frontend) Exercise Page Update: Implementing the exercise page as only read for guest users  | 24.12.19 | DONE  |
 | (Mobile) Chat: Chat screen | 01.11.19 | DONE  |
 | (Mobile) Chat: Get messages | 31.10.19 | DONE  |
 | (Mobile) Chat: Send messages | 06.11.19 | DONE  |

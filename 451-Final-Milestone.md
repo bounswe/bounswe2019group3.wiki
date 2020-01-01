@@ -91,7 +91,7 @@ Annotation : User can annotate writing exercises that sent to her/him.<br>
 |Yağmur Kahyaoğlu| |
 |Bartu Ören| I am in the Android sub-team. In addition to the previous milestones, we implemented exercise search with Yağmur and Ebru. I designed the filter layout and wrote the Java code for it. We implemented listening, grammar, vocabulary, writing, reading exercise pages with Yağmur and Ebru. I took part mostly in button functionalities and layouts for all of these exercise pages. For text annotation, I worked with Yağmur to implement it for sent & received writing pages. I also implemented the image annotation feature for android, working with Java, xml and handling database connections. |
 |Sabri Bayrakdar| |
-|Ebru Zorlu|  |
+|Ebru Zorlu| I am working in the Android sub-team. For final milestone, we implemented exercise search, listening, reading, grammar, vocabulary, writing exercise pages and annotation part with Yağmur and Bartu.|
 |Neval Tüllük| |
 |Berke Can Gürer| |
 |Berkay Özerbay|  |

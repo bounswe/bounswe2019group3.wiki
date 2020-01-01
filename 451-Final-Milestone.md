@@ -241,32 +241,32 @@ The personal information, contact information, copyrighted contents, license iss
 
 ## 8) Design Documents
 
-### Use Case Diagram
+## 8.1) Use Case Diagram
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Use%20Cases.png)
 
-### Class Diagram
+## 8.2) Class Diagram
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Class%20Diagram.png)
 
-### Sequence Diagrams
-#### Sign Up
+## 8.3) Sequence Diagrams
+### 8.3.1) Sign Up
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Sign%20Up.png)
-#### Login
+### 8.3.2) Login
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Log%20In.png)
-#### Level Determination
+### 8.3.3) Level Determination
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Level%20Determination.png)
-#### Use Language Materials
+### 8.3.4) Use Language Materials
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Use%20Language%20Materials%20-n.png)
-#### Writing and Annotation
+### 8.3.5) Writing and Annotation
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Annotatiton.png)
-#### Search
+### 8.3.6) Search
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Search%20seq%20diag.png)
-#### Chat
+### 8.3.7) Chat
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Chat%20Diagram.png)
-#### Comment
+### 8.3.8) Comment
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Comment.png)
-#### Rate
+### 8.3.9) Rate
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Rate.png)
-#### Report Harassment
+### 8.3.10) Report Harassment
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Harassment%20Report.png)
 
 ## 9) System and User Manuals

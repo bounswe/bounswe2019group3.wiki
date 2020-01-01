@@ -94,7 +94,7 @@ Annotation : User can annotate writing exercises that sent to her/him.<br>
 |Ebru Zorlu| I am working in the Android sub-team. For final milestone, we implemented exercise search, listening, reading, grammar, vocabulary, writing exercise pages and annotation part with Yağmur and Bartu.|
 |Neval Tüllük| |
 |Berke Can Gürer| |
-|Berkay Özerbay|  |
+|Berkay Özerbay|  |I was in the backend team.  For final milestone, I implemented post writing and get writing by username endpoint.I also  created writing model and a sample seed and edited time to time according to coming changes.
 |Hilal Mente| I am a member of frontend team. In addition to the previous milestones, I implemented listening exercise and exercise filtering with Neval.  After second milestone feedbacks, I implemented indicating the correct answers of  questions and the user’s  number of  correct answers after submitting the exercises’ answers. Also, I implemented the radar graph which holds the levels of exercises according to exercise results.|
 
 ## 5) Annotation Implementation & W3C Standard Compliance

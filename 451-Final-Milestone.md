@@ -115,12 +115,9 @@ _**Most of the features of the W3C Web Annotation Data Model are supported. Here
 |Resources may have id, value, source, type, format, language, processingLanguage, textDirection, creator, purpose and selector fields.| YES|
 |Bodies or Targets which are External Web Resources must have exactly 1 id with the value of the resource's IRI.| YES|
 |The Body or Target should have exactly 1 format associated with it, but may have 0 or more. The value of the property should be the media-type of the format, following the [rfc6838] specification.| YES|
-|The language of the Web Resource's content. 
-The Body or Target should have exactly 1 language associated with it, but may have 0 or more, for example if the language cannot be identified or the resource contains a mix of languages. The value of the property should be a language code following the [bcp47] specification.| YES|
-|The language to use for text processing algorithms such as line breaking, hyphenation, which font to use, and similar. 
-Each Body and Target may have exactly 1 processingLanguage. The value of the property should be a language code following the [bcp47] specification. If this property is not present and the language property is present with a single value, then the client should use that language for processing requirements.| YES|
-|The overall base direction of the text in the resource. 
-The Body or Target may have exactly 1 textDirection associated with it. The value of the property must be one of the directions (ltr, rtl, or auto).|YES|
+|The Body or Target should have exactly 1 language associated with it, but may have 0 or more, for example if the language cannot be identified or the resource contains a mix of languages. The value of the property should be a language code following the [bcp47] specification.| YES|
+|Each Body and Target may have exactly 1 processingLanguage. The value of the property should be a language code following the [bcp47] specification. If this property is not present and the language property is present with a single value, then the client should use that language for processing requirements.| YES|
+|The Body or Target may have exactly 1 textDirection associated with it. The value of the property must be one of the directions (ltr, rtl, or auto).|YES|
 |The Body or Target may have 1 or more types (Dataset, Image, Video, Sound, Text)| YES|
 |The Target or Body resource may be more specific than the entity identified by the resource's IRI alone.| YES |
 |The Target or Body resource may be a specific segment of the resource. (Specific Resources)| YES |
@@ -133,6 +130,60 @@ The Body or Target may have exactly 1 textDirection associated with it. The valu
 |Each TextQuoteSelector must have exactly 1 exact property.| YES|
 |Each TextQuoteSelector should have exactly 1 prefix property, and must not have more than 1.|YES|
 |Each TextQuoteSelector should have exactly 1 suffix property, and must not have more than 1.|YES|
+
+_**Here is an example annotation we use to annotate a writing image:**_
+```
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "id": "http://localhost/api/annotation/1",
+    "type": "Annotation",
+    "creator": "user",
+    "created": "2019-12-21T04:21:07.387Z",
+    "modified": "2019-12-21T04:21:07.387Z",
+    "body": {
+        "type": "TextualBody",
+        "value": "'is' should be replaced with 'are'"
+        "format": "text/plain"
+    },
+    "target": {
+        "id": "http://18.184.207.248/api/writing/213312",
+        "type": "Image",
+        "creator": "berkay",
+        "selector": {
+            "type": "FragmentSelector",
+            "value": "xywh=50,50,640,480",
+            "conformsTo": "http://www.w3.org/TR/media-frags/"
+        }
+    }
+}
+```
+
+_**Here is an example annotation we use to annotate a writing text:**_
+```
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "id": "http://localhost/api/annotation/2",
+    "type": "Annotation",
+    "creator": "user",
+    "created": "2019-12-21T04:21:07.387Z",
+    "modified": "2019-12-21T04:21:07.387Z",
+    "body": {
+        "type": "TextualBody",
+        "value": "'is' should be replaced with 'are'"
+        "format": "text/plain"
+    },
+    "target": {
+  	"id": "http://18.184.207.248/api/writing/6757",
+  	"creator": "berkay",
+  	"type": "Text",
+  	"selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://tools.ietf.org/rfc/rfc5147",
+            "value": "char=0,10"
+        }
+    }
+}
+```
 
 ## 6) API documentation
 Note: API doc is also available online on [http://18.184.207.248/api/docs/](http://18.184.207.248/api/docs/).

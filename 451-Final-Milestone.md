@@ -8,7 +8,7 @@ We had some difficulties during implementation period because we started wrongly
 
 Besides, we gained experience in teamwork, meetings and division of labor. Except milestone 2, we finished our work on time. Also, the interface of our application for both mobile and web is very well designed.
 
-In the start of project we had meetings with the whole team. After, each sub-team(android,frontend and backend) completed their work by setting small meetings on their own. Aside meeting, other means of communications were conducted to complete our deliverables. These methods are github issuses, whatsapp groups.
+In the start of project we had meetings with the whole team. Additionally, each sub-team(android,frontend and backend) completed their work by setting small meetings on their own. Aside meeting, other means of communications were conducted to complete our deliverables. These methods are github issuses, whatsapp groups.
 
 
 ### 1.1) Introduction

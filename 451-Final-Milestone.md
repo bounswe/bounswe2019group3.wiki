@@ -2,15 +2,6 @@
 
 ## 1) Final Project Assessment
 
-Our project was to develop a Language Learning Platform. This platform enables a user to take level determination exam and then continue to learn a language by solving exercises. There are various exercises that are listening, reading, grammar, vocabulary and writing. Platform is also provide to use annotations for evaluating essays.
-
-We had some difficulties during implementation period because we started wrongly prioritizing, we had difficulty in completing important parts towards the end of the project. We could do exercise part before the profile page.
-
-Besides, we gained experience in teamwork, meetings and division of labor. Except milestone 2, we finished our work on time. Our functionalities are mostly completed. Also, the interface of our application for both mobile and web is very well designed.
-
-In the start of project we had meetings with the whole team. Additionally, each sub-team(android,frontend and backend) completed their work by setting small meetings on their own. Aside meeting, other means of communications were conducted to complete our deliverables. These methods are github issuses, whatsapp groups.
-
-
 ### 1.1) Introduction
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Bulingo is a language learning platform. Since language is a tool for communication, Bulingo is also social. In Bulingo each user has a profile where other users can read about the users, also the comments done about them and their rating. Bulingo lets users practise with exercises for their levels, send writings to each other and evaluate the writings from different users to practice both reading and writing and provide a chat platform because we know that the best way to learn a language is to use it in the real life. Bulingo is also like a social platform where users can post comments about other users and rate them.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are lots of language learning platforms in the market but in the most of them you are alone. Just complete the exercises and level up. We believe that this is not the right approach to learn a language. We believe the best way to learn a language properly is to communicate and Bulingo is a great app to learn a language with communication.
@@ -21,6 +12,15 @@ In the start of project we had meetings with the whole team. Additionally, each 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For the second  milestone, firstly, we fixed our problems from the first milestone. We improved the UI in web and android. We also added the meanings of level ratings for users to understand. Then, moving forward, we finalized our work with profile page. Now, users can comment -and rate- on other people’s profile pages on both web and Android app. Profile pages now can be edited in both web and mobile in the user’s own profile page, which includes uploading new avatars and bio texts to database. We added user search functionality to find other users for chatting or viewing/commenting their page. In addition to these, we implemented chat functionality where you can view your chat history and message other users for both web and android. We implemented outline of the exercise page -with static content- on mobile. 
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;For the Final milestone, both android and web teams implemented the Exercise page.  After that, search page implementation were updated to search an exercise. Exercises can be searched according to tags,exercise names, language levels,languages and exercise types. Exercises are filtered according to user’s language level during search part.  When a user searches an exercise, exercises which are higher than user’s level are listed. Afterwards, we implemented the recommendation. Recommendation is a feature for sending writing, which is recommendation of the proficient users to send an essay. Then, we implemented the user progress. Progress is a feature for solving exercise, which gives the number of completed exercises and these exercises’ success. The radar graph on the profile page, holds the exercise levels and presents these levels on a user friendly graph. Writing and annotation are huge parts of the project. We implemented writing and annotation part together. In writing part, a user can send an essay to a recommended user. Also, a proficient user can receive and annotate an essay. On annotation part, the user can annotate a text or an image. <br>
+
+### 1.3) Final Assessment
+Our project was to develop a Language Learning Platform. This platform enables a user to take level determination exam and then continue to learn a language by solving exercises. There are various exercises that are listening, reading, grammar, vocabulary and writing. Platform is also provide to use annotations for evaluating essays.
+
+We had some difficulties during implementation period because we started wrongly prioritizing, we had difficulty in completing important parts towards the end of the project. We could do exercise part before the profile page.
+
+Besides, we gained experience in teamwork, meetings and division of labor. Except milestone 2, we finished our work on time. Our functionalities are mostly completed. Also, the interface of our application for both mobile and web is very well designed.
+
+In the start of project we had meetings with the whole team. Additionally, each sub-team(android,frontend and backend) completed their work by setting small meetings on their own. Aside meeting, other means of communications were conducted to complete our deliverables. These methods are github issuses, whatsapp groups.
 
 
 ## 2) List and status of deliverables

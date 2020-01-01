@@ -269,6 +269,90 @@ The personal information, contact information, copyrighted contents, license iss
 ### 8.3.10) Report Harassment
 ![](https://github.com/bounswe/bounswe2019group3/blob/master/Sequence%20Diagrams/Harassment%20Report.png)
 
+## 8.4) Mockups
+### 8.4.1) Scenario 1
+#### Preconditions:
+
+* User has registered
+* User has chosen Italian to work on.
+
+Esra wants to work on vocabulary because if she knows the words of Italian, she can understand most of the sentences without knowing the grammar. She wants to work on reading materials also. If she gets used to Italian readings, she can work on Italian articles to enlarge her horizon. Apex Linguage provides best experience, that is why she chooses Apex Linguage.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario1/app2.png?raw=true)
+
+Esra practices with flashcards, in that way she can learn new words easily.
+
+![](https://raw.githubusercontent.com/bounswe/bounswe2019group3/master/Scenario1/app3.png)
+
+She reads readings and answers questions based on the reading
+
+### 8.4.2) Scenario 2
+####  Precondition
+* User has registered
+
+
+
+Cihat makes some minor mistakes in his essays and he wants to get rid of them. These minor mistakes makes him feel unconfortable, and might cause a failure on TOEFL exam. He prefers our program because we provide direct interaction between user and expert.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/Homepage.PNG)
+
+Chooses which language he/she wants to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/CourseSelection.PNG)
+
+Chooses which course type he/she wants to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/EssayWriting.PNG)
+
+Writes an essay for his/her preparation about TOEFL exam.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertOverwiev.PNG)
+
+Chooses an expert from the expert pool to send his/her essay.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertDetail.PNG)
+
+Gains detailed information about the expert before sending his/her essay.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/ExpertRewiev.PNG)
+
+Expert reads the essay then gives the feedback.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Mockup%20Scenario%202/RewievAnswer.PNG)
+
+Reads the given feedback from the expert.
+
+8.4.3) Scenario 3
+#### Preconditions
+* Mert already has a registered account.
+* He took a level determination test and placed in his appropriate level.
+
+Mert Kara is a freshman student and studying Computer Engineering. He has a decent English, but he wants to learn French since he wants to work in France in the future. He uses his smartphone to learn French while he uses Metrobus everyday to go to his school. He is mostly interested in vocabulary for the time being.
+
+#### Mockups
+
+1. Mert logs in to his account using his credentials.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock1.png)
+
+2. Mert chooses to learn French.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock2.png)
+
+3. Mert selects vocabulary exercises to work on.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock3.png)
+
+4. As Mert marks questions, he sees that his answer is wrong. Later he finds out that vine is the only beverage in the choices.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock4.png)
+
+5. Mert finishes the exercise and decides to view his stats.
+6. He can see both his overall grade and individual grades for various exercies.
+
+![](https://github.com/bounswe/bounswe2019group3/blob/master/Scenario3/mock5.png)
+
+
 ## 9) System and User Manuals
 
 # Run the complete project with Docker Compose

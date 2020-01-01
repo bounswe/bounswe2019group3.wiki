@@ -27,7 +27,7 @@
 * User permissions
 
 ### 2.2 Usage
-1. Setup APK file.
+1. Setup APK file on your Android device.
 2. Open the app.
 3. Register or login with your existing account.
 4. Never stop learning!

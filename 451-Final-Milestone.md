@@ -98,7 +98,41 @@ Annotation : User can annotate writing exercises that sent to her/him.<br>
 |Hilal Mente| I am a member of frontend team. In addition to the previous milestones, I implemented listening exercise and exercise filtering with Neval.  After second milestone feedbacks, I implemented indicating the correct answers of  questions and the user’s  number of  correct answers after submitting the exercises’ answers. Also, I implemented the radar graph which holds the levels of exercises according to exercise results.|
 
 ## 5) Annotation Implementation & W3C Standard Compliance
+Our annotation implementation directly follows the W3C Web Annotation Data Model (https://www.w3.org/TR/annotation-model/). It consists of 4 endpoints for creating, deleting, listing and getting annotations (see API documentation for details). The creating annotation endpoint takes the annotation in the W3C Web Annotation Data Model format and saves it. The listing and getting annotations endpoints return the annotations in W3C Web Annotation Data Model format. 
 
+_**Most of the features of the W3C Web Annotation Data Model are supported. Here are the supported features:**_
+
+| W3C Web Annotation Data Model Feature | Supported | 
+| :---: | :------: |
+|Annotations may have @context, id, type, body, target, creator, motivation, created, and modified fields.| YES |
+|The Annotation must have 1 or more @context values and http://www.w3.org/ns/anno.jsonld must be one of them. If there is only one value, then it must be provided as a string.| 1 @context only |
+|An Annotation must have exactly 1 IRI that identifies it. (id)| YES |
+|An Annotation must have 1 or more types| 1 type only |
+|Annotations may have 0 or more Bodies.| YES |
+|Annotations may have 1 or more Targets.| YES |
+|Annotations may have information about the context in which the Annotation and any External Web Resources were created, modified and used. (creator, motivation, created, and modified fields)| YES |
+|The Target or Body resource may be a Web Resource.| YES |
+|Resources may have id, value, source, type, format, language, processingLanguage, textDirection, creator, purpose and selector fields.| YES|
+|Bodies or Targets which are External Web Resources must have exactly 1 id with the value of the resource's IRI.| YES|
+|The Body or Target should have exactly 1 format associated with it, but may have 0 or more. The value of the property should be the media-type of the format, following the [rfc6838] specification.| YES|
+|The language of the Web Resource's content. 
+The Body or Target should have exactly 1 language associated with it, but may have 0 or more, for example if the language cannot be identified or the resource contains a mix of languages. The value of the property should be a language code following the [bcp47] specification.| YES|
+|The language to use for text processing algorithms such as line breaking, hyphenation, which font to use, and similar. 
+Each Body and Target may have exactly 1 processingLanguage. The value of the property should be a language code following the [bcp47] specification. If this property is not present and the language property is present with a single value, then the client should use that language for processing requirements.| YES|
+|The overall base direction of the text in the resource. 
+The Body or Target may have exactly 1 textDirection associated with it. The value of the property must be one of the directions (ltr, rtl, or auto).|YES|
+|The Body or Target may have 1 or more types (Dataset, Image, Video, Sound, Text)| YES|
+|The Target or Body resource may be more specific than the entity identified by the resource's IRI alone.| YES |
+|The Target or Body resource may be a specific segment of the resource. (Specific Resources)| YES |
+|There may be 0 or more Motivations associated with the SpecificResource using purpose. (purpose)| YES |
+|There may be 0 or more selector relationships associated with a Specific Resource. (FragmentSelector and Text Quote Selector) | YES |
+|Selectors may have type, value, conformsTo, exact, prefix, suffix, start, and end fields. | YES |
+|FragmentSelectors/TextQuoteSelectors must have exactly 1 type and the value must be FragmentSelector.| YES|
+|The FragmentSelector must have exactly 1 value property.| YES|
+|The Fragment Selector should have exactly 1 conformsTo link to the specification that defines the syntax of the fragment and must not have more than 1.| YES|
+|Each TextQuoteSelector must have exactly 1 exact property.| YES|
+|Each TextQuoteSelector should have exactly 1 prefix property, and must not have more than 1.|YES|
+|Each TextQuoteSelector should have exactly 1 suffix property, and must not have more than 1.|YES|
 
 ## 6) API documentation
 Note: API doc is also available online on [http://18.184.207.248/api/docs/](http://18.184.207.248/api/docs/).

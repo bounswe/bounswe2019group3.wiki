@@ -28,12 +28,10 @@ Note: See project plan for more.
 
 | Name  | Delivery Date| Delivered| 
 |:---:| :------: | :---: | 
-| (Backend) Authentication API: login logout and signup   | 08.10.19 | DONE |
-| (Backend) Deployment Backend to AWS  | 08.10.19 | DONE |
 | (Backend) Exam API: Get exam questions with choices | 15.10.19 | DONE |
 | (Backend) Exam API: Post user answers and get evaluation grade | 15.10.19 | DONE |
 | (Backend) Search API: User Search   | 23.10.19 | DONE |
-| (Backend)Search API: Exercise Search   | 23.10.19 | DONE |
+| (Backend) Search API: Exercise Search   | 23.10.19 | DONE |
 | (Backend) Updating User Profile | 01.11.19 | DONE  | 
 | (Backend) Creating User Comment | 07.11.19| DONE  |
 | (Backend) Exercise API: Get language level for choosen exercise type  | 15.11.19 | DONE  | 

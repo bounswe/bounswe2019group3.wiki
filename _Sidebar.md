@@ -18,7 +18,7 @@
 * [451 - Final Milestone](./451-Final-Milestone)
 * [451 - Final Milestone (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/FM-Group3.pdf)
 * [System and User Manuals](./System-and-User-Manuals)
-
+* [Web User Manual with images (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/user%20manual_web.pdf)
 
 ## [Practice App](./Practice-App)
 

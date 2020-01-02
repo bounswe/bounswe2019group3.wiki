@@ -38,6 +38,7 @@ Note: See project plan for more.
 | (Backend) Exercise API: Get questions for an exercise  | 15.11.19 | DONE  | 
 | (Backend) Exercise API: Post answers | 15.11.19 | DONE  |
 | (Backend) Writing API: Save, List, Get, Send, Recommendation to send for Writing | 14.12.19 | DONE  |
+| (Backend) Annotation API: List, Get, Create, Delete annotation | 20.12.19 | DONE  |
 | (Frontend) Comment: Send comment to a user from user's profile page | 21.11.19 | DONE  |
 | (Frontend) Chat: Send message to a user from user's profile page| 21.11.19 | DONE  |
 | (Frontend) Exercise: Designing Exercise selection page| 25.11.19 | DONE  |

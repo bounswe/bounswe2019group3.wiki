@@ -16,6 +16,7 @@
 * [451 - Milestone 2](./451-Milestone-2)
 * [451 - Milestone 2 (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/451-M2-Group3.pdf)
 * [451 - Final Milestone](./451-Final-Milestone)
+* [451 - Final Milestone (PDF)](https://github.com/bounswe/bounswe2019group3/blob/master/deliverables/FM-Group3.pdf)
 * [System and User Manuals](./System-and-User-Manuals)
 
 
